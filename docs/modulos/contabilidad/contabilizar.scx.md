@@ -33,7 +33,11 @@ La forma en que se contabilizan las ventas se define con el parámetro `gcContaF
 !!! info "Revise el resultado tras el primer cierre"
     Después de cambiar este parámetro, contabilice un período de prueba y verifique el número de partidas generadas antes de aplicarlo al cierre definitivo.
 
-## 🔗 **3. Páginas relacionadas**
+## 🔒 **3. Meses bloqueados**
+
+Antes de contabilizar, el sistema revisa el rango de fechas completo. Si incluye un mes bloqueado en [Control de períodos](control_periodos.md#4-bloqueo-de-meses-especificos) o una fecha fuera del período permitido, muestra un mensaje y no procesa nada. Para continuar, ajuste el rango a meses abiertos o pida a un administrador que desbloquee el mes.
+
+## 🔗 **4. Páginas relacionadas**
 
 - [Contabilización automática](contabilizacion_automatica.md#ventas-agrupadas-por-departamento)
 - [Captura y edición de Partida Contable](captura_partida_contable.md)

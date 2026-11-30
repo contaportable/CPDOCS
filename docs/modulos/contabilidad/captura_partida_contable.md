@@ -93,10 +93,10 @@ En una **partida única** (una por mes y tipo), los movimientos se numeran **1, 
 
 ## 🔒 Periodos cerrados
 
-No se pueden crear ni borrar partidas en un periodo cerrado o fuera del rango autorizado. Si recibe un mensaje de bloqueo por fecha:
+No se pueden crear, modificar ni borrar partidas en un periodo cerrado, en un mes bloqueado o fuera del rango autorizado. Si recibe un mensaje de bloqueo por fecha (por ejemplo, `Enero 2025 está bloqueado...`):
 
 1. Revise que la fecha de la partida sea la correcta.
-2. Si la fecha es correcta, pida a un administrador la apertura temporal del periodo.
+2. Si la fecha es correcta, pida a un administrador la apertura temporal del periodo o que desmarque el mes en [Control de períodos](control_periodos.md#4-bloqueo-de-meses-especificos).
 3. Vuelva a intentar la operación.
 
 ---
