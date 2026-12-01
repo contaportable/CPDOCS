@@ -1,6 +1,110 @@
 # Changelog ContaPortable
 ---
 
+## 2026-11-30
+
+### 📝 Nuevas Características
+- Cambio: Órdenes de Gasto: importación de Facturas de Exportación (FEXE).
+- Descripción: Ahora se pueden importar Facturas de Exportación desde JSON, también en Servicios Básicos. Antes el sistema indicaba que ese tipo de documento no se podía incluir.
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Correlativos: invalidación de documentos de periodos anteriores.
+- Descripción: Al generar un documento con número fijado por el proceso, como el negativo de una invalidación, se conserva el número original y no se asigna el siguiente correlativo.
+- Cambio: Libro de compras: cálculo del número de control.
+- Descripción: El libro ya no lee el detalle de los JSON importados para calcular el número de control. El proceso pasa de varios segundos a menos de un segundo y el número queda igual.
+- Cambio: Movimientos por Proveedor a Excel: saldo final.
+- Descripción: La fila de cierre de cada proveedor muestra el saldo final en la columna Saldo acumulado, igual que en el PDF.
+
+---
+
+## 2026-11-27
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Correlativos: cambio de numeración de punto de venta a establecimiento.
+- Descripción: Al cambiar el tipo de numeración, los códigos de establecimiento 00 o sin letras ya no cuentan al buscar el correlativo mayor. Así se evitan números altos por error.
+
+---
+
+## 2026-11-25
+
+### 📝 Nuevas Características
+- Cambio: Partida Única: opción «Mantener numeración por día».
+- Descripción: En el menú de configuración se puede marcar esta opción. Cada movimiento se numera con el día de su fecha. Si no está marcada, se mantiene la numeración continua actual.
+- Cambio: Importación de precios de inventario: campos a actualizar.
+- Descripción: Con casillas en la pantalla se elige qué campos actualizar (Nombre, Precio 1, Precio 2 y Precio 3). La vista previa se recalcula al cambiar las casillas.
+- Cambio: Listado de partidas: encabezados de columna.
+- Descripción: Las columnas muestran nombres claros (Id partida, Número, Descripción, Debe, Haber, Estado, Fecha y Tipo) en lugar de los nombres internos. Los datos y el orden no cambian.
+
+---
+
+## 2026-11-24
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Partida Única desde el Libro de Compras: documentos de retención 2%.
+- Descripción: Los documentos de retención 2% (casillas 161 y 163) se contabilizan solo con sus dos movimientos de retención. Antes también se agregaba el monto base.
+- Cambio: Anexo de compras (F07): DUCA digitada a mano.
+- Descripción: El crédito fiscal de una DUCA digitada a mano se calcula con el parámetro de IVA (13 %), y el porcentaje se puede cambiar en la pantalla. Las DUCA cargadas desde comprobantes conservan su crédito.
+- Cambio: Búsqueda con apóstrofo (D') en listados.
+- Descripción: Buscar un nombre con apóstrofo en clientes, proveedores y demás listados ya no muestra el error 36. Al crear el código de un proveedor, el sistema también filtra los caracteres reservados.
+
+---
+
+## 2026-11-23
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Facturación electrónica (01): exportar solo PDF.
+- Descripción: Al exportar solo el PDF de un documento electrónico ya no aparece el error de variable no encontrada, y el JSON no se guarda si no se pidió.
+- Cambio: Facturación electrónica (01): descuento ausente en el JSON.
+- Descripción: Al importar un JSON sin porcentaje de descuento ya no se produce un error de desbordamiento numérico. La tasa se calcula sobre el total de operaciones, incluyendo ventas mixtas.
+- Cambio: Correlativos: documentos borrados en Facturas.
+- Descripción: Los documentos borrados de Facturas ya no cuentan al calcular el siguiente número, así que no se generan saltos en la numeración.
+- Cambio: Anexos de ventas a contribuyentes: importación de JSON.
+- Descripción: Al importar un JSON, el sistema revisa si existe el contribuyente receptor y, si no existe, lo crea. Antes revisaba el emisor y no creaba al receptor.
+
+---
+
+## 2026-11-20
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Comprobante de donación (CDE), normativa 2.0: datos del receptor.
+- Descripción: Un receptor sin NRC se envía sin NIT truncado (el campo queda vacío). La actividad económica del receptor vuelve a «10005 Otros» en lugar de quedar en blanco.
+- Cambio: Partida única: columna Total y descripciones sugeridas.
+- Descripción: La columna Total y las descripciones sugeridas ya no fallan.
+- Cambio: Correlativo automático por cambio de año.
+- Descripción: Al cambiar de año ya no aparece el formulario que pedía confirmación; el correlativo se actualiza solo.
+- Cambio: Configuración del catálogo: validación automática.
+- Descripción: La explicación de la validación ya no se corta en pantalla.
+
+---
+
+## 2026-11-19
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Órdenes de Gasto: proveedor al importar Factura de Sujeto Excluido.
+- Descripción: El proveedor es el sujeto excluido y no la empresa emisora. Si el documento no trae el número del sujeto, el sistema avisa y no importa.
+- Cambio: Libro de compras: percepción de CCF importado.
+- Descripción: La percepción de un CCF importado ya no sale en la columna Retención del libro. El encabezado «P. IVA» corresponde a la percepción.
+- Cambio: Proveedores: código de proveedores nuevos.
+- Descripción: Los proveedores creados por importación de JSON o desde su ficha reciben un código que no se repite. Antes podían salir dos proveedores con el mismo código.
+- Cambio: Catálogo de cuentas: tipo de cada cuenta.
+- Descripción: La validación automática asigna correctamente el tipo de cada cuenta.
+- Cambio: Menú: nombres de Datos, Inventario y Devoluciones.
+- Descripción: Se restauran los nombres de estas opciones del menú, que estaban dañados.
+
+---
+
+## 2026-11-18
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Municipios de Cabañas Este y Cabañas Oeste.
+- Descripción: La representación gráfica del DTE muestra el municipio correcto en emisor y receptor. Al importar un JSON con esos municipios, el cliente o proveedor se guarda en el municipio correcto.
+- Cambio: Invalidación de DTE: formato del documento.
+- Descripción: Al generar una invalidación se usa el formato principal o dual configurado, con la leyenda INVALIDADO. Antes siempre se usaba el formato por defecto.
+- Cambio: Catálogo de cuentas: opción TODOS.
+- Descripción: Al volver a TODOS desde un subnodo vuelven a aparecer todas las cuentas.
+
+---
+
 ## 2026-11-17
 
 ### 📝 Nuevas Características
