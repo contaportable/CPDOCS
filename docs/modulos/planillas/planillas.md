@@ -126,3 +126,23 @@
     </p>
 
 ---
+
+## 🗑️ 6. Eliminar todos los registros de una pestaña <span class="estado estado-nuevo" data-hasta="2027-01-31">Nuevo</span>
+
+Cada pestaña de la planilla (**Planilla**, **Vacaciones**, **Aguinaldo** y **Quincena 25**) tiene el botón **Eliminar todo**. Sirve para vaciar la pestaña de una sola vez, sin eliminar empleado por empleado.
+
+!!! danger "Eliminación masiva"
+    Al confirmar, se eliminan **todos** los registros de la pestaña. El mensaje de confirmación indica que, en la pestaña **Planilla**, también se eliminan las vacaciones, el aguinaldo y la Quincena 25 de esos empleados.
+
+!!! example "Cómo vaciar una pestaña"
+    1. Abra la pestaña que desea vaciar, por ejemplo **Planilla**.
+    2. Presione **Eliminar todo**.
+    3. Lea el mensaje de confirmación. La respuesta por defecto es **No**.
+    4. Presione **Sí** para continuar.
+
+    ![Mensaje de confirmación al presionar Eliminar todo en la pestaña Planilla](../../assets/Planillas/PLN-Eliminar-Todo.png){ align=center }
+
+!!! note "Resultado"
+    Al vaciar la pestaña **Planilla**, los totales quedan en cero. Los botones **+ Agregar Empleado** y **- Eliminar Empleado** tienen el mismo nombre en todas las pestañas.
+
+---

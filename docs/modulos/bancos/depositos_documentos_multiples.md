@@ -89,6 +89,17 @@ Después de seleccionarlos, el detalle muestra cada documento aplicado. Revise q
 
     Quien administra el sistema define cuál de los dos comportamientos aplica.
 
+### ➕ Crear una orden desde la referencia <span class="estado estado-nuevo" data-hasta="2027-01-31">Nuevo</span>
+
+Si el depósito corresponde a una orden que todavía no existe, puede crearla desde la línea del depósito:
+
+1. En el detalle del depósito, haga clic derecho sobre la columna **Referencia**.
+2. Elija **Crear una Orden de Gasto (OG)** o **Crear una Orden de Compra (OC)**.
+
+![Menú contextual de la referencia con las opciones para crear una OG o una OC](../../assets/Bancos/depositos/03_menu_contextual_referencia.png){ align=center }
+
+La orden creada se agrega al detalle del depósito con su referencia.
+
 ---
 
 ### 🧾 Registrar los cargos del banco

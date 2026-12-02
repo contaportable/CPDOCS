@@ -72,6 +72,19 @@ Para registrar una requisición:
 - Para agregar un producto de la lista, puede elegirlo con el mouse: la línea se llena con el producto. Si el producto no aparece en el catálogo, el sistema lo indica.
 - Si cuenta con lector de código de barras, puede activar la búsqueda por código de barras (ver [sección 3](#3-busqueda-de-productos-por-codigo-de-barras)) para agilizar la captura de productos.
 
+### 🔁 Varias líneas del mismo producto <span class="estado estado-nuevo" data-hasta="2027-01-31">Nuevo</span>
+
+Por defecto, cada producto ocupa una sola línea. Si necesita pedir el mismo producto para varias bodegas, active la opción **Permitir varias líneas por producto**:
+
+1. Abra la requisición y presione el botón de opciones, a la derecha de **Guardar**.
+2. Marque **Permitir varias líneas por producto**.
+
+![Menú de opciones de la requisición con la opción Permitir varias líneas por producto](../../assets/Inventario/requisiciones-merma/04_requisiciones_varias_lineas_menu.png){ align=center }
+
+Si el detalle tiene el mismo producto en varias líneas, el sistema pregunta si desea consolidar y agrupar las cantidades en una sola línea por producto. Elija **Sí** para agruparlas o **No** para mantenerlas separadas.
+
+![Aviso para consolidar las cantidades de un producto con varias líneas](../../assets/Inventario/requisiciones-merma/05_requisiciones_consolidar_productos.png){ align=center }
+
 ## 📝 **6. Registrar una merma o pérdida**
 
 Para registrar una salida por merma o pérdida:
