@@ -17,11 +17,11 @@
     !!! note "Acceso y selección en imágenes"
         <p style="text-align:center">
             *Ubicación del reporte de gestión y envío de email de avisos de cobro*
-            ![Paso 1 y 2 selección CLI1H](../../assets/reportes/clientes/CLI1H/CLI1HReportLocation.png){align = center }
+            ![Paso 1 y 2 selección CLI1H](../../assets/reportes/clientes/CLI1H/CLI1HReportLocation.png){align=center }
             *Definición de filtros iniciales*
-            ![Paso 3 Definición de filtros iniciales](../../assets/reportes/clientes/1.17-CLI1H-FILTER.png){ align = center }
+            ![Paso 3 Definición de filtros iniciales](../../assets/reportes/clientes/1.17-CLI1H-FILTER.png){ align=center }
             *Interfaz de gestión de envíos de aviso de cobro*
-            ![Paso 4 Interfaz de gestión de envíos de aviso de cobro](../../assets/reportes/clientes/CLI1H/CLI1HMainView.png){ align = center }
+            ![Paso 4 Interfaz de gestión de envíos de aviso de cobro](../../assets/reportes/clientes/CLI1H/CLI1HMainView.png){ align=center }
         </p>
 ---
 
@@ -35,11 +35,11 @@
     !!! note "Uso de la interfaz de gestión y envío en imágenes"
         <p style="text-align:center">
             *Interfaz principal de gestión y envío de email de avisos de cobro*
-            ![Interfaz principal de gestión y envío de email de avisos de cobro](../../assets/reportes/clientes/CLI1H/CLI1HMainView.png){align = center }
+            ![Interfaz principal de gestión y envío de email de avisos de cobro](../../assets/reportes/clientes/CLI1H/CLI1HMainView.png){align=center }
             *Filtros de búsqueda por columna*
-            ![Filtros de búsqueda por columna](../../assets/reportes/clientes/CLI1H/CLI1HMColumnFilter.png){ align = center }
+            ![Filtros de búsqueda por columna](../../assets/reportes/clientes/CLI1H/CLI1HMColumnFilter.png){ align=center }
             *Guardar /cargar vista*
-            ![Vistas guardadas](../../assets/reportes/clientes/CLI1H/CLI1HSaveView.png){ align = center }
+            ![Vistas guardadas](../../assets/reportes/clientes/CLI1H/CLI1HSaveView.png){ align=center }
         </p>
 ---
 
@@ -58,15 +58,15 @@
     !!! note "Configuración y envío de correos en imágenes"
         <p style="text-align:center">
             *Configuración de cuenta*
-            ![Configuración de cuenta](../../assets/reportes/clientes/CLI1H/CLI1HAccountSettings.png){align = center }
+            ![Configuración de cuenta](../../assets/reportes/clientes/CLI1H/CLI1HAccountSettings.png){align=center }
             *Editar mensaje de correo*
-            ![Editar mensaje](../../assets/reportes/clientes/CLI1H/CLI1HEditMessage.png){ align = center }
+            ![Editar mensaje](../../assets/reportes/clientes/CLI1H/CLI1HEditMessage.png){ align=center }
             *Envío individual*
-            ![Envío individual](../../assets/reportes/clientes/CLI1H/CLI1HSendIndividual.png){ align = center }
+            ![Envío individual](../../assets/reportes/clientes/CLI1H/CLI1HSendIndividual.png){ align=center }
             *Envío masivo*
-            ![Envío masivo](../../assets/reportes/clientes/CLI1H/CLI1HSendMass.png){ align = center }
+            ![Envío masivo](../../assets/reportes/clientes/CLI1H/CLI1HSendMass.png){ align=center }
             *Resultado del envío*
-            ![Resultado del envío](../../assets/reportes/clientes/CLI1H/CLI1HSendResult.png){ align = center }
+            ![Resultado del envío](../../assets/reportes/clientes/CLI1H/CLI1HSendResult.png){ align=center }
         </p>
 ---
 
@@ -78,9 +78,16 @@
     !!! note "Configuración y envío de correos en imágenes"
         <p style="text-align:center">
             *Carpeta para PDF's*
-            ![Carpeta para PDF's](../../assets/reportes/clientes/CLI1H/CLI1HFolderSettings.png){align = center }
+            ![Carpeta para PDF's](../../assets/reportes/clientes/CLI1H/CLI1HFolderSettings.png){align=center }
             *Impresión directa*
-            ![Impresión directa](../../assets/reportes/clientes/CLI1H.png){ align = center }
+            ![Impresión directa](../../assets/reportes/clientes/CLI1H.png){ align=center }
             **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/clientes/CLI1H.PDF){ .md-button }**
         </p>
+
 ---
+
+## 🔗 Módulos relacionados
+
+- [Cobros](/modulos/Cobros/) — Gestión de cobros y comisiones
+- [Facturación](/modulos/Facturacion/) — Generación de comprobantes de venta
+- [Integraciones de Email](/modulos/Integraciones/) — Configuración de cuentas de correo

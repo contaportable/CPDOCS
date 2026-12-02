@@ -6,6 +6,9 @@ description: Resumen de categorías de reportes de clientes incluídos en ContaP
 
 Esta página reúne el detalle de los reportes incluídos en la categoría de clientes en el sistema **ContaPortable**.
 
+!!! note "Eventos de Retorno"
+    Los reportes de movimientos y documentos emitidos, de saldos por antigüedad y de resúmenes/estadísticas de venta de esta categoría descuentan automáticamente los montos de los documentos que tengan un **Evento de Retorno** aplicado en el periodo consultado. Ver [Eventos de Retorno en reportes](../../modulos/Informes_anexos/F07/eventos_retorno_en_reportes.md).
+
 <!-- Se agrega el código mermaid para diagramar las subcategorías de clientes -->
 !!! tip "Diagrama de las subcategorías contenidas en **Reportes de clientes**"
     ``` mermaid
@@ -37,7 +40,7 @@ Esta página reúne el detalle de los reportes incluídos en la categoría de cl
     ```
 ---
 
-## **1. Movimientos**
+## 📋 **1. Movimientos**
 
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de movimientos -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Movimientos**"
@@ -101,12 +104,15 @@ Esta página reúne el detalle de los reportes incluídos en la categoría de cl
 
     Es posible exportarlo a formato Excel, ya sea de forma agrupada (Esquematizado) o detallada (Plano).
 
-Vista previa del reporte **![Reporte de listado de movimientos por cliente](../../assets/reportes/clientes/CLI11.png){ align = center }**
+Vista previa del reporte **![Reporte de listado de movimientos por cliente](../../assets/reportes/clientes/CLI11_ISSUE.png){ align=center }**
 
 ??? abstract "1.1 Movimientos por cliente - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/clientes/CLI11.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/clientes/CLI11_CON.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/clientes/CLI11_PLN.xlsx){ .md-button }**
+
+!!! note "Invalidaciones de DTE fuera de periodo"
+    Cuando un DTE se invalida en un periodo posterior al de su emisión, el reporte presenta el total en la columna de abono (Haber) del periodo en que ocurrió la invalidación.
 
 ---
 
@@ -128,6 +134,12 @@ Vista previa del reporte **![Reporte de listado de facturas pendientes por clien
 ??? abstract "1.2 Facturas pendientes por cliente - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/clientes/CLI12.PDF){ .md-button }**
     - **[Descargar versión Excel :material-microsoft-excel:](../../assets/reportes/clientes/CLI12.xlsx){ .md-button }**
+
+!!! note "Qué registros incluye"
+    El reporte lista únicamente los documentos con saldo pendiente: los que quedaron en $0 no aparecen en el listado.
+
+!!! info "Reporte relacionado — CLI19"
+    El reporte de facturas pendientes de cobro (CLI19) incluye las **notas de débito** relacionadas al calcular los saldos pendientes.
 
 ---
 
@@ -221,6 +233,11 @@ Vista previa del reporte **![Reporte de listado de documentos emitidos](../../as
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/clientes/CLI17.PDF){ .md-button }**
     - **[Descargar versión Excel :material-microsoft-excel:](../../assets/reportes/clientes/CLI17_PLN.xlsx){ .md-button }**
 
+!!! note "Correo electrónico mostrado"
+    La columna de correo electrónico toma el dato del contacto marcado como **principal** del cliente. Si el cliente no tiene ninguno marcado, el sistema asigna uno automáticamente para que la columna no quede vacía.
+
+    Puede revisar y ajustar los contactos desde la [gestión de clientes](../../modulos/facturacion/gestion_clientes.md#3-gestion-de-contactos).
+
 ---
 
 ### 1.11 Reporte de productos vendidos
@@ -282,7 +299,7 @@ Vista previa del reporte **![Reporte de listado de facturas de sujeto excluido e
     - Permite incluir servicios (Línea descriptivas sin código vinculado)
     - Departamento (Centro de costo)
 
-    **![Filtros de reporte listado de cotizaciones emitidas](../../assets/reportes/clientes/1.13-COT-LIST-FILTER.png){ align=left }**
+    **![Filtros de reporte listado de cotizaciones emitidas](../../assets/reportes/clientes/1.13-COT-LIST-FILTER.png){ align=center }**
 
     El reporte de listado de cotizaciones puede ser ordenado por las siguientes columnas:
 
@@ -302,7 +319,7 @@ Vista previa del reporte **![Reporte de listado de facturas de sujeto excluido e
 
     Es posible exportarlo a formato Excel, ya sea de forma agrupada (Esquematizado) o detallada (Plano).
 
-Vista previa del reporte **![Reporte de listado de cotizaciones emitidas](../../assets/reportes/clientes/1.13-COT-LIST.png){ align=left }**
+Vista previa del reporte **![Reporte de listado de cotizaciones emitidas](../../assets/reportes/clientes/1.13-COT-LIST.png){ align=center }**
 
 ??? abstract "1.13 Listado de cotizaciones emitidas - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/clientes/1.13-COT-LIST.pdf){ .md-button }**
@@ -353,6 +370,9 @@ Vista previa del reporte **![Reporte de listado de comprobantes con documentos r
     Para más información, consulte:
     **[Interfaz de gestión y envío de avisos de cobro :material-arrow-right-bold-box-outline:](CLI1H.md){ .md-button}** 
 
+    !!! info "Reporte tradicional de aviso de cobro (CLI1A)"
+        El reporte tradicional de aviso de cobro (CLI1A) permite personalizar el **teléfono** y el **correo electrónico** que se muestran en el aviso y en el correo enviado al cliente.
+
 Vista previa del reporte **![Reporte de gestión y envío de email de avisos de cobro](../../assets/reportes/clientes/CLI1H.png){ align = center }**
 
 ??? abstract "1.17 Gestión y envío de email de avisos de cobro - Descargas de ejemplo"
@@ -381,11 +401,66 @@ Vista previa del reporte **![Reporte Ventas por familia](../../assets/reportes/c
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/clientes/CLI1I.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/clientes/CLI1I_CON.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/clientes/CLI1I_PLN.xlsx){ .md-button }**
+
+!!! info "Disponibilidad del reporte"
+    Este reporte (CLI1I) puede mostrarse u ocultarse del listado de reportes de clientes mediante un parámetro de configuración. Si no lo encuentra, consúltelo con su administrador.
+
 ---
 
-## **2. Saldos por antigüedad**
+## ⏳ **2. Saldos por antigüedad**
 
-## **3. Resúmenes y estadísticas de venta**
+!!! info "Montos elevados"
+    Los reportes de antigüedad de saldos admiten totales en millones sin truncar las cifras, por lo que pueden usarse en carteras de cualquier tamaño.
+
+!!! note "Exportaciones invalidadas en un mes posterior (CLI21 a CLI25)"
+    En los reportes de antigüedad de saldos a 30, 60, 90, 120 y 150 días (CLI21 a CLI25), cuando una factura de exportación se invalida en un mes posterior, el cargo original se conserva en el periodo en que se emitió y la reversión se muestra aparte. Antes el reporte solo mostraba el valor negativo. Además, el reporte a 30 días (CLI21) mostraba la lista sin ningún cargo; ya se corrigió.
+
+<!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de saldos por antigüedad -->
+!!! tip "Diagrama de los reportes contenidos en la subcategoría **Saldos por antigüedad**"
+    ``` mermaid
+    graph LR
+      A[Saldos por antigüedad]:::root
+
+      subgraph "Listado de reportes:"
+
+        B[2.1 Antigüedad de saldos a 30 días]
+        C[2.2 Antigüedad de saldos - formato Infored]
+      end
+
+      A --> B
+      A --> C
+
+    click B "#21-antiguedad-de-saldos-a-30-dias" "Ir a antigüedad de saldos a 30 días"
+    click C "#22-antiguedad-de-saldos-formato-infored" "Ir a antigüedad de saldos - formato Infored"
+    ```
+---
+
+### 2.1 Antigüedad de saldos a 30 días
+
+!!! info "Descripción del reporte"
+    Este reporte muestra los saldos pendientes de cobro por cliente, agrupados en tres rangos de antigüedad (0-30, 30-60 y más de 60 días), puede ser filtrado por medio de los siguientes parámetros:
+
+    - Fecha de corte
+    - Clientes (Todos o bloques)
+
+    Es posible exportarlo a formato Excel.
+
+---
+
+### 2.2 Antigüedad de saldos - formato Infored
+
+!!! info "Descripción del reporte"
+    Este reporte muestra los saldos pendientes de cobro por cliente en el formato requerido para el reporte a centrales de riesgo (Infored), puede ser filtrado por medio de los siguientes parámetros:
+
+    - Fecha de corte
+    - Clientes (Todos o bloques)
+    - Departamento
+
+    Es posible exportarlo a formato Excel.
+
+---
+
+## 📈 **3. Resúmenes y estadísticas de venta**
 
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de estadísticas -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Resúmenes y estadísticas de venta**"
@@ -397,13 +472,22 @@ Vista previa del reporte **![Reporte Ventas por familia](../../assets/reportes/c
 
         B[3.1 Clientes con más facturación CLI31]
         C[3.2 Estadísticas CLI32]
+        D[3.3 Ventas por cliente]
+        E[3.4 Concepto en facturas]
+        F[3.5 Ventas por departamento]
       end
 
       A --> B
       A --> C
+      A --> D
+      A --> E
+      A --> F
 
     click B "#31-clientes-con-mas-facturacion-cli31" "Ir a Clientes con más facturación"
     click C "#32-estadisticas-cli32" "Ir a Estadísticas"
+    click D "#33-ventas-por-cliente" "Ir a ventas por cliente"
+    click E "#34-concepto-en-facturas" "Ir a concepto en facturas"
+    click F "#35-ventas-por-departamento" "Ir a ventas por departamento"
     ```
 ---
 
@@ -413,7 +497,7 @@ Vista previa del reporte **![Reporte Ventas por familia](../../assets/reportes/c
     Este reporte permite visualizar un top de los clientes con mayor facturación.
     Se ha habilitado la **Exportación a Excel**.
 
-Vista previa del reporte **![TODO: Insertar Imagen - Reporte CLI31](../../assets/reportes/clientes/CLI31.png){ align = center }**
+Vista previa del reporte **![TODO: Insertar Imagen - Reporte de clientes con más facturación](../../assets/reportes/clientes/CLI31.png){ align = center }**
 
 ---
 
@@ -423,9 +507,73 @@ Vista previa del reporte **![TODO: Insertar Imagen - Reporte CLI31](../../assets
     Reporte complementario de estadísticas de venta.
     Se ha habilitado la **Exportación a Excel**.
 
-Vista previa del reporte **![TODO: Insertar Imagen - Reporte CLI32](../../assets/reportes/clientes/CLI32.png){ align = center }**
+Vista previa del reporte **![TODO: Insertar Imagen - Reporte de estadísticas de venta](../../assets/reportes/clientes/CLI32.png){ align = center }**
 
-## **5. Control de cobros y comisiones**
+---
+
+### 3.3 Ventas por cliente
+
+!!! info "Descripción del reporte"
+    Este reporte muestra el total facturado agrupado por cliente y departamento en un rango de fechas, puede ser filtrado por medio de los siguientes parámetros:
+
+    - Rango de fechas
+    - Clientes (Todos o bloques)
+
+    Es posible exportarlo a formato Excel.
+
+---
+
+### 3.4 Concepto en facturas
+
+!!! info "Descripción del reporte"
+    Este reporte muestra un resumen de los conceptos (productos o servicios) facturados en un rango de fechas, con la cantidad, precio promedio y monto total de cada concepto, puede ser filtrado por medio de los siguientes parámetros:
+
+    - Rango de fechas
+    - Clientes (Todos o bloques)
+
+    Es posible exportarlo a formato Excel.
+
+---
+
+### 3.5 Ventas por departamento
+
+!!! info "Descripción del reporte"
+    Este reporte muestra en formato de gráfica el total de ventas agrupado por departamento (centro de costo) en un rango de fechas.
+
+---
+
+## ⏳ **4. Antigüedad de saldos por factura**
+
+<!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de antigüedad de saldos por factura -->
+!!! tip "Diagrama de los reportes contenidos en la subcategoría **Antigüedad de saldos por factura**"
+    ``` mermaid
+    graph LR
+      A[Antigüedad de saldos por factura]:::root
+
+      subgraph "Listado de reportes:"
+
+        B[4.1 Antigüedad de saldos de clientes a 60 días]
+      end
+
+      A --> B
+
+    click B "#41-antiguedad-de-saldos-de-clientes-a-60-dias" "Ir a antigüedad de saldos de clientes a 60 días"
+    ```
+---
+
+### 4.1 Antigüedad de saldos de clientes a 60 días
+
+!!! info "Descripción del reporte"
+    Este reporte muestra el detalle, factura por factura, de los saldos pendientes de cobro por cliente, agrupados en seis rangos de antigüedad (al vencimiento, 0-15, 15-30, 30-45, 45-60 y más de 60 días). Incluye información del documento como número de control y código de generación, puede ser filtrado por medio de los siguientes parámetros:
+
+    - Fecha de corte
+    - Clientes (Todos o bloques)
+
+    Es posible exportarlo a formato Excel.
+
+---
+
+## 💵 **5. Control de cobros y comisiones**
 
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de Control de cobros y comisiones -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Control de cobros y comisiones**"
@@ -490,7 +638,7 @@ Vista previa del reporte
 
 ---
 
-## **6. Información de clientes**
+## 👥 **6. Información de clientes**
 
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de Información de clientes -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Información de clientes**"
@@ -523,7 +671,7 @@ Vista previa del reporte
     - Clientes (Todos o bloques)
     - Departamento (centro de costo)
 
-    **![Filtros de reporte listado de cotizaciones emitidas](../../assets/reportes/clientes/6.11-CLI61-FILTER.png){ align=left }**
+    **![Filtros de reporte listado de cotizaciones emitidas](../../assets/reportes/clientes/6.11-CLI61-FILTER.png){ align=center }**
 
     El reporte de listado de clientes puede ser ordenado por las siguientes columnas:
 
@@ -598,8 +746,17 @@ Vista previa del reporte **![Reporte de listado de clientes con información de 
 
     De la misma forma es posible exportarlo a formato Excel.
 
-Vista previa del reporte **![Reporte de listado de clientes con información de contactos](../../assets/reportes/clientes/CLI63.png){ align= center }**
+Vista previa del reporte **![Reporte de listado de clientes con información de contactos](../../assets/reportes/clientes/CLI63.png){ align=center }**
 
 ??? abstract "6.3 Listado de clientes con información de contactos - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/clientes/CLI63.PDF){ .md-button }**
     - **[Descargar versión Excel (Puede usarse como plantilla de importación de clientes) :material-microsoft-excel:](../../assets/reportes/clientes/CLI63_EXCEL.xlsx){ .md-button }**
+
+---
+
+## 🔗 Módulos relacionados
+
+- [Facturación](/modulos/Facturacion/) — Generación de comprobantes de venta
+- [Cobros](/modulos/Cobros/) — Gestión de pagos y comisiones
+- [Inventario](/modulos/Inventario/) — Información de productos vendidos
+

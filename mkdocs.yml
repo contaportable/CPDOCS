@@ -102,6 +102,7 @@ nav:
         - Informes/Anexos: Parametros/Modulos/Informes_anexos/ParametrosEnAnexos.md
         - Inventario: Parametros/Modulos/Inventario/ParametrosInventario.md
         - Generales: Parametros/ParametrosGenerales.md
+        - Activar Informes/Anexos en sistemas de facturación: Parametros/Modulos/Facturación/activarModInformes.md
       - 📊Reportes:
         - Introducción: Reports/reportes.md
         - Clientes: 
@@ -178,6 +179,9 @@ extra_javascript:
 
 extra:
   analytics:
+    # Google Analytics 4: quite el # y escriba el ID de medición (G-XXXXXXXXXX).
+    # provider: google
+    # property: G-XXXXXXXXXX
     feedback:
       title: "¿Te fue útil esta página?"
       ratings:

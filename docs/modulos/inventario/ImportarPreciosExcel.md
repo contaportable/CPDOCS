@@ -82,6 +82,15 @@ La vista previa muestra, para cada fila del archivo:
 | Precio 1, 2 y 3 | Precios que trae el archivo. Las celdas en blanco corresponden a precios que **no** se van a modificar. |
 | Detalle | Explicación de lo que hará el sistema con esa fila, o el motivo por el que no la aplicará. |
 
+### 🧩 Elegir los campos a actualizar <span class="estado estado-nuevo" data-hasta="2027-01-31">Nuevo</span>
+
+Antes de aplicar, use las casillas **Actualizar** para elegir qué campos se escriben en el inventario: **Nombre**, **Precio 1**, **Precio 2** y **Precio 3**. Un campo sin marcar no cambia, aunque el archivo traiga un dato para él.
+
+La vista previa se recalcula al cambiar cualquiera de las casillas. Revise la columna **Detalle** para confirmar qué campos se van a actualizar en cada fila.
+
+!!! tip "Vista previa con el detalle de campos"
+    ![Vista previa de la importación con la columna Detalle, que indica cuántos campos se actualizarán en cada fila](../../assets/Inventario/importarPrecios/07_vista_previa_detalle_campos.png){ align=center }
+
 ### Estados posibles
 
 | Estado | Significado | Qué hacer |

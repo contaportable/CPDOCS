@@ -6,6 +6,17 @@ description: Resumen de categorías de reportes de inventario incluídos en Cont
 
 Esta página reúne el detalle de los reportes incluídos en la categoría de inventario en el sistema **ContaPortable**.
 
+!!! note "Eventos de Retorno"
+    El reporte [Listado para inventario](#12-listado-para-inventario) descuenta automáticamente las cantidades de los documentos que tengan un **Evento de Retorno** aplicado en el periodo consultado. Ver [Eventos de Retorno en reportes](../../modulos/Informes_anexos/F07/eventos_retorno_en_reportes.md).
+
+!!! tip "Filtrar por código de inventario o por familia"
+    En la pantalla de filtros de esta categoría (y todas sus subcategorías) se agregó el selector **Tipo de filtro: Producto / Familia**, ubicado junto al bloque de códigos.
+
+    - **Producto** (opción por defecto): el rango o bloque de códigos que ingrese se busca y se aplica sobre los **códigos de inventario**, igual que antes.
+    - **Familia**: el rango o bloque se busca y se aplica sobre los **códigos de familia de inventario**. Al buscar un código en este modo, el buscador muestra el listado de familias en lugar del listado de productos, y solo admite un código de familia por bloque.
+
+    Este selector le permite extraer cualquiera de los reportes de esta página consolidados por familia, sin necesidad de conocer de memoria los códigos de inventario que pertenecen a cada una.
+
 <!-- Se agrega el código mermaid para diagramar las subcategorías de inventario -->
 !!! tip "Diagrama de las subcategorías contenidas en **Reportes de inventario**"
     ``` mermaid
@@ -33,11 +44,14 @@ Esta página reúne el detalle de los reportes incluídos en la categoría de in
 
 !!! warning "**Recálculo de costos**"
     Es importante tomar en cuenta realizar el recálculo de costos, esto se puede realizar por medio del botón que **se señala en la imagen adjunta**, con esto se habilitará la opción **"Imprimir"**
-    ![Botón "Recalcular costos"](../../assets/reportes/inventario/1.1-existences-filter.png){ .align=left }
+    ![Botón "Recalcular costos"](../../assets/reportes/inventario/1.1-existences-filter.png){ .align=center }
 
 ---
 
-## **1. Movimientos**
+## 📦 **1. Movimientos**
+
+!!! tip "Filtros disponibles en esta subcategoría"
+    El reporte de **salidas de inventario** (INV34) admite filtrar por **departamento**, y el **resumen de entradas y salidas por código** (INV35) admite filtrar por rangos e incluye una fila de totales al final del listado.
 
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de movimientos -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Movimientos**"
@@ -80,14 +94,14 @@ Esta página reúne el detalle de los reportes incluídos en la categoría de in
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de existencias](../../assets/reportes/inventario/1.1-existences-report.png){ align=left }**
+Vista previa del reporte **![Reporte de existencias](../../assets/reportes/inventario/INV11_ISSUE.png){ align=center }**
 
 ??? abstract "1.1 Existencias - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/1.1-EXISTENCES-REPORT.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/1.1-EXISTENCES-REPORT_CON.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/1.1-EXISTENCES-REPORT_Pln.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
@@ -103,14 +117,14 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de listado para inventario](../../assets/reportes/inventario/1.2-INVENTORY-LIST-REPORT.png){ align=left }**
+Vista previa del reporte **![Reporte de listado para inventario](../../assets/reportes/inventario/1.2-INVENTORY-LIST-REPORT.png){ align=center }**
 
 ??? abstract "1.2 Listado para inventario - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/1.2-INVENTORY-LIST-REPORT.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/1.2-INVENTORY-LIST-REPORT_Con.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/1.2-INVENTORY-LIST-REPORT_Pln.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
@@ -133,7 +147,7 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
     - Bodega
     - Departamento
 
-Vista previa del reporte **![Reporte de salidas por clientes](../../assets/reportes/inventario/1.4-SALES-BY-CUSTOMER.png){ align=left }**
+Vista previa del reporte **![Reporte de salidas por clientes](../../assets/reportes/inventario/1.4-SALES-BY-CUSTOMER.png){ align=center }**
 
 ??? abstract "1.4 Salidas por clientes - Descargas de ejemplo"
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/1.4-SALES-BY-CUSTOMER_CON.xlsx){ .md-button }**
@@ -153,7 +167,7 @@ Vista previa del reporte **![Reporte de salidas por clientes](../../assets/repor
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de existencias (Alerta de mínimos)](../../assets/reportes/inventario/1.5-EXISTENCES-MIN-ALERT.png){ align=left }**
+Vista previa del reporte **![Reporte de existencias (Alerta de mínimos)](../../assets/reportes/inventario/1.5-EXISTENCES-MIN-ALERT.png){ align=center }**
 
 ??? abstract "1.5 Existencias (Alerta de mínimos) - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/1.5_EXISTENCES_MIN_ALERT.PDF){ .md-button }**
@@ -162,7 +176,7 @@ Vista previa del reporte **![Reporte de existencias (Alerta de mínimos)](../../
 
 ---
 
-## **2. Documentos de inventario**
+## 📄 **2. Documentos de inventario**
 
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de documentos de inventario -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Documentos de inventario**"
@@ -201,14 +215,14 @@ Vista previa del reporte **![Reporte de existencias (Alerta de mínimos)](../../
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de movimientos en ordenes de compra](../../assets/reportes/inventario/2.1-PURCHASES-ORDER-MOVEMENTS.png){ align=left }**
+Vista previa del reporte **![Reporte de movimientos en ordenes de compra](../../assets/reportes/inventario/2.1-PURCHASES-ORDER-MOVEMENTS.png){ align=center }**
 
 ??? abstract "2.1 Movimientos en ordenes de compra - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/2.1-PURCHASES-ORDER-MOVEMENTS.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/2.1-PURCHASES-ORDER-MOVEMENTS_CON.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/2.1-PURCHASES-ORDER-MOVEMENTS_PLN.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
@@ -225,14 +239,14 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de movimientos en requisiciones](../../assets/reportes/inventario/2.2-REQUEST-MOVEMENTS.png){ align=left }**
+Vista previa del reporte **![Reporte de movimientos en requisiciones](../../assets/reportes/inventario/2.2-REQUEST-MOVEMENTS.png){ align=center }**
 
 ??? abstract "2.2 Movimientos en requisiciones - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/2.2-REQUEST-MOVEMENTS.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/2.2-REQUEST-MOVEMENTS_CON.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/2.2-REQUEST-MOVEMENTS_PLN.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
@@ -249,17 +263,25 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 
     Es posible exportarlo a formato Excel, ya sea de forma detallada (Plano).
 
-Vista previa del reporte **![Reporte de OC por proyecto](../../assets/reportes/inventario/2.3-PURCHASES-ORDER-MOVEMENT-BY-PROJECT.png){ align=left }**
+Vista previa del reporte **![Reporte de OC por proyecto](../../assets/reportes/inventario/2.3-PURCHASES-ORDER-MOVEMENT-BY-PROJECT.png){ align=center }**
 
 ??? abstract "2.3 Movimientos en ordenes de compra por proyecto - Descargas de "
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/2.3-PURCHASES-ORDER-MOVEMENTS-BY-PROJECT.PDF){ .md-button }**
     - **[Descargar versión Excel (Detallado) :material-microsoft-excel:](../../assets/reportes/inventario/2.3-PURCHASES-ORDER-MOVEMENTS-BY-PROJECT.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
-## **3. Inventario costeados**
+## 💲 **3. Inventario costeados**
+
+!!! info "Cómo se calcula el costo en estos reportes"
+    - El costo promedio se recalcula correctamente aun cuando la existencia del producto llega a cero.
+    - Los documentos invalidados en un periodo posterior no generan costos negativos.
+    - En los reportes de movimientos, la columna de referencia muestra el **código principal de inventario** y no el código de barras, de modo que el producto se identifique de forma única aunque tenga varios códigos de barras asociados.
+
+!!! warning "Actualice el cálculo de costos antes de consultar"
+    Estos reportes leen los movimientos ya calculados. Ejecute la actualización de costos y movimientos del período antes de generarlos.
 
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de reportes de inventario costeados -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Reportes de inventario costeados**"
@@ -311,14 +333,14 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de existencias de inventario costeado](../../assets/reportes/inventario/3.1-existences-report.png){ align=left }**
+Vista previa del reporte **![Reporte de existencias de inventario costeado](../../assets/reportes/inventario/3.1-existences-report.png){ align=center }**
 
 ??? abstract "3.1 Existencias de inventario costeado - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/3.1-EXISTENCES-REPORT.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/3.1-EXISTENCES-REPORT_CON.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/3.1-EXISTENCES-REPORT_PLN.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
@@ -334,14 +356,17 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de movimientos de inventario costeado](../../assets/reportes/inventario/3.2-MOVEMENTS-report.png){ align=left }**
+!!! note "Número de control, código de generación y saldo final"
+    El reporte incluye el **número de control** de cada documento y el **código de generación** completo. La columna **Saldo Final** —saldo del código valorizado al costo promedio— se incluye tanto en la vista previa como en ambas exportaciones a Excel.
+
+Vista previa del reporte **![Reporte de movimientos de inventario costeado](../../assets/reportes/inventario/3.2-MOVEMENTS-report.png){ align=center }**
 
 ??? abstract "3.2 Movimientos de inventario costeado - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/3.2-MOVEMENTS-REPORT.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/3.2-MOVEMENTS-REPORT_CON.XLSX){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/3.2-MOVEMENTS-REPORT_PLN.XLSX){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
@@ -357,14 +382,14 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de entradas de inventario costeado](../../assets/reportes/inventario/3.3-ENTRIES-report.png){ align=left }**
+Vista previa del reporte **![Reporte de entradas de inventario costeado](../../assets/reportes/inventario/3.3-ENTRIES-report.png){ align=center }**
 
 ??? abstract "3.3 Entradas de inventario costeado - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/3.3-ENTRIES-REPORT.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/3.3-ENTRIES-REPORT_CON.XLSX){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/3.3-ENTRIES-REPORT_PLN.XLSX){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
@@ -377,36 +402,54 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
     - Código (Todos o bloques)
     - Familia (Todas o bloques)
     - Incluir o no recetas y kits
+    - Tipo de documento (solo en este reporte, INV34)
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de salidas de inventario costeado](../../assets/reportes/inventario/3.4-Outgoing-report.png){ align=left }**
+!!! tip "Filtro por tipo de documento (INV34)"
+    Al abrir este reporte, el formulario de filtros muestra el selector **Tipo de documento**, que permite limitar las salidas al documento que las originó. Las opciones son:
+
+    - **[TODOS]** (opción predeterminada)
+    - Nota de Remisión (NR / 14)
+    - Factura Consumidor Final (FCF / 09)
+    - Comprobante de Crédito Fiscal (CCF / 10)
+    - Factura de Exportación (FEXE / 13)
+    - Requisición de Almacén (RA)
+    - Orden de Ajuste (OA)
+    - Devolución a Proveedor (DV)
+
+    Cuando se elige un tipo de documento, el encabezado del reporte agrega la línea **Tipo de documento:** con el tipo elegido.
+
+Vista previa del reporte **![Reporte de salidas de inventario costeado](../../assets/reportes/inventario/3.4-Outgoing-report.png){ align=center }**
 
 ??? abstract "3.4 Salidas de inventario costeado - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/3.4-OUTGOINGS-REPORT.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/3.4-OUTGOINGS-REPORT_CON.XLSX){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/3.4_OUTGOINGS_REPORT_PLN.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
 ### 3.5 Análisis de inventario
 
 !!! info "Descripción del reporte"
-    Este reporte muestra un formato que es únicamente exportable a Excel que contiene un análisis de inventario, puede ser filtrado por medio de los siguientes parámetros:
+    Este reporte muestra un formato que contiene un análisis de inventario, puede ser filtrado por medio de los siguientes parámetros:
 
     - Fecha
     - Código (Todos o bloques)
     - Familia (Todas o bloques)
     - Incluir o no recetas y kits
 
-Vista previa del reporte **![Reporte de análisis de inventario costeado](../../assets/reportes/inventario/3.5-Inventory-analisis-report.png){ align=left }**
+!!! tip "Formatos de exportación"
+    Este reporte puede exportarse a **Excel** y a **PDF** directamente desde su vista previa.
+
+Vista previa del reporte **![Reporte de análisis de inventario costeado](../../assets/reportes/inventario/3.5-Inventory-analisis-report.png){ align=center }**
 
 ??? abstract "3.5 Análisis de inventario costeado - Descargas de ejemplo"
     - **[Descargar versión Excel (Detallado) :material-microsoft-excel:](../../assets/reportes/inventario/3.5-Inventory-analisis.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
@@ -422,14 +465,14 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de resumen de movimientos de inventario costeado](../../assets/reportes/inventario/3.6-MOVEMENTS-SUMMARY-report.png){ align=left }**
+Vista previa del reporte **![Reporte de resumen de movimientos de inventario costeado](../../assets/reportes/inventario/3.6-MOVEMENTS-SUMMARY-report.png){ align=center }**
 
 ??? abstract "3.6 Resumen de movimientos de inventario costeado - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/3.6-MOVEMENTS-7SUMMARY-REPORT.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/3.6-MOVEMENTS-SUMMARY-REPORT-CON.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/3.6-MOVEMENTS-SUMMARY-REPORT-PLN.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
@@ -444,14 +487,17 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de movimientos de inventario costeado (Incluye el lote y fecha de vencimiento)](../../assets/reportes/inventario/3.7-MOVEMENTS-EXPIRE-DATE-report.png){ align=left }**
+!!! note "Número de control, código de generación y saldo final"
+    El reporte incluye el **número de control** de cada documento y el **código de generación** completo. La columna **Saldo Final** —saldo del código valorizado al costo promedio— se incluye tanto en la vista previa como en ambas exportaciones a Excel.
+
+Vista previa del reporte **![Reporte de movimientos de inventario costeado (Incluye el lote y fecha de vencimiento)](../../assets/reportes/inventario/3.7-MOVEMENTS-EXPIRE-DATE-report.png){ align=center }**
 
 ??? abstract "3.7 Reporte de movimientos de inventario costeado (Incluye el lote y fecha de vencimiento) - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/3.7-MOVEMENTS-EXPIRE-DATE-REPORT.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/3.7-MOVEMENTS_EXPIRE-DATE_CON.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/3.7-MOVEMENTS_EXPIRE-DATE_PLN.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
@@ -466,18 +512,18 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de movimientos de inventario de kardex](../../assets/reportes/inventario/3.8-KARDEX-MOVEMENTS-REPORT.png){ align=left }**
+Vista previa del reporte **![Reporte de movimientos de inventario de kardex](../../assets/reportes/inventario/3.8-KARDEX-MOVEMENTS-REPORT.png){ align=center }**
 
 ??? abstract "3.8 Reporte de movimientos de Kardex - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/3.8-KARDEX-MOVEMENTS-REPORT.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/3.8-KARDEX-MOVEMENTS-REPORT_CON.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/3.8-KARDEX-MOVEMENTS-REPORT_PLN.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
-## **4. Por marca y modelo**
+## 🏷️ **4. Por marca y modelo**
 
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de reportes de inventario costeados -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Reportes de inventario costeados**"
@@ -506,7 +552,7 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 !!! abstract "Filtros por marca y modelo"
     En esta categoría en particular se encuentran añadidos dos contenedores de filtros por marca y modelo, con los cuales se pueden establecer bloques de marcas y modelos para incluir en el reporte.
 
-    **![Filtros de categoría INV4](../../assets/reportes/inventario/4.1-MOVEMENTS-SUMMARY-BY-BRAND-MODEL-REPORT-FILTERS.png){ align=left }**
+    **![Filtros de categoría INV4](../../assets/reportes/inventario/4.1-MOVEMENTS-SUMMARY-BY-BRAND-MODEL-REPORT-FILTERS.png){ align=center }**
 
 ---
 
@@ -523,14 +569,14 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de movimientos agrupado por marca y modelo](../../assets/reportes/inventario/4.1-MOVEMENTS-SUMMARY-BY-BRAND-MODEL-REPORT.png){ align=left }**
+Vista previa del reporte **![Reporte de movimientos agrupado por marca y modelo](../../assets/reportes/inventario/4.1-MOVEMENTS-SUMMARY-BY-BRAND-MODEL-REPORT.png){ align=center }**
 
 ??? abstract "4.1 Reporte de movimientos agrupados por marca y modelo - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/4.1-MOVEMENTS-SUMMARY-BY-BRAND-MODEL-REPORT.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/4.1-MOVEMENTS-SUMMARY-BY-BRAND-MODEL-REPORT_CON.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/4.1-MOVEMENTS-SUMMARY-BY-BRAND-MODEL-REPORT_PLN.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
@@ -547,14 +593,14 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de movimientos de inventario por marca y modelo (incluye lote y fecha de vencimiento)](../../assets/reportes/inventario/4.2-MOVEMENTS-SUMMARY-BY-BRAND-MODEL-EXPIRE-DATE-REPORT.png){ align=left }**
+Vista previa del reporte **![Reporte de movimientos de inventario por marca y modelo (incluye lote y fecha de vencimiento)](../../assets/reportes/inventario/4.2-MOVEMENTS-SUMMARY-BY-BRAND-MODEL-EXPIRE-DATE-REPORT.png){ align=center }**
 
 ??? abstract "4.2 Reporte de movimientos de inventario por marca y modelo (incluye lote y fecha de vencimiento) - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/4.2-MOVEMENTS-SUMMARY-BY-BRAND-MODEL-EXPIRE-DATE-REPORT.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/4.2-MOVEMENTS-SUMMARY-BY-BRAND-MODEL-EXPIRE-DATE-REPORT_CON.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/4.2-MOVEMENTS-SUMMARY-BY-BRAND-MODEL-EXPIRE-DATE-REPORT_PLN.xlsx){ .md-button }**
 
-Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=left }**
+Puedes encontrar más información en el sitio oficial de **ContaPortable** **[Enlace en sitio ContaPortable :material-web:](https://www.contaportable.com/indice/vip-modulo-contable-reportes-contables/reporte-inventario-y-facturacion/#existencia){ .md-button align=center }**
 
 ---
 
@@ -570,9 +616,16 @@ Puedes encontrar más información en el sitio oficial de **ContaPortable** **[E
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![TODO: Insertar Imagen - Reporte INV43](../../assets/reportes/inventario/4.3-KARDEX-MOVEMENTS-BY-BRAND-MODEL-REPORT.png){ align=left }**
+Vista previa del reporte **![TODO: Insertar Imagen - Reporte de movimientos de Kardex por marca y modelo](../../assets/reportes/inventario/4.3-KARDEX-MOVEMENTS-BY-BRAND-MODEL-REPORT.png){ align=center }**
 
 ??? abstract "4.3 Reporte de movimientos de Kardex por marca y modelo - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/inventario/4.3-KARDEX-MOVEMENTS-BY-BRAND-MODEL-REPORT.PDF){ .md-button }**
     - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/inventario/4.3-KARDEX-MOVEMENTS-BY-BRAND-MODEL-REPORT_CON.xlsx){ .md-button }**
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/inventario/4.3-KARDEX-MOVEMENTS-BY-BRAND-MODEL-REPORT_PLN.xlsx){ .md-button }**
+
+---
+
+## 🔗 Módulos relacionados
+
+- [Inventario](/modulos/Inventario/) — Gestión de existencias, movimientos de Kardex
+- [Facturación](/modulos/Facturacion/) — Información de movimientos de ventas

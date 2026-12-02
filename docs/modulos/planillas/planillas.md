@@ -11,6 +11,10 @@
         D[3. Cuadratura y cálculo de ISSS]
         E[4. Planilla quincena 25]
         F[5. Exportación a CSV de pago]
+        G[6. Vacaciones y aguinaldo]
+        H[7. Ficha de empleado]
+        I[8. Reportes de nómina]
+        J[9. Segmentación de AFP en el catálogo de cuentas]
       end
 
       A --> B
@@ -18,12 +22,20 @@
       A --> D
       A --> E
       A --> F
+      A --> G
+      A --> H
+      A --> I
+      A --> J
 
     click B "#1-interfaz-principal-de-planillas" "Ir a Interfaz principal de planillas"
     click C "#2-funciones-y-caracteristicas-generales" "Ir a funciones generales"
     click D "#3-cuadratura-y-calculo-de-isss" "Ir a cálculo de ISSS"
     click E "#4-planilla-quincena-25" "Ir a planilla quincena 25"
     click F "#5-exportacion-a-csv-de-pago" "Ir a Exportación a CSV de pago"
+    click G "#6-vacaciones-y-aguinaldo" "Ir a vacaciones y aguinaldo"
+    click H "#7-ficha-de-empleado" "Ir a ficha de empleado"
+    click I "#8-reportes-de-nomina" "Ir a reportes de nómina"
+    click J "#9-segmentacion-de-afp-en-el-catalogo-de-cuentas" "Ir a segmentación de AFP"
     ```
 ---
 
@@ -90,6 +102,13 @@
     ![Mensaje sobre ajuste en el cálculo de deducción ISSS](../../assets/Planillas/PLN-ISSS-Calc-1.png)
     </p>
 
+!!! tip "Casos que conviene revisar"
+    El techo proporcional contempla los **meses de 31 días**, las quincenas con salarios de **$1,000 o más** y el redondeo del monto retenido. Verifique además que el período de la planilla tenga sus fechas completas antes de calcular, ya que el techo proporcional se determina a partir de ellas.
+
+!!! note "El techo mensual se aplica una sola vez por empleado"
+    - Si un empleado tiene **más de una fila de ISSS activa** en su ficha, el techo mensual se aplica **una sola vez**, sobre la suma de sus tasas, y no por cada fila.
+    - El acumulado de ISSS e ingresos del mes **considera todas las planillas del mismo mes**, no solo las de fecha inicial anterior a la que se está calculando. Si ya hay ISSS cobrado en otras planillas del mes, la planilla en cálculo no supera lo que todavía está disponible.
+
 ---
 
 ## 4. Planilla Quincena 25
@@ -127,7 +146,81 @@
 
 ---
 
-## 🗑️ 6. Eliminar todos los registros de una pestaña <span class="estado estado-nuevo" data-hasta="2027-01-31">Nuevo</span>
+## 6. Vacaciones y aguinaldo
+
+!!! abstract "Cálculo de vacaciones y aguinaldo"
+
+    - **Vacaciones con comisiones:** el cálculo de vacaciones considera las comisiones del empleado, de acuerdo con el **Artículo 182 del Código de Trabajo**.
+    - **Porcentaje personalizado de vacaciones:** cuando se define un porcentaje distinto al de ley, el monto resultante se registra como vacación y no como un ingreso adicional del empleado.
+    - **Aguinaldo exento:** el monto de aguinaldo se presenta con la máscara de **exento hasta $1,500**, conforme al tope legal vigente.
+    - **Cálculo proporcional:** el cheque para calcular el aguinaldo y la Quincena 25 de forma proporcional se activa desde los [Parámetros Generales](../../Parametros/ParametrosGenerales.md).
+
+---
+
+## 7. Ficha de empleado
+
+!!! abstract "Datos del empleado y plantilla de importación"
+
+    La ficha de empleado registra, además de sus datos laborales:
+
+    - **Correo electrónico** del empleado.
+    - **Descripción** de la planilla, para anotar observaciones del período.
+
+    <p style="text-align:center">
+    *Ficha de empleado con sus datos de contacto*
+    ![TODO: Insertar Imagen - Ficha de empleado con el campo de correo electrónico](../../assets/Planillas/PLN-Ficha-Empleado.png){ align=center }
+    </p>
+
+### Plantilla de importación de empleados
+
+La plantilla para importar empleados de forma masiva incluye las columnas de **banco**, **fecha de nacimiento** y **correo electrónico**, además de los datos laborales.
+
+!!! tip "Antes de importar"
+    Verifique que la plantilla no contenga filas vacías intercaladas y que los encabezados coincidan con los de la plantilla oficial, ya que ambos elementos determinan cómo se leen los datos.
+
+<p style="text-align:center">
+*Plantilla de importación de empleados*
+![TODO: Insertar Imagen - Plantilla de importación de empleados](../../assets/Planillas/PLN-Plantilla-Importacion.png){ align=center }
+</p>
+
+---
+
+## 8. Reportes de nómina
+
+!!! abstract "Reportes y exportación"
+
+    - **PLN12 y PLN22 — Deducciones de AFP:** los reportes agrupan las deducciones por AFP. Cuando los empleados alternan de AFP, cada AFP aparece en un solo grupo y ya no se repiten los grupos (por ejemplo, CONFÍA, CRECER, CONFÍA, CRECER...).
+    - **PLN24 — Detalle de ingresos y egresos:** presenta el desglose de ingresos y egresos de la planilla del período.
+    - **Exportación a Excel:** la exportación de las planillas incluye el **nombre de la empresa** y el **departamento** de cada empleado.
+
+<p style="text-align:center">
+*Reporte PLN24 — Detalle de ingresos y egresos*
+![TODO: Insertar Imagen - Reporte PLN24 de detalle de ingresos y egresos](../../assets/Planillas/PLN24-Detalle-Ingresos-Egresos.png){ align=center }
+</p>
+
+### Estados de la planilla única
+
+Sobre una planilla única puede **borrarla**, **restaurarla** y **declararla**, siguiendo los mismos estados de *en proceso*, *presentada* y *borrada* que utilizan los demás anexos del sistema.
+
+<p style="text-align:center">
+*Opciones de borrado, restauración y declaración de la planilla única*
+![TODO: Insertar Imagen - Opciones de estado de la planilla única](../../assets/Planillas/PLN-Estados-Planilla-Unica.png){ align=center }
+</p>
+
+---
+
+## 9. Segmentación de AFP en el catálogo de cuentas
+
+!!! abstract "Contabilización por AFP"
+
+    El catálogo de cuentas contables permite **segmentar las cuentas por AFP**, de modo que las cotizaciones de **AFP Crecer** y **AFP Confía** se contabilicen cada una en su propia cuenta.
+
+!!! tip "Revise la configuración antes de contabilizar"
+    Si las cotizaciones de ambas AFP están llegando a la misma cuenta, revise la segmentación configurada en el catálogo de cuentas antes de ejecutar la [contabilización automática](../contabilidad/contabilizacion_automatica.md).
+
+---
+
+## 🗑️ 10. Eliminar todos los registros de una pestaña <span class="estado estado-nuevo" data-hasta="2027-01-31">Nuevo</span>
 
 Cada pestaña de la planilla (**Planilla**, **Vacaciones**, **Aguinaldo** y **Quincena 25**) tiene el botón **Eliminar todo**. Sirve para vaciar la pestaña de una sola vez, sin eliminar empleado por empleado.
 

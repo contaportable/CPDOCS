@@ -49,6 +49,41 @@ description: Documentación de la funcionalidad de importación de archivos JSON
 !!! note "Detección de DTE ya importado"
     Se agrega una validación en el proceso de importación que detecta si el DTE que se intenta cargar ya fue importado previamente en otra Orden de Gasto u Orden de Compra. El sistema muestra un mensaje de alerta informando al usuario de la duplicidad antes de permitir el guardado.
 
+### ⛽ FOVIAL y COTRANS en órdenes de combustible
+
+!!! note "El total de la orden cuadra con el DTE"
+    Los DTE de combustible traen, además del neto y el IVA, los tributos **FOVIAL** y **COTRANS**. Al importar un Comprobante de Crédito Fiscal, el sistema los registra en los campos **FOVIAL** y **COTRANS** de la Orden de Gasto (en la parte inferior de la pantalla, junto a los totales) y los suma al total de la orden:
+
+    **Total = Neto + IVA + FOVIAL + COTRANS ± retención o percepción de IVA − retención de renta**
+
+    Antes estos tributos se omitían y la orden quedaba descuadrada frente al total del DTE (por ejemplo, por $2.94). Los campos pueden editarse manualmente y se validan contra el monto máximo permitido, igual que los demás montos de la orden.
+
+!!! info "Cantidad con hasta 6 decimales"
+    La **cantidad** de cada línea del detalle conserva hasta **6 decimales**, para que cantidades como 9.7859 galones no se redondeen a 2 decimales y el total cuadre con el DTE.
+
+!!! warning "Avisos al importar"
+    Después de importar, el sistema muestra un aviso cuando:
+
+    - El total del DTE es menor que el neto más el IVA.
+    - El FOVIAL y COTRANS calculados no coinciden con los tributos que trae el DTE.
+    - El DTE trae otros tributos distintos de FOVIAL, COTRANS e IVA: no se incluyen en la orden y el aviso indica sus códigos.
+
+    En estos casos, revise los montos antes de guardar.
+
+### 🧾 Sujeto Excluido importado en una Orden de Gasto
+
+!!! note "Sin duplicados en el F07 de compras ni en el Libro de Compras"
+    Cuando se importa en una Orden de Gasto una Factura de Sujeto Excluido (FSE, DTE 14), ese documento ya no se carga en el anexo **F07 Compras** con **Cargar DTE's generados**, ni se repite en el **Libro de Compras** si el mismo documento también existe en facturación. En el libro queda una sola fila, la de la factura, clasificada como **No sujetos del IVA**.
+
+    Un FSE que solo existe como orden de gasto no se carga en el F07 ni se lleva automáticamente al anexo F14; en ese caso agréguelo manualmente en el F14. Las Notas de Débito, los CCF y las Notas de Crédito siguen cargándose igual que antes.
+
+    Más detalle en [Anexos F07 - Generales](../Informes_anexos/F07/anexos_f07.md) y [Anexo F14](../Informes_anexos/F14/anexos_f14.md).
+
+### 🛫 Factura de Exportación (FEXE) <span class="estado estado-nuevo" data-hasta="2027-01-31">Nuevo</span>
+
+!!! note "Importar FEXE en Órdenes de Gasto"
+    La Orden de Gasto puede importar el JSON de una Factura de Exportación (FEXE, DTE 11), también en **Servicios Básicos**. Antes el sistema mostraba el aviso de que ese tipo de documento no se podía incluir.
+
 ---
 
 ## ⚙️ Configuración Requerida

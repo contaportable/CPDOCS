@@ -1,6 +1,6 @@
-<!---
-description: Documentación de las mejoras al módulo de Vehículos — selección de vehículo en Órdenes de Gasto (CB y RV) y filtros por tipo de gasto y vehículo en el reporte gerencial de mantenimiento. Issue #552.
---->
+---
+description: Reporte gerencial de mantenimiento de vehículos — filtros por tipo de gasto y por vehículo, columnas del detalle y exportación a Excel.
+---
 
 # Reporte de Mantenimiento de Vehículos
 
@@ -14,7 +14,8 @@ description: Documentación de las mejoras al módulo de Vehículos — selecci�
 ## 🎯 Objetivo
 
 !!! info "Propósito"
-    - Mejorar el reporte gerencial de mantenimiento para incluir gastos de combustible (antes solo mostraba reparaciones) y agregar un filtro por vehículo.
+    - Consultar en un solo reporte los gastos de **combustible (CB)** y de **reparación (RV)** de la flota, con filtro por vehículo.
+    - Disponer del detalle del gasto y de su exportación a Excel con la información necesaria para el análisis por unidad y por proyecto.
 
 ---
 
@@ -24,7 +25,7 @@ description: Documentación de las mejoras al módulo de Vehículos — selecci�
     - **Módulo:** Compras → Órdenes de Gasto (OG) — tipos CB (combustible) y RV (reparación de vehículo)
     - **Reportes:** Reportes Gerenciales → Vista detalle de mantenimiento de vehículos
     - **Funciones cubiertas:**
-        - Selección de vehículo en OG tipo CB y RV (campo VALID + VISTA)
+        - Selección de vehículo en OG tipo CB y RV
         - Filtro por tipo de OG (CB o RV) en reporte gerencial
         - Filtro por vehículo en reporte gerencial
         - Actualización dinámica de cuentas en dropdown según tipo seleccionado (CB o RV)
@@ -41,7 +42,7 @@ description: Documentación de las mejoras al módulo de Vehículos — selecci�
 !!! note "Extensión del reporte con filtros dinámicos"
     Se extiende la vista detalle del reporte gerencial de mantenimiento de vehículos para incluir:
 
-    - **Filtro por tipo de OG:** CB (combustible) o RV (reparación). Antes el reporte solo mostraba RV.
+    - **Filtro por tipo de OG:** CB (combustible) o RV (reparación).
     - **Filtro por vehículo:** permite consultar el historial de gastos de una unidad específica.
     - **Dropdown de cuentas dinámico:** las cuentas disponibles en el dropdown se actualizan según el tipo seleccionado (CB o RV), basadas en las cuentas asociadas a los documentos de ese tipo.
 
@@ -59,7 +60,19 @@ description: Documentación de las mejoras al módulo de Vehículos — selecci�
 
     ![Vista completa del reporte con todos los filtros activos](../../assets/reportes/reportesGerenciales/reporte_mantenimiento_vehiculos/reporte_vista_completa.png){ align=center }
 
-    ![Resultado final solventado](../../assets/reportes/reportesGerenciales/reporte_mantenimiento_vehiculos/resultado_solventado.png){ align=center }
+    ![Reporte de mantenimiento con los filtros aplicados](../../assets/reportes/reportesGerenciales/reporte_mantenimiento_vehiculos/resultado_solventado.png){ align=center }
+
+### 📋 Nuevas columnas en el detalle y en la exportación a Excel
+
+!!! note "Información adicional del gasto"
+    El detalle del reporte de gastos por vehículos incorpora tres columnas adicionales, disponibles tanto en la vista en pantalla como en la exportación a Excel:
+
+    - **Observaciones**: el detalle u observación capturada en la Orden de Gasto.
+    - **Total**: el monto total del gasto.
+    - **Nombre de proyecto**: el nombre del proyecto asociado al gasto (cuando aplica), en lugar de mostrar únicamente su código.
+
+!!! tip "Totales del reporte"
+    El total general corresponde siempre a los registros incluidos en el detalle consultado, por lo que cambia al aplicar o quitar filtros de tipo de gasto o de vehículo.
 
 ---
 
@@ -70,7 +83,7 @@ description: Documentación de las mejoras al módulo de Vehículos — selecci�
     | --------- | ----------- |
     | **Vehículos registrados** | Los vehículos deben estar dados de alta en el módulo de Vehículos para que aparezcan en el selector de las OG y en el filtro del reporte. |
     | **OG tipificadas como CB o RV** | Las Órdenes de Gasto de combustible deben usar el tipo CB y las de reparación el tipo RV para que los filtros del reporte las clasifiquen correctamente. |
-    | **Cuentas contables vinculadas** | Las cuentas de gasto deben estar asociadas a los documentos de tipo CB y RV (iddoc correspondiente) para que el dropdown las muestre correctamente por tipo. |
+    | **Cuentas contables vinculadas** | Las cuentas de gasto deben estar asociadas a los documentos de tipo CB y RV para que el selector las muestre correctamente por tipo. |
 
 ---
 
@@ -80,7 +93,7 @@ description: Documentación de las mejoras al módulo de Vehículos — selecci�
 
     === "1️⃣ Registrar gasto de combustible vinculado al vehículo"
         1. Crear o abrir una Orden de Gasto de tipo **CB** (combustible).
-        2. En el campo de vehículo (VALID/VISTA), seleccionar la unidad correspondiente.
+        2. En el campo de vehículo, seleccionar la unidad correspondiente.
         3. Completar los datos del gasto (monto, proveedor, cuenta, etc.).
         4. Guardar la OG — el vehículo queda vinculado al registro de gasto.
 

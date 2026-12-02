@@ -6,6 +6,9 @@ description: Resumen de categorías de reportes de impuestos incluídos en Conta
 
 Esta página reúne el detalle de los reportes incluídos en la categoría de impuestos en el sistema **ContaPortable**.
 
+!!! note "Eventos de Retorno"
+    Los Libros de IVA de esta categoría descuentan automáticamente los montos de los documentos que tengan un **Evento de Retorno** aplicado en el periodo consultado. Ver [Eventos de Retorno en reportes](../../modulos/Informes_anexos/F07/eventos_retorno_en_reportes.md).
+
 <!-- Se agrega el código mermaid para diagramar las subcategorías de impuestos -->
 !!! tip "Diagrama de las subcategorías contenidas en **Reportes de impuestos**"
     ``` mermaid
@@ -20,6 +23,7 @@ Esta página reúne el detalle de los reportes incluídos en la categoría de im
         F[5. Libros de IVA DTE's Tamaño Oficio]
         G[6. Libros de IVA DTE's agrupados por establecimiento, punto de venta y departamento]
         H[7. Libros de IVA DTE's con contribuciones especiales]
+        I[8. Donaciones]
       end
 
       A --> B
@@ -29,6 +33,7 @@ Esta página reúne el detalle de los reportes incluídos en la categoría de im
       A --> F
       A --> G
       A --> H
+      A --> I
     
     click B "#1-libros-de-iva" "Ir a Libros de IVA"
     click C "#2-otros-reportes-de-iva" "Ir a otros reportes de IVA"
@@ -37,10 +42,11 @@ Esta página reúne el detalle de los reportes incluídos en la categoría de im
     click F "#5-libros-de-iva-dtes-tamano-oficio" "Ir a Libros de IVA DTE's Tamaño Oficio"
     click G "#6-libros-de-iva-dtes-agrupados-por-establecimiento-punto-de-venta-y-departamento" "Ir a Libros de IVA DTE's agrupados por establecimiento, punto de venta y departamento"
     click H "#7-libros-de-iva-dtes-con-contribuciones-especiales" "Ir a Libros de IVA DTE's con contribuciones especiales"
+    click I "#8-donaciones" "Ir a Donaciones"
     ```
 ---
 
-## **1. Libros de IVA**
+## 📚 **1. Libros de IVA**
 
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de Libros de IVA -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Libros de IVA**"
@@ -78,11 +84,11 @@ Esta página reúne el detalle de los reportes incluídos en la categoría de im
     - Rango de fechas
     - Departamento (Centro de costo)
 
-    **![Filtros de reporte listado de cotizaciones emitidas](../../assets/reportes/impuestos/1.11-IVA-11-FILTER.png){ align=left }**
+    **![Filtros de reporte listado de cotizaciones emitidas](../../assets/reportes/impuestos/1.11-IVA-11-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Libro de ventas al consumidor](../../assets/reportes/impuestos/IVA11.png){ align=left }**
+Vista previa del reporte **![Libro de ventas al consumidor](../../assets/reportes/impuestos/IVA11.png){ align=center }**
 
 ??? abstract "1.1 Libro de ventas al consumidor - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA11.PDF){ .md-button }**
@@ -99,11 +105,11 @@ Vista previa del reporte **![Libro de ventas al consumidor](../../assets/reporte
     - Rango de fechas
     - Departamento (Centro de costo)
 
-    **![Filtros de libro de ventas al](../../assets/reportes/impuestos/1.12-IVA-12-FILTER.png){ align=left }**
+    **![Filtros de libro de ventas al](../../assets/reportes/impuestos/1.12-IVA-12-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Libro de ventas al contribuyente](../../assets/reportes/impuestos/IVA12.png){ align=left }**
+Vista previa del reporte **![Libro de ventas al contribuyente](../../assets/reportes/impuestos/IVA12.png){ align=center }**
 
 ??? abstract "1.2 Libro de ventas al contribuyente - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA12.PDF){ .md-button }**
@@ -121,11 +127,20 @@ Vista previa del reporte **![Libro de ventas al contribuyente](../../assets/repo
     - Imprimir un periodo vacío
     - Departamento (Centro de costo)
 
-    **![Filtros de libro de ventas al](../../assets/reportes/impuestos/1.13-IVA-13-FILTER.png){ align=left }**
+    **![Filtros de libro de ventas al](../../assets/reportes/impuestos/1.13-IVA-13-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Libro de compras](../../assets/reportes/impuestos/IVA13.png){ align=left }**
+!!! note "Sujetos excluidos sin duplicar"
+    Si una Factura de Sujeto Excluido (FSE, DTE 14) importada en una Orden de Gasto existe también en facturación, el libro la muestra una sola vez, con la fila de la factura clasificada como **No sujetos del IVA**. Esto aplica también a las versiones del libro de compras de tamaño carta, oficio y por departamento.
+
+!!! note "Versión 3: percepción 1% y retenciones en el mismo libro"
+    La versión 3 del libro de compras (F07_21 v3) muestra la **percepción 1%** en la columna **Per. 1%**.
+
+    ![Vista previa de la versión 3 con la columna Per. 1%](../../assets/reportes/impuestos/LIBRO_COMPRAS_V3_PERCEPCION.png){ align=center }
+
+
+Vista previa del reporte **![Libro de compras](../../assets/reportes/impuestos/LIBRO_COMPRAS_ISSUE.png){ align=center }**
 
 ??? abstract "1.3 Libro de compras - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA13.PDF){ .md-button }**
@@ -142,11 +157,11 @@ Vista previa del reporte **![Libro de compras](../../assets/reportes/impuestos/I
     - Rango de fechas
     - Departamento (Centro de costo)
 
-    **![Filtros de listad](../../assets/reportes/impuestos/1.14-IVA-14-FILTER.png){ align=left }**
+    **![Filtros de listad](../../assets/reportes/impuestos/1.14-IVA-14-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de listado de Facturas de IVA](../../assets/reportes/impuestos/IVA14.png){ align=left }**
+Vista previa del reporte **![Reporte de listado de Facturas de IVA](../../assets/reportes/impuestos/IVA14.png){ align=center }**
 
 ??? abstract "1.4 Listado de facturas de IVA - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA14.PDF){ .md-button }**
@@ -166,9 +181,9 @@ Vista previa del reporte **![Reporte de listado de Facturas de IVA](../../assets
     - Remanente del periodo anterior (SI APLICA. Calculada desde la liquidación de IVA anterior)
 
     <!-- filtros del reporte -->
-    **![Filtros del resumen de liquidación de IVA](../../assets/reportes/impuestos/1.15-IVA-15-FILTER.png){ align=left }**
+    **![Filtros del resumen de liquidación de IVA](../../assets/reportes/impuestos/1.15-IVA-15-FILTER.png){ align=center }**
 
-#### Estructura del reporte
+### 🗂️ Estructura del reporte
 
 El resumen se divide en tres secciones principales:
 
@@ -186,7 +201,7 @@ El resumen se divide en tres secciones principales:
         | **Total Débito Fiscal** | Suma neta del IVA generado por ventas. |
 
     <!-- Sección de ventas del resumen de liquidación de IVA -->
-    **![Sección de ventas del resumen de liquidación de IVA](../../assets/reportes/impuestos/1.15-IVA-15-SALES.png){ align=left }**
+    **![Sección de ventas del resumen de liquidación de IVA](../../assets/reportes/impuestos/1.15-IVA-15-SALES.png){ align=center }**
 
 === "Sección de Compras (Crédito Fiscal)"
 
@@ -202,7 +217,7 @@ El resumen se divide en tres secciones principales:
         | **Total Crédito Fiscal** | Suma neta del IVA acreditable por compras. |
 
     <!-- Sección de compras del resumen de liquidación de IVA -->
-    **![Sección de compras del resumen de liquidación de IVA](../../assets/reportes/impuestos/1.15-IVA-15-PURCHASES.png){ align=left }**
+    **![Sección de compras del resumen de liquidación de IVA](../../assets/reportes/impuestos/1.15-IVA-15-PURCHASES.png){ align=center }**
 
 === "Resumen de Liquidación"
 
@@ -218,9 +233,9 @@ El resumen se divide en tres secciones principales:
         | **Remanente para el próximo periodo** | Si el crédito fiscal excede al débito fiscal, el excedente se traslada al siguiente periodo. También se muestra al final del resumen. |
 
     <!-- Resumen de liquidación del reporte -->
-    **![Resumen de liquidación de IVA](../../assets/reportes/impuestos/1.15-IVA-15-SUMMARY.png){ align=left }**
+    **![Resumen de liquidación de IVA](../../assets/reportes/impuestos/1.15-IVA-15-SUMMARY.png){ align=center }**
 
-#### Fórmula de cálculo
+### 🧮 Fórmula de cálculo
 
 ```
 Liquidación = Total Débito Fiscal − Total Crédito Fiscal − Remanente Periodo Anterior
@@ -229,17 +244,17 @@ Si Liquidación > 0 → TOTAL A PAGAR IVA = Liquidación
 Si Liquidación ≤ 0 → Remanente para el próximo periodo = |Liquidación|
 ```
 
-#### Vista previa del reporte
+### 🖥️ Vista previa del reporte
 
-Vista previa del reporte **![Resumen de liquidación de IVA — Vista completa](../../assets/reportes/impuestos/1.15-IVA-15-SUMMARY.png){ align=left }**
+Vista previa del reporte **![Resumen de liquidación de IVA — Vista completa](../../assets/reportes/impuestos/1.15-IVA-15-SUMMARY.png){ align=center }**
 
 ??? abstract "1.5 Resumen de liquidación de IVA - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA15.PDF){ .md-button }**
-    - **[Descargar versión Excel :material-microsoft-excel:](../../assets/reportes/impuestos/IVA15_CON.xls){ .md-button }**
+    - **[Descargar versión Excel :material-microsoft-excel:](../../assets/reportes/impuestos/IVA15_CON.XLS){ .md-button }**
 
 ---
 
-## **3. Reportes de renta**
+## 🧾 **3. Reportes de renta**
 
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de Reportes de renta -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Reportes de renta**"
@@ -270,11 +285,11 @@ Vista previa del reporte **![Resumen de liquidación de IVA — Vista completa](
 
     - Periodo (Mes - Año)
 
-    **![Filtros de reporte de renta](../../assets/reportes/impuestos/3.11-IVA-31-FILTER.png){ align=left }**
+    **![Filtros de reporte de renta](../../assets/reportes/impuestos/3.11-IVA-31-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de renta](../../assets/reportes/impuestos/IVA31.png){ align=left }**
+Vista previa del reporte **![Reporte de renta](../../assets/reportes/impuestos/IVA31.png){ align=center }**
 
 ??? abstract "3.1 Reporte de renta - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA31.PDF){ .md-button }**
@@ -290,11 +305,11 @@ Vista previa del reporte **![Reporte de renta](../../assets/reportes/impuestos/I
 
     - Periodo (Mes - Año)
 
-    **![Filtros de reporte de renta por NIT](../../assets/reportes/impuestos/3.12-IVA-32-FILTER.png){ align=left }**
+    **![Filtros de reporte de renta por NIT](../../assets/reportes/impuestos/3.12-IVA-32-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Reporte de renta](../../assets/reportes/impuestos/IVA32.png){ align=left }**
+Vista previa del reporte **![Reporte de renta](../../assets/reportes/impuestos/IVA32.png){ align=center }**
 
 ??? abstract "3.2 Reporte de renta por NIT - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA32.PDF){ .md-button }**
@@ -310,11 +325,11 @@ Vista previa del reporte **![Reporte de renta](../../assets/reportes/impuestos/I
 
     - Periodo (Mes - Año)
 
-    **![Filtros de reporte de renta](../../assets/reportes/impuestos/3.13-IVA-33-FILTER.png){ align=left }**
+    **![Filtros de reporte de renta](../../assets/reportes/impuestos/3.13-IVA-33-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Constancias de renta](../../assets/reportes/impuestos/IVA33.png){ align=left }**
+Vista previa del reporte **![Constancias de renta](../../assets/reportes/impuestos/IVA33.png){ align=center }**
 
 ??? abstract "3.3 Constancia de renta - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA33.PDF){ .md-button }**
@@ -323,7 +338,7 @@ Vista previa del reporte **![Constancias de renta](../../assets/reportes/impuest
 
 ---
 
-## **4. Libros de IVA DTE's Tamaño Carta**
+## 📚 **4. Libros de IVA DTE's Tamaño Carta**
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de Libros de IVA DTE's Tamaño Carta -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Libros de IVA DTE's Tamaño Carta**"
     ``` mermaid
@@ -354,11 +369,11 @@ Vista previa del reporte **![Constancias de renta](../../assets/reportes/impuest
     - Rango de fechas
     - Departamento (Centro de costo)
 
-    **![Filtros de libro de ventas al consumidor](../../assets/reportes/impuestos/4.11-IVA-41-FILTER.png){ align=left }**
+    **![Filtros de libro de ventas al consumidor](../../assets/reportes/impuestos/4.11-IVA-41-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Libro de ventas al consumidor DTE's Tamaño Carta](../../assets/reportes/impuestos/IVA41.png){ align=left }**
+Vista previa del reporte **![Libro de ventas al consumidor DTE's Tamaño Carta](../../assets/reportes/impuestos/IVA41.png){ align=center }**
 
 ??? abstract "4.1 Libro de ventas al consumidor DTE's Tamaño Carta - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA41.PDF){ .md-button }**
@@ -375,11 +390,11 @@ Vista previa del reporte **![Libro de ventas al consumidor DTE's Tamaño Carta](
     - Rango de fechas
     - Departamento (Centro de costo)
 
-    **![Filtros de libro de ventas al contribuyente](../../assets/reportes/impuestos/4.12-IVA-42-FILTER.png){ align=left }**
+    **![Filtros de libro de ventas al contribuyente](../../assets/reportes/impuestos/4.12-IVA-42-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Libro de ventas al contribuyente DTE's Tamaño Carta](../../assets/reportes/impuestos/IVA42.png){ align=left }**
+Vista previa del reporte **![Libro de ventas al contribuyente DTE's Tamaño Carta](../../assets/reportes/impuestos/IVA42.png){ align=center }**
 
 ??? abstract "4.2 Libro de ventas al contribuyente DTE's Tamaño Carta - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA42.PDF){ .md-button }**
@@ -395,11 +410,11 @@ Vista previa del reporte **![Libro de ventas al contribuyente DTE's Tamaño Cart
 
     - Periodo (Mes - Año)
 
-    **![Filtros de libro de compras](../../assets/reportes/impuestos/4.13-IVA-43-FILTER.png){ align=left }**
+    **![Filtros de libro de compras](../../assets/reportes/impuestos/4.13-IVA-43-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Libro de compras DTE's Tamaño Carta](../../assets/reportes/impuestos/IVA43.png){ align=left }**
+Vista previa del reporte **![Libro de compras DTE's Tamaño Carta](../../assets/reportes/impuestos/IVA43.png){ align=center }**
 
 ??? abstract "4.3 Libro de compras DTE's Tamaño Carta - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA43.PDF){ .md-button }**
@@ -408,7 +423,7 @@ Vista previa del reporte **![Libro de compras DTE's Tamaño Carta](../../assets/
 
 ---
 
-## **5. Libros de IVA DTE's Tamaño Oficio**
+## 📚 **5. Libros de IVA DTE's Tamaño Oficio**
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de Libros de IVA DTE's Tamaño Oficio -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Libros de IVA DTE's Tamaño Oficio**"
     ``` mermaid
@@ -439,11 +454,11 @@ Vista previa del reporte **![Libro de compras DTE's Tamaño Carta](../../assets/
     - Rango de fechas
     - Departamento (Centro de costo)
 
-    **![Filtros de libro de ventas al consumidor](../../assets/reportes/impuestos/5.11-IVA-51-FILTER.png){ align=left }**
+    **![Filtros de libro de ventas al consumidor](../../assets/reportes/impuestos/5.11-IVA-51-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Libro de ventas al consumidor DTE's Tamaño Oficio](../../assets/reportes/impuestos/IVA51.png){ align=left }**
+Vista previa del reporte **![Libro de ventas al consumidor DTE's Tamaño Oficio](../../assets/reportes/impuestos/IVA51.png){ align=center }**
 
 ??? abstract "5.1 Libro de ventas al consumidor DTE's Tamaño Oficio - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA51.PDF){ .md-button }**
@@ -460,11 +475,11 @@ Vista previa del reporte **![Libro de ventas al consumidor DTE's Tamaño Oficio]
     - Rango de fechas
     - Departamento (Centro de costo)
 
-    **![Filtros de libro de ventas al contribuyente](../../assets/reportes/impuestos/5.12-IVA-52-FILTER.png){ align=left }**
+    **![Filtros de libro de ventas al contribuyente](../../assets/reportes/impuestos/5.12-IVA-52-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Libro de ventas al contribuyente DTE's Tamaño Oficio](../../assets/reportes/impuestos/IVA52.png){ align=left }**
+Vista previa del reporte **![Libro de ventas al contribuyente DTE's Tamaño Oficio](../../assets/reportes/impuestos/IVA52.png){ align=center }**
 
 ??? abstract "5.2 Libro de ventas al contribuyente DTE's Tamaño Oficio - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA52.PDF){ .md-button }**
@@ -480,11 +495,11 @@ Vista previa del reporte **![Libro de ventas al contribuyente DTE's Tamaño Ofic
 
     - Periodo (Mes - Año)
 
-    **![Filtros de libro de compras](../../assets/reportes/impuestos/5.13-IVA-53-FILTER.png){ align=left }**
+    **![Filtros de libro de compras](../../assets/reportes/impuestos/5.13-IVA-53-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Libro de compras DTE's Tamaño Oficio](../../assets/reportes/impuestos/IVA53.png){ align=left }**
+Vista previa del reporte **![Libro de compras DTE's Tamaño Oficio](../../assets/reportes/impuestos/IVA53.png){ align=center }**
 
 ??? abstract "5.3 Libro de compras DTE's Tamaño Oficio - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA53.PDF){ .md-button }**
@@ -493,7 +508,7 @@ Vista previa del reporte **![Libro de compras DTE's Tamaño Oficio](../../assets
 
 ---
 
-## **6. Libros de IVA DTE's agrupados por establecimiento, punto de venta y departamento**
+## 📚 **6. Libros de IVA DTE's agrupados por establecimiento, punto de venta y departamento**
 
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de Libros de IVA DTE's agrupados por establecimiento, punto de venta y departamento -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Libros de IVA DTE's agrupados por establecimiento, punto de venta y departamento**"
@@ -525,7 +540,7 @@ Vista previa del reporte **![Libro de compras DTE's Tamaño Oficio](../../assets
     - Rango de fechas
     - Departamento (Centro de costo)
 
-    **![Filtros de libro de ventas al consumidor](../../assets/reportes/impuestos/6.11-IVA-61-FILTER.png){ align=left }**
+    **![Filtros de libro de ventas al consumidor](../../assets/reportes/impuestos/6.11-IVA-61-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
@@ -546,11 +561,11 @@ Vista previa del reporte **![Libro de ventas al consumidor DTE's por establecimi
     - Rango de fechas
     - Departamento (Centro de costo)
 
-    **![Filtros de libro de ventas al contribuyente](../../assets/reportes/impuestos/6.12-IVA-62-FILTER.png){ align=left }**
+    **![Filtros de libro de ventas al contribuyente](../../assets/reportes/impuestos/6.12-IVA-62-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Libro de ventas al contribuyente DTE's Tamaño Oficio](../../assets/reportes/impuestos/IVA62.png){ align=left }**
+Vista previa del reporte **![Libro de ventas al contribuyente DTE's Tamaño Oficio](../../assets/reportes/impuestos/IVA62.png){ align=center }**
 
 ??? abstract "6.2 Libro de ventas al contribuyente DTE's por establecimiento y punto de venta - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA62.PDF){ .md-button }**
@@ -566,11 +581,11 @@ Vista previa del reporte **![Libro de ventas al contribuyente DTE's Tamaño Ofic
 
     - Periodo (Mes - Año)
 
-    **![Filtros de libro de compras](../../assets/reportes/impuestos/6.13-IVA-63-FILTER.png){ align=left }**
+    **![Filtros de libro de compras](../../assets/reportes/impuestos/6.13-IVA-63-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Libro de compras DTE's por departamento](../../assets/reportes/impuestos/IVA63.png){ align=left }**
+Vista previa del reporte **![Libro de compras DTE's por departamento](../../assets/reportes/impuestos/IVA63.png){ align=center }**
 
 ??? abstract "6.3 Libro de compras DTE's por departamento - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA63.PDF){ .md-button }**
@@ -579,7 +594,7 @@ Vista previa del reporte **![Libro de compras DTE's por departamento](../../asse
 
 ---
 
-## **7. Libros de IVA DTE's con contribuciones especiales**
+## 📚 **7. Libros de IVA DTE's con contribuciones especiales**
 
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de Libros de IVA DTE's con contribuciones especiales -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Libros de IVA DTE's con contribuciones especiales**"
@@ -590,13 +605,16 @@ Vista previa del reporte **![Libro de compras DTE's por departamento](../../asse
       subgraph "Listado de reportes:"
         B[7.1 Libro de ventas al consumidor Incluye Fovial y Cotrans]
         C[7.2 Libro de ventas al contribuyente Incluye Fovial y Cotrans]
+        D[7.3 Libro de ventas al consumidor Incluye retención de renta y otros impuestos]
       end
 
       A --> B
       A --> C
+      A --> D
 
     click B "#71-libro-de-ventas-al-consumidor-incluye-fovial-y-cotrans" "Ir a libro de ventas al consumidor incluye fovial y cotrans"
     click C "#72-libro-de-ventas-al-contribuyente-incluye-fovial-y-cotrans" "Ir a Libro de ventas al contribuyente incluye fovial y cotrans"
+    click D "#73-libro-de-ventas-al-consumidor-incluye-retencion-de-renta-y-otros-impuestos" "Ir a libro de ventas al consumidor incluye retención de renta y otros impuestos"
     ```
 ---
 
@@ -608,7 +626,7 @@ Vista previa del reporte **![Libro de compras DTE's por departamento](../../asse
     - Rango de fechas
     - Departamento (Centro de costo)
 
-    **![Filtros de libro de ventas al consumidor](../../assets/reportes/impuestos/7.11-IVA-71-FILTER.png){ align=left }**
+    **![Filtros de libro de ventas al consumidor](../../assets/reportes/impuestos/7.11-IVA-71-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
@@ -629,11 +647,11 @@ Vista previa del reporte **![Libro de ventas al consumidor DTE's Incluye Fovial 
     - Rango de fechas
     - Departamento (Centro de costo)
 
-    **![Filtros de libro de ventas al contribuyente](../../assets/reportes/impuestos/7.12-IVA-72-FILTER.png){ align=left }**
+    **![Filtros de libro de ventas al contribuyente](../../assets/reportes/impuestos/7.12-IVA-72-FILTER.png){ align=center }**
 
     Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
 
-Vista previa del reporte **![Libro de ventas al contribuyente DTE's Incluye Fovial y Cotrans](../../assets/reportes/impuestos/IVA72.png){ align=left }**
+Vista previa del reporte **![Libro de ventas al contribuyente DTE's Incluye Fovial y Cotrans](../../assets/reportes/impuestos/IVA72.png){ align=center }**
 
 ??? abstract "7.2 Libro de ventas al contribuyente DTE's (Incluye Fovial y Cotrans) - Descargas de ejemplo"
     - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA72.PDF){ .md-button }**
@@ -641,3 +659,67 @@ Vista previa del reporte **![Libro de ventas al contribuyente DTE's Incluye Fovi
     - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/impuestos/IVA72_PLN.xlsx){ .md-button }**
 
 ---
+
+### **7.3 Libro de ventas al consumidor Incluye retención de renta y otros impuestos**
+
+!!! info "Descripción del reporte"
+    Este reporte muestra un formato del libro de ventas al consumidor orientado a DTE's, presentando **los otros impuestos y la retención de renta en columnas separadas**, para declaración de impuestos. Puede ser filtrado por medio de los siguientes parámetros:
+
+    - Rango de fechas
+    - Departamento (Centro de costo)
+
+    <!-- filtros del reporte -->
+    **![TODO: Insertar Imagen - Filtros del libro de ventas al consumidor con retención de renta](../../assets/reportes/impuestos/7.3-IVA-73-FILTER.png){ align=center }**
+
+    Es posible exportarlo a formato Excel, ya sea de forma consolidada o detallada (Plano).
+
+Vista previa del reporte **![TODO: Insertar Imagen - Libro de ventas al consumidor incluye retención de renta y otros impuestos](../../assets/reportes/impuestos/IVA73.png){ align=center }**
+
+??? abstract "7.3 Libro de ventas al consumidor Incluye retención de renta y otros impuestos - Descargas de ejemplo"
+    - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/IVA73.PDF){ .md-button }**
+    - **[Descargar versión Excel (Consolidado) :material-microsoft-excel:](../../assets/reportes/impuestos/IVA73_CON.xlsx){ .md-button }**
+    - **[Descargar versión Excel (Plano) :material-microsoft-excel:](../../assets/reportes/impuestos/IVA73_PLN.xlsx){ .md-button }**
+
+---
+
+## 🎁 **8. Donaciones**
+
+<!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de Donaciones -->
+!!! tip "Diagrama de los reportes contenidos en la subcategoría **Donaciones**"
+    ``` mermaid
+    graph LR
+      A[Donaciones]:::root
+
+      subgraph "Listado de reportes:"
+        B[8.1 Informe F960 de Donaciones]
+      end
+
+      A --> B
+
+    click B "#81-informe-f960-de-donaciones" "Ir al informe F960 de Donaciones"
+    ```
+---
+
+### **8.1 Informe F960 de Donaciones**
+
+!!! info "Descripción del reporte"
+    Este reporte genera el informe **F960 de Donaciones** requerido por el Ministerio de Hacienda, a partir de los documentos de donación registrados en el período.
+
+    <!-- filtros del reporte -->
+    **![TODO: Insertar Imagen - Filtros del informe F960 de donaciones](../../assets/reportes/impuestos/8.1-F960-FILTER.png){ align=center }**
+
+!!! warning "Disponibilidad"
+    Este informe está disponible en el appset **INVFACT2 / ContaPortable PRO**.
+
+Vista previa del reporte **![TODO: Insertar Imagen - Informe F960 de donaciones](../../assets/reportes/impuestos/F960.png){ align=center }**
+
+??? abstract "8.1 Informe F960 de Donaciones - Descargas de ejemplo"
+    - **[Descargar versión PDF :fontawesome-regular-file-pdf:](../../assets/reportes/impuestos/F960.PDF){ .md-button }**
+
+---
+
+## 🔗 Módulos relacionados
+
+- [Impuestos y Retenciones](/modulos/Impuestos/) — Gestión de liquidaciones de IVA y retenciones
+- [Facturación](/modulos/Facturacion/) — Generación de comprobantes fiscales
+- [Inventario](/modulos/Inventario/) — Información de movimientos de compras

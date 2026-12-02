@@ -87,7 +87,18 @@ El sistema puede asignar el número de la partida al guardar. Quien administra e
 
 ### Partidas únicas
 
-En una **partida única** (una por mes y tipo), los movimientos se numeran **1, 2, 3...** según su fecha, sin saltos por los días sin movimientos. Los movimientos de una misma fecha comparten número. Al guardar, el sistema vuelve a numerar la partida.
+En una **partida única** (una por mes y tipo), los movimientos se numeran **1, 2, 3...** según su fecha, sin saltos por los días sin movimientos, salvo que esté activa la opción **Mantener numeración por día**. Los movimientos de una misma fecha comparten número. Al guardar, el sistema vuelve a numerar la partida.
+
+### Mantener numeración por día <span class="estado estado-nuevo" data-hasta="2027-01-31">Nuevo</span>
+
+Para numerar cada movimiento con el día de su fecha:
+
+1. Abra la partida única y presione el botón de opciones, a la derecha de **Salir**.
+2. Marque **Mantener numeración por día**.
+
+Con la opción activa, cada movimiento toma el número de su día. Si la desmarca, la partida vuelve a la numeración continua. El sistema aplica la opción al ordenar la partida y al guardarla.
+
+![Menú de la partida única con la opción Mantener numeración por día](../../assets/contabilidad/partidaContable/05_partida_unica_numeracion_por_dia.png){ align=center }
 
 ---
 
