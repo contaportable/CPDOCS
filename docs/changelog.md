@@ -1,6 +1,82 @@
 # Changelog ContaPortable
 ---
 
+## 2026-12-04
+
+### 📝 Nuevas Características
+- Cambio: Planilla Única: barra de totales.
+- Descripción: Debajo del detalle aparece una barra con el número de empleados, los salarios, los pagos adicionales y las vacaciones. Se actualiza al editar, agregar, eliminar o cargar líneas.
+- Cambio: Planilla Única: resumen al cargar CSV.
+- Descripción: Al cargar un CSV el sistema informa cuántos empleados se agregaron y el total de salarios. Si la planilla ya tenía empleados, avisa que revise si hay duplicados.
+- Cambio: Planilla Única: filas que el SPU rechazaría.
+- Descripción: Las filas que no cumplen las reglas del SPU se marcan con fondo rojo claro. La barra de totales indica cuántas son, y el botón «Ver observaciones SPU» muestra el motivo de cada una. Las reglas son las de la guía del SPU de la SSF. La fila no se mueve y no se cambia ningún dato.
+- Cambio: Planilla Única: generar CSV con opciones.
+- Descripción: Al generar el CSV se puede abrir el archivo en el Bloc de notas o la carpeta donde se guardó, sin congelar el sistema. Cancelar ya no abre un Bloc de notas vacío, y si el archivo está abierto en otro programa el sistema avisa.
+- Cambio: Planilla Única: botones, título y letra.
+- Descripción: Los botones se reorganizaron, la ventana se titula «Planilla Única» y los controles y las columnas del detalle usan letra Segoe UI. El botón Imprimir, que no hacía nada, queda oculto.
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Planilla Única: nombres con tilde o ñ en el CSV.
+- Descripción: Los nombres como ARÍSTIDES o PEÑA se cargan bien desde el CSV. Antes se dañaban (por ejemplo RODRÃ) al generar el archivo y volver a cargarlo. Los datos ya dañados no se corrigen solos.
+- Cambio: Planilla Única: aviso de cambios sin confirmar al cambiar de informe.
+- Descripción: Al entrar y salir de un informe ya no aparece el aviso de cambios sin confirmar en el detalle.
+
+---
+
+## 2026-12-03
+
+### 📝 Nuevas Características
+- Cambio: Planilla Única: códigos de observación 18 a 23.
+- Descripción: Los códigos 18 a 23 aparecen en Codigo 1 y Codigo 2, y se importan y exportan en CSV. Antes la lista solo llegaba hasta el 17.
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Reportes de clientes CLI 12, CLI 19 y CLI 1A: CCF y facturas negativos.
+- Descripción: Los CCF negativos importados por JSON restan del saldo de su CCF original. Las facturas negativas sin documento relacionado restan de la factura original del mismo cliente y número. Un documento con varios negativos aparece una sola vez.
+- Cambio: Planillas, Aguinaldo: configuración del empleado.
+- Descripción: «Calcular Aguinaldos» usa la configuración del propio empleado. Antes podía tomar la de otro empleado y dar montos desorbitados. Al agregar empleados con aguinaldo registrado como ingreso se usa su configuración y su tipo de salario; antes salían montos muy bajos (por ejemplo 2.00 en lugar de 900.00).
+
+---
+
+## 2026-12-02
+
+### 📝 Nuevas Características
+- Cambio: Facturación electrónica: retransmisión si MH rechaza el distrito.
+- Descripción: Nueva función para retransmitir un DTE que Hacienda (MH) rechaza por el campo distrito.
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Facturación electrónica: caracteres especiales en el JSON.
+- Descripción: Los caracteres especiales se escapan correctamente en todas las secciones del JSON.
+- Cambio: Libro de IVA ventas a contribuyentes: número de control cortado.
+- Descripción: El número de control ya no se muestra cortado en los reportes.
+- Cambio: Exportación a Excel: controles cortados.
+- Descripción: Se corrigió la posición del contenedor de exportación a Excel para que no se corten los controles.
+
+---
+
+## 2026-12-01
+
+### 📝 Nuevas Características
+- Cambio: Planillas: botón «Eliminar todo».
+- Descripción: Vacía de una vez la pestaña indicada (Planilla, Vacaciones, Aguinaldo o Quincena 25), previa confirmación; la respuesta por defecto es No. En Planilla los totales quedan en cero. Los botones de agregar y eliminar empleado tienen el mismo nombre en todas las pestañas.
+- Cambio: Planillas: barra superior.
+- Descripción: La barra superior muestra la planilla que se ve, su periodo y si está Abierta o Finalizada. Los mensajes temporales ocupan ese mismo lugar durante 3 segundos. Los textos de los botones caben completos.
+- Cambio: Inventario: parámetro de existencia en requisiciones.
+- Descripción: En Herramientas > Inventario aparece la opción «Calcular existencia en requisiciones a la fecha del documento», desactivada por defecto. Al activarla, las requisiciones validan la existencia a la fecha del documento e ignoran las salidas posteriores. El cambio aplica en la sesión sin reiniciar.
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Orden de Gasto: cuentas de mayor.
+- Descripción: El bloqueo de cuentas de mayor consulta el catálogo aunque la tabla de cuentas no esté abierta. Antes omitía la validación y permitía elegir cuentas de resumen.
+- Cambio: Quedans: proveedor según el nodo.
+- Descripción: Al agregar un quedan desde Proveedores Exterior o Proveedores Locales, o desde un proveedor del árbol, el proveedor debe corresponder a ese nodo. Si no corresponde, el quedan no se guarda y el sistema avisa.
+- Cambio: Libro de ventas al consumidor: rendimiento.
+- Descripción: Con unos 8.000 documentos, el libro pasa de unos 19 segundos a 1,3 segundos, con el mismo resultado.
+- Cambio: Listado de partidas: refresco.
+- Descripción: Al refrescar, las partidas seleccionadas se vuelven a marcar en un solo paso. Con muchas partidas seleccionadas el refresco pasa de más de 100 segundos a menos de uno, con el mismo resultado.
+- Cambio: Cheques y NC: impresora que no responde.
+- Descripción: Si la impresora predeterminada de Windows no responde, el sistema avisa con el error y el cheque queda guardado, en lugar de quedarse congelado.
+
+---
+
 ## 2026-11-30
 
 ### 📝 Nuevas Características
