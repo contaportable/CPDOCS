@@ -98,6 +98,7 @@ nav:
       - 👥Planillas: 
         - Módulo de planillas: modulos/planillas/planillas.md
         - Quincena 25: modulos/planillas/planillas_Q25.md
+        - Planilla única, códigos de observación: modulos/planillas/planilla_unica_codigos.md
       - ⚙️Parámetros en Contaportable:
         - Informes/Anexos: Parametros/Modulos/Informes_anexos/ParametrosEnAnexos.md
         - Inventario: Parametros/Modulos/Inventario/ParametrosInventario.md

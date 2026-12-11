@@ -112,13 +112,23 @@ Use **Regresar a abonos** para volver al listado sin cerrar la ventana.
 
 El quedan es el comprobante que se entrega al proveedor con el aviso de pago.
 
-### Día de aviso
+!!! note "Proveedor del quedan"
+    Al agregar un quedan, el proveedor debe corresponder al nodo desde el que se crea: **Proveedores Locales**, **Proveedores Exterior** o un proveedor del árbol. Si no corresponde, el quedan no se guarda y el sistema avisa.
+
+    ![Quedan creado con el nodo Proveedores Exterior seleccionado y su proveedor del exterior](../../assets/Compras/gestionCuentasPorPagar/quedan_nodo_exterior_01.png){ .align=center }
+
+    ![Aviso al crear un quedan en Proveedores Exterior con un proveedor local](../../assets/Compras/gestionCuentasPorPagar/quedan_aviso_proveedor_01.png){ .align=center }
+
+    - Un quedan nuevo creado desde un proveedor del árbol llega con ese proveedor preseleccionado.
+    - Al editar un quedan, su proveedor no cambia.
+
+### 📅 Día de aviso
 
 En la parte superior del quedan elija el **día de aviso**, de lunes a domingo. El día elegido se imprime en el cuerpo del comprobante, para que el proveedor sepa qué día puede presentarse. El sistema recuerda la última selección para los siguientes quedans.
 
 ![Quedan impreso con el día de aviso de pago](../../assets/Compras/gestionCuentasPorPagar/quedan_dia_aviso_01.png){ align=center }
 
-### Formato de impresión
+### 🖨️ Formato de impresión
 
 Al presionar **Imprimir** puede elegir entre dos formatos:
 

@@ -43,7 +43,7 @@ Esta página reúne el detalle de los reportes incluidos en la categoría de pro
     ```
 ---
 
-### **1.1 Movimientos por proveedor (PROV11)**
+### 🗂️ **1.1 Movimientos por proveedor (PROV11)**
 
 !!! info "Descripción del reporte"
     Este reporte muestra el movimiento registrado con cada proveedor —órdenes de compra, órdenes de gasto y quedans—, útil para revisar el detalle de lo comprado y lo pagado en un período.
@@ -51,7 +51,7 @@ Esta página reúne el detalle de los reportes incluidos en la categoría de pro
     <!-- filtros del reporte -->
     Se puede consultar por rango de fechas, proveedor, tipo de movimiento y estatus de documento para afinar la revisión del período.
 
-    Es posible exportarlo a formato Excel. En la fila **Subtotales** de cada proveedor, la columna **Saldo acumulado** muestra el saldo final, igual que en el PDF.
+    Es posible exportarlo a formato Excel. En la fila de cierre de cada proveedor, la columna **Saldo acumulado** muestra el saldo final, igual que en el PDF.
 
 Vista previa del reporte: presenta el movimiento consolidado con cada proveedor, con detalle de compras, gastos y saldos asociados.
 
@@ -61,7 +61,7 @@ Vista previa del reporte: presenta el movimiento consolidado con cada proveedor,
 
 ---
 
-### **1.2 Saldos por proveedor (PROV12)**
+### 📊 **1.2 Saldos por proveedor (PROV12)**
 
 !!! info "Descripción del reporte"
     Este reporte muestra los saldos pendientes de pago con cada proveedor a la fecha consultada.

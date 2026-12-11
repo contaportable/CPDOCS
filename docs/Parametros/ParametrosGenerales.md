@@ -16,10 +16,8 @@ description: Parametros en facturacion para activar funciones
         **Descripción:** Para instalaciones en SO Windows 7 y Windows 8 en los cuales algunos iconos recientes no son compatibles, al abrir los formularios de cuentas contables y clientes, se puede establecer el valor del parámetro en **NO** y se visualizarán iconos genéricos, permitiendo abrir los formularios sin problemas.
 
         **GRIDCNCTASICOS="SI" por default**
-        ![TODO: Insertar Imagen - GRIDCNCTASICOS activado, iconos originales](../assets/ParametrosGenerales/GRIDCNCTASICOS_TRUE.png){ align=center }
 
         **GRIDCNCTASICOS="NO" mostrara iconos genericos**
-        ![TODO: Insertar Imagen - GRIDCNCTASICOS desactivado, iconos genéricos](../assets/ParametrosGenerales/GRIDCNCTASICOS_FALSE.png){ align=center }
 
     ??? note "ACTIVATEMODLPRECIOS2INVFACT"
         | Campo | Detalle |
@@ -59,3 +57,16 @@ description: Parametros en facturacion para activar funciones
         | **Appset** | INVFACT2 (ContaPortable Pro) |
 
         **Descripción:** En la versión ContaPortable Pro es posible configurar las **tablas de retención de renta** utilizadas para el cálculo de los reportes relacionados, en vez de depender únicamente de los valores generales del sistema.
+
+    ??? note "DEP_VALIDAR_SALDO_CXC"
+        | Campo | Detalle |
+        | ----- | ------- |
+        | **Valor Default** | `SI` |
+        | **Valores posibles** | `SI` / `NO` |
+
+        **Descripción:** Controla qué pasa cuando un abono o un cargo supera el saldo disponible de su documento. Aplica a los **depósitos bancarios** y a las validaciones de **CXC** (cuentas por cobrar), incluidos los avisos de documento que ya está saldado en otros depósitos.
+
+        - **SI:** no se permite el sobreabono. El abono se ajusta al saldo disponible y, al guardar el depósito, el sistema no lo deja guardar y lista los documentos excedidos.
+        - **NO:** se pide confirmación. Si el usuario acepta, el sobreabono se registra y la autorización queda en la bitácora.
+
+        Vea el comportamiento de los depósitos en [Depósitos bancarios](../modulos/bancos/depositos_documentos_multiples.md).

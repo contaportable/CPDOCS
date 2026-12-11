@@ -49,6 +49,8 @@ description: Documentación de la funcionalidad de importación de archivos JSON
 !!! note "Detección de DTE ya importado"
     Se agrega una validación en el proceso de importación que detecta si el DTE que se intenta cargar ya fue importado previamente en otra Orden de Gasto u Orden de Compra. El sistema muestra un mensaje de alerta informando al usuario de la duplicidad antes de permitir el guardado.
 
+    ![Alerta de DTE ya registrado al importar un CCF, con la orden y el período donde ya se declaró](../../assets/Compras/importJsonOG/bloqueo_activo_duplicado_02.png){ .align=center }
+
 ### ⛽ FOVIAL y COTRANS en órdenes de combustible
 
 !!! note "El total de la orden cuadra con el DTE"
@@ -84,6 +86,13 @@ description: Documentación de la funcionalidad de importación de archivos JSON
 !!! note "Importar FEXE en Órdenes de Gasto"
     La Orden de Gasto puede importar el JSON de una Factura de Exportación (FEXE, DTE 11), también en **Servicios Básicos**. Antes el sistema mostraba el aviso de que ese tipo de documento no se podía incluir.
 
+    ![Aviso antes del cambio: el tipo de DTE FEXE no se puede incluir en la orden](../../assets/Compras/importJsonOG/bloqueo_activo_fexe_01.png){ .align=center }
+
+    - La orden queda clasificada como **compra de exportación**, sin crédito fiscal ni retenciones.
+    - El detalle toma la cantidad y el precio de la propia factura de exportación, y el total sale del **total a pagar** del JSON.
+    - La clasificación se conserva al pasar por el panel de IVA.
+    - Volver a importar el mismo JSON en el mismo período avisa de duplicado.
+
 ---
 
 ## ⚙️ Configuración Requerida
@@ -93,7 +102,7 @@ description: Documentación de la funcionalidad de importación de archivos JSON
     | --------- | ----------- |
     | **Cuenta de gasto en contribuyente** | Configurar la cuenta contable de gasto en la ficha del proveedor dentro de la tabla de contribuyentes. El sistema la asignará automáticamente al importar el JSON. |
     | **Archivo JSON del DTE** | El archivo debe corresponder a un DTE válido emitido por el proveedor (formato JSON estándar del Ministerio de Hacienda). |
-    | **Tipo de DTE soportado** | Comprobante de Crédito Fiscal (CCF/CFE) incluyendo retención e IVA percepción. |
+    | **Tipo de DTE soportado** | Factura (01), Comprobante de Crédito Fiscal (CCF, 03) con retención e IVA percepción, Factura de Sujeto Excluido (14) y Factura de Exportación (11). |
 
 ---
 

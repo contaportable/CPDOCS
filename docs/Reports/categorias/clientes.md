@@ -138,8 +138,17 @@ Vista previa del reporte **![Reporte de listado de facturas pendientes por clien
 !!! note "Qué registros incluye"
     El reporte lista únicamente los documentos con saldo pendiente: los que quedaron en $0 no aparecen en el listado.
 
+!!! note "Documentos negativos (CCF y facturas)"
+    Un documento en negativo resta del saldo de su documento original, una sola vez:
+
+    - Un **CCF negativo** importado desde JSON resta del saldo de su CCF original.
+    - Una **factura negativa** sin documento relacionado resta de la factura original del mismo cliente y número.
+    - Si un documento tiene varios negativos, aparece una sola vez, con el total restado.
+
+    Cuando el saldo del original queda en cero, deja de aparecer en el listado. La misma regla aplica al aviso de cobro (CLI1A).
+
 !!! info "Reporte relacionado — CLI19"
-    El reporte de facturas pendientes de cobro (CLI19) incluye las **notas de débito** relacionadas al calcular los saldos pendientes.
+    El reporte de facturas pendientes de cobro (CLI19) incluye las **notas de débito** relacionadas al calcular los saldos pendientes. Aplica la misma regla de documentos negativos que CLI12.
 
 ---
 
@@ -497,7 +506,6 @@ Vista previa del reporte **![Reporte Ventas por familia](../../assets/reportes/c
     Este reporte permite visualizar un top de los clientes con mayor facturación.
     Se ha habilitado la **Exportación a Excel**.
 
-Vista previa del reporte **![TODO: Insertar Imagen - Reporte de clientes con más facturación](../../assets/reportes/clientes/CLI31.png){ align = center }**
 
 ---
 
@@ -507,7 +515,6 @@ Vista previa del reporte **![TODO: Insertar Imagen - Reporte de clientes con má
     Reporte complementario de estadísticas de venta.
     Se ha habilitado la **Exportación a Excel**.
 
-Vista previa del reporte **![TODO: Insertar Imagen - Reporte de estadísticas de venta](../../assets/reportes/clientes/CLI32.png){ align = center }**
 
 ---
 

@@ -17,6 +17,14 @@
 
 ## 🚀 Implementación
 
+!!! info "Exportación en PDF del evento de invalidación"
+    El evento de invalidación (0810) genera su PDF al exportar los DTE desde el resumen de ventas. Antes se omitía sin aviso y el mensaje final lo contaba como exportado. Ahora solo se cuenta el PDF que existe en disco, y los documentos que fallan aparecen en observaciones con el motivo.
+
+    ![Mensaje de éxito al exportar PDF de DTE con siete eventos de invalidación](../../assets/dteNormativaV2/Fase1_ExportarPDFEventosInvalidacion_01.png){ .align=center }
+
+    ![Carpeta de exportación con los PDF y los JSON de los eventos de invalidación](../../assets/dteNormativaV2/Fase1_ExportarPDFEventosInvalidacion_02.png){ .align=center }
+
+
  ![FASE1](../../assets/dteNormativaV2/Fase1_DTENormv2.png){ width="480" align=center }
 
 ---

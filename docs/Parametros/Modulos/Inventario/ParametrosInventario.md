@@ -72,6 +72,27 @@ Abra **Parámetros** desde la pestaña **Configuración** y haga clic en **Param
 
 ---
 
+## 🧮 Existencias en requisiciones
+
+| Opción | Qué hace | Valor inicial |
+| :--- | :--- | :---: |
+| **Calcular existencia en requisiciones a la fecha del documento** | Al validar la cantidad de una requisición, la existencia se calcula a la fecha del documento e ignora las salidas posteriores. Con **NO**, la existencia considera todos los movimientos. | NO |
+
+!!! note "Efecto inmediato y sin recálculo"
+    A diferencia de las opciones de costeo, este cambio no requiere **Recalcular costos**: aplica en la sesión en curso, sin reiniciar el sistema. No modifica costos ni saldos ya guardados.
+
+!!! warning "Úsela con precaución"
+    En fechas pasadas, la requisición puede permitir salidas aunque hoy no quede inventario físico, porque no considera las salidas hechas después de esa fecha.
+
+!!! info "Dónde se configura"
+    Abra **Parámetros** desde la pestaña **Configuración**, haga clic en **Param Gen** y vaya a la pestaña **Herramientas**, sección **Inventario**. Haga clic sobre la opción para cambiar entre **SI** y **NO**.
+
+    ![Sección Inventario de Herramientas con la opción Calcular existencia en requisiciones a la fecha del documento en SI](../../../assets/Parametros/ParametrosInventario/parametros_002.png){ .align=center }
+
+Para el uso en requisiciones, vea [Gestión de requisiciones, mermas y pérdidas](../../../modulos/inventario/requisiciones-mermas-y-perdidas.md).
+
+---
+
 ## ❓ Preguntas frecuentes
 
 ??? question "Registré una compra y el reporte de existencias no la muestra"
@@ -90,5 +111,6 @@ Abra **Parámetros** desde la pestaña **Configuración** y haga clic en **Param
 - [Gestión de inventario](../../../modulos/inventario/GestionInventario.md)
 - [Registro de Órdenes de Compra (OC)](../../../modulos/compras/registro_ordenes_compra.md)
 - [Reportes de inventario](../../../Reports/categorias/inventario.md)
+- [Gestión de requisiciones, mermas y pérdidas](../../../modulos/inventario/requisiciones-mermas-y-perdidas.md)
 
 ---

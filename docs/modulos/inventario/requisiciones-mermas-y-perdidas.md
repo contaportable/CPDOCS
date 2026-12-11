@@ -72,6 +72,12 @@ Para registrar una requisición:
 - Para agregar un producto de la lista, puede elegirlo con el mouse: la línea se llena con el producto. Si el producto no aparece en el catálogo, el sistema lo indica.
 - Si cuenta con lector de código de barras, puede activar la búsqueda por código de barras (ver [sección 3](#3-busqueda-de-productos-por-codigo-de-barras)) para agilizar la captura de productos.
 
+### 📊 Existencia a la fecha del documento
+
+Al ingresar la cantidad de un producto en una requisición, el sistema la valida contra la existencia del producto. Por defecto, la existencia considera todos los movimientos del producto.
+
+Si en la sección **Inventario** de los parámetros (pestaña **Herramientas**) la opción **Calcular existencia en requisiciones a la fecha del documento** está en **SI**, la requisición calcula la existencia a la fecha del documento e **ignora las salidas posteriores** a esa fecha. El cambio aplica de inmediato, sin reiniciar. Vea los detalles en [Parámetros de inventario](../../Parametros/Modulos/Inventario/ParametrosInventario.md).
+
 ### 🔁 Varias líneas del mismo producto <span class="estado estado-nuevo" data-hasta="2027-01-31">Nuevo</span>
 
 Por defecto, cada producto ocupa una sola línea. Si necesita pedir el mismo producto para varias bodegas, active la opción **Permitir varias líneas por producto**:

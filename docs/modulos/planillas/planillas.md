@@ -15,6 +15,8 @@
         H[7. Ficha de empleado]
         I[8. Reportes de nómina]
         J[9. Segmentación de AFP en el catálogo de cuentas]
+        K[10. Eliminar todos los registros de una pestaña]
+        L[11. Listado de empleados]
       end
 
       A --> B
@@ -26,6 +28,8 @@
       A --> H
       A --> I
       A --> J
+      A --> K
+      A --> L
 
     click B "#1-interfaz-principal-de-planillas" "Ir a Interfaz principal de planillas"
     click C "#2-funciones-y-caracteristicas-generales" "Ir a funciones generales"
@@ -39,45 +43,54 @@
     ```
 ---
 
-## 1. Interfaz principal de planillas
+## 🖥️ 1. Interfaz principal de planillas
 
 !!! abstract "Interfaz principal de planillas"
 
     El módulo de planillas permite gestionar todos los aspectos relacionados con el pago de sus empleados. Desde este menú principal se puede acceder a las diferentes funcionalidades del módulo.
 
-    **![Interfaz principal de planillas](../../assets/Planillas/PLN-Main-menu.png){ align=left }**
+    ![Interfaz principal de planillas](../../assets/Planillas/PLN-Main-menu.png){ .align=center }
+
+### 🖥️ Barra superior de la planilla <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+!!! note "Qué muestra la barra"
+    La barra superior indica el **número de la planilla**, su **periodo** (fecha inicial y fecha final) y si está **Abierta** o **Finalizada**. Se actualiza al abrir, crear o guardar la planilla.
+
+!!! tip "Mensajes temporales"
+    Cuando el sistema informa algo, por ejemplo «Se ha actualizado el sueldo del empleado», el mensaje ocupa el lugar de la barra durante **3 segundos** y luego vuelve a mostrarse la planilla. Así el mensaje y los datos de la planilla no se superponen.
+
+    Las confirmaciones de **Eliminar todo** y de cerrar sin guardar también indican el periodo de la planilla.
 
 ---
 
-## 2. Funciones y características generales
+## 🧩 2. Funciones y características generales
 
 !!! abstract "Características del módulo"
 
     El módulo de planillas de ContaPortable es una herramienta integral diseñada para facilitar la administración y el cálculo de la nómina de la empresa. Entre sus principales funciones se incluyen:
 
-    - **Gestión de empleados:** Creación y mantenimiento de la ficha del empleado, control de salarios, cargos, departamentos, y porcentajes de cotización (ISSS, AFP, INPEP).
+    - **Gestión de empleados:** Creación y mantenimiento de la ficha del empleado, control de salarios, cargos, departamentos, y porcentajes de cotización (ISSS, AFP, INPEP), y exportación del listado de empleados a Excel.
     - **Generación de planillas:** Creación de planillas quincenales, mensuales, vacacionales, o aguinaldos.
     - **Cálculo automático de retenciones:** Determinación automática de los descuentos de ley (ISSS, AFP, Impuesto sobre la Renta) basándose en las tablas y techos vigentes.
     - **Ingresos y deducciones:** Registro de horas extras, bonificaciones, viáticos, préstamos internos, y otras deducciones personalizadas.
     - **Emisión de boletas de pago:** Generación e impresión de boletas o recibos de pago para los empleados.
     - **Reportes de nómina:** Emisión de resúmenes de planilla, listados para integración contable (F14) e importación de registros.
 
-    <p style="text-align:center">
-    *Interfaz principal de planillas*
-    ![Interfaz principal de planillas](../../assets/Planillas/PLN-Main-View-Salary.png) <br><br>
-    *Gestión de empleados*
-    ![Gestión de empleados](../../assets/Planillas/PLN-Employee-Management.png) <br>
-    ![Ficha de empleado](../../assets/Planillas/PLN-Employee-Record.png) <br><br>
-    *Registro de ingresos y deducciones*
-    ![Registro de ingresos y deducciones](../../assets/Planillas/PLN-Incomes-Deductions.png) <br><br>
-    *Emisión de boletas de pago*
-    ![Emisión de boletas de pago](../../assets/Planillas/PLN-Payment-Voucher.png) <br><br>
-    *Reportes de nómina*
-    ![Reportes de nómina](../../assets/Planillas/PLN-Payroll-Report.png) <br>
-    </p>
+    ![Interfaz principal de planillas](../../assets/Planillas/PLN-Main-View-Salary.png){ .align=center }
+
+    ![Gestión de empleados](../../assets/Planillas/PLN-Employee-Management.png){ .align=center }
+
+    ![Ficha de empleado](../../assets/Planillas/PLN-Employee-Record.png){ .align=center }
+
+    ![Registro de ingresos y deducciones](../../assets/Planillas/PLN-Incomes-Deductions.png){ .align=center }
+
+    ![Emisión de boletas de pago](../../assets/Planillas/PLN-Payment-Voucher.png){ .align=center }
+
+    ![Reportes de nómina](../../assets/Planillas/PLN-Payroll-Report.png){ .align=center }
+
 ---
 
-## 3. Cuadratura y cálculo de ISSS
+## 🧮 3. Cuadratura y cálculo de ISSS
 
 !!! abstract "Distribución del cálculo de deducciones para el ISSS"
 
@@ -97,10 +110,7 @@
 
     **Nota**: Se mostrará un mensaje descriptivo sobre los ajustes aplicados en cuanto a las deducciones de ISSS, para que el usuario pueda comprender como se realiza el ajuste.
 
-    <p style="text-align:center">
-    *Mensaje explicativo sobre ajuste en el cálculo de deducción ISSS*
-    ![Mensaje sobre ajuste en el cálculo de deducción ISSS](../../assets/Planillas/PLN-ISSS-Calc-1.png)
-    </p>
+    ![Mensaje explicativo sobre ajuste en el cálculo de deducción ISSS](../../assets/Planillas/PLN-ISSS-Calc-1.png){ .align=center }
 
 !!! tip "Casos que conviene revisar"
     El techo proporcional contempla los **meses de 31 días**, las quincenas con salarios de **$1,000 o más** y el redondeo del monto retenido. Verifique además que el período de la planilla tenga sus fechas completas antes de calcular, ya que el techo proporcional se determina a partir de ellas.
@@ -111,42 +121,37 @@
 
 ---
 
-## 4. Planilla Quincena 25
+## 📅 4. Planilla Quincena 25
 
 !!! abstract "Planilla Quincena 25"
 
     Esta opción permite acceder al módulo de **Planilla Quincena 25**, donde se podrá gestionar y calcular la planilla correspondiente a la segunda quincena del mes.
 
-    Para más información, consulte la documentación detallada: 
-    
+    Para más información, consulte la documentación detallada:
+
     - **[Ir a la documentación de Planilla Quincena 25 :material-arrow-right-bold-box-outline:](planillas_Q25.md){ .md-button }**
 
 ---
 
-## 5. Exportación a CSV de Pago
+## 🏦 5. Exportación a CSV de Pago
 
 !!! abstract "Generación de CSV de Pago"
 
     Para facilitar el proceso de pago de salarios por medio de plataformas bancarias, el módulo de planillas incorpora un **botón para generar un archivo CSV de pago**.
-    
+
     Esta funcionalidad exporta los montos netos (después de las deducciones correspondientes) a pagar junto con la información bancaria de cada empleado (número de cuenta), en un formato estandarizado `.csv` que puede ser cargado directamente en el portal de la institución financiera para realizar las transferencias masivas.
 
     **Nota importante**: De momento solamente es posible generar el CSV de pago con una estructura para subir a la plataforma del Banco Agrícola.
 
-    <p style="text-align:center">
-    *Ubicación del botón de generación de CSV de pago*
-    ![Generación de CSV de Pago](../../assets/Planillas/PLN-Payment-CSV.png){ align=center }
+    ![Ubicación del botón de generación de CSV de pago](../../assets/Planillas/PLN-Payment-CSV.png){ .align=center }
 
-    *Configuración de las columnas del CSV de pago*
-    ![Configuración de las columnas del CSV de Pago](../../assets/Planillas/PLN-Payment-CSV-Headers.png){ align=center }
+    ![Configuración de las columnas del CSV de pago](../../assets/Planillas/PLN-Payment-CSV-Headers.png){ .align=center }
 
-    *Resultado de la generación del CSV de pago*
-    ![Resultado de la generación del CSV de Pago](../../assets/Planillas/PLN-Payment-CSV-Notepad-Result.png){ align=center }
-    </p>
+    ![Resultado de la generación del CSV de pago](../../assets/Planillas/PLN-Payment-CSV-Notepad-Result.png){ .align=center }
 
 ---
 
-## 6. Vacaciones y aguinaldo
+## 🏖️ 6. Vacaciones y aguinaldo
 
 !!! abstract "Cálculo de vacaciones y aguinaldo"
 
@@ -155,9 +160,40 @@
     - **Aguinaldo exento:** el monto de aguinaldo se presenta con la máscara de **exento hasta $1,500**, conforme al tope legal vigente.
     - **Cálculo proporcional:** el cheque para calcular el aguinaldo y la Quincena 25 de forma proporcional se activa desde los [Parámetros Generales](../../Parametros/ParametrosGenerales.md).
 
+### 🧮 Calcular Aguinaldos <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+!!! note "Configuración de aguinaldo de cada empleado"
+    El botón **Calcular Aguinaldos** usa la configuración de aguinaldo del propio empleado. Antes podía tomar la configuración de otro empleado y dar montos que no correspondían.
+
+    Al agregar un empleado que tiene un aguinaldo registrado como ingreso, el sistema usa la configuración de ese empleado y su tipo de salario correcto. Antes los montos salían muy bajos.
+
+    ![Pestaña Aguinaldo con el Valor Cal calculado para cada empleado](../../assets/Planillas/PLN-Calcular-Aguinaldos.png){ .align=center }
+
+### 🗓️ Fecha 1 del aguinaldo <span class="estado estado-nuevo" data-hasta="2027-01-31">Nuevo</span>
+
+!!! note "Regla de un año de servicio"
+    En la pestaña **Aguinaldo**, la celda **Fecha 1** no se puede editar cuando el empleado tiene **menos de un año** entre su fecha de ingreso y la **Fecha 2** de la fila (menos de 365 días). Con un año o más, **Fecha 1** sigue editable.
+
+!!! example "Si intenta cambiar la Fecha 1 con menos de un año"
+    1. Intente editar la celda **Fecha 1**. El sistema no permite el cambio y muestra un aviso con la fecha de ingreso del empleado.
+    2. El aviso pregunta **¿Desea ir a la ficha del empleado ahora?**, con los botones **Sí** y **No**.
+    3. Presione **Sí** para abrir la ficha del empleado. Presione **No** para cerrar el aviso sin cambiar nada.
+    4. Cambie la fecha de ingreso en la ficha y ciérrela. Al cerrarla, la **Fecha 1** y el **Valor Cal** de la fila se actualizan con la nueva fecha de ingreso.
+
+    Si la nueva fecha de ingreso ya cumple un año frente a la **Fecha 2**, la **Fecha 1** pasa al 12/12 del año anterior (por ejemplo **12/12/2025**), la celda vuelve a ser editable y el **Valor Cal** se calcula desde esa fecha.
+
+    ![Aviso al intentar cambiar la Fecha 1 de un empleado con menos de un año](../../assets/Planillas/PLN-Aguinaldo-Fecha1-Aviso.png){ .align=center }
+
+    ![Ficha de empleado con la Fecha de Ingreso que usa el aguinaldo](../../assets/Planillas/PLN-Aguinaldo-Ficha-Ingreso.png){ .align=center }
+
+    ![Pestaña Aguinaldo con la Fecha 1 y el Valor Cal actualizados](../../assets/Planillas/PLN-Aguinaldo-Fecha1-Actualizada.png){ .align=center }
+
+!!! tip "Cuando el empleado cumple un año"
+    Si cambia la **Fecha 2** de la fila y el empleado ya cumple un año de servicio, la **Fecha 1** se habilita de nuevo.
+
 ---
 
-## 7. Ficha de empleado
+## 🗂️ 7. Ficha de empleado
 
 !!! abstract "Datos del empleado y plantilla de importación"
 
@@ -166,26 +202,20 @@
     - **Correo electrónico** del empleado.
     - **Descripción** de la planilla, para anotar observaciones del período.
 
-    <p style="text-align:center">
-    *Ficha de empleado con sus datos de contacto*
-    ![TODO: Insertar Imagen - Ficha de empleado con el campo de correo electrónico](../../assets/Planillas/PLN-Ficha-Empleado.png){ align=center }
-    </p>
+    ![Ficha de empleado con el campo de correo electrónico](../../assets/Planillas/PLN-Ficha-Empleado.png){ .align=center }
 
-### Plantilla de importación de empleados
+### 📥 Plantilla de importación de empleados
 
 La plantilla para importar empleados de forma masiva incluye las columnas de **banco**, **fecha de nacimiento** y **correo electrónico**, además de los datos laborales.
 
 !!! tip "Antes de importar"
     Verifique que la plantilla no contenga filas vacías intercaladas y que los encabezados coincidan con los de la plantilla oficial, ya que ambos elementos determinan cómo se leen los datos.
 
-<p style="text-align:center">
-*Plantilla de importación de empleados*
-![TODO: Insertar Imagen - Plantilla de importación de empleados](../../assets/Planillas/PLN-Plantilla-Importacion.png){ align=center }
-</p>
+    ![Plantilla de importación de empleados](../../assets/Planillas/PLN-Plantilla-Importacion.png){ .align=center }
 
 ---
 
-## 8. Reportes de nómina
+## 📊 8. Reportes de nómina
 
 !!! abstract "Reportes y exportación"
 
@@ -193,23 +223,15 @@ La plantilla para importar empleados de forma masiva incluye las columnas de **b
     - **PLN24 — Detalle de ingresos y egresos:** presenta el desglose de ingresos y egresos de la planilla del período.
     - **Exportación a Excel:** la exportación de las planillas incluye el **nombre de la empresa** y el **departamento** de cada empleado.
 
-<p style="text-align:center">
-*Reporte PLN24 — Detalle de ingresos y egresos*
-![TODO: Insertar Imagen - Reporte PLN24 de detalle de ingresos y egresos](../../assets/Planillas/PLN24-Detalle-Ingresos-Egresos.png){ align=center }
-</p>
-
-### Estados de la planilla única
+### 🔁 Estados de la planilla única
 
 Sobre una planilla única puede **borrarla**, **restaurarla** y **declararla**, siguiendo los mismos estados de *en proceso*, *presentada* y *borrada* que utilizan los demás anexos del sistema.
 
-<p style="text-align:center">
-*Opciones de borrado, restauración y declaración de la planilla única*
-![TODO: Insertar Imagen - Opciones de estado de la planilla única](../../assets/Planillas/PLN-Estados-Planilla-Unica.png){ align=center }
-</p>
+Para los códigos de observación de la planilla única y la revisión antes de generar el CSV, vea [Planilla única: códigos de observación](planilla_unica_codigos.md).
 
 ---
 
-## 9. Segmentación de AFP en el catálogo de cuentas
+## 🔗 9. Segmentación de AFP en el catálogo de cuentas
 
 !!! abstract "Contabilización por AFP"
 
@@ -224,6 +246,8 @@ Sobre una planilla única puede **borrarla**, **restaurarla** y **declararla**, 
 
 Cada pestaña de la planilla (**Planilla**, **Vacaciones**, **Aguinaldo** y **Quincena 25**) tiene el botón **Eliminar todo**. Sirve para vaciar la pestaña de una sola vez, sin eliminar empleado por empleado.
 
+![Pestaña Planilla con el botón Eliminar todo junto a Eliminar](../../assets/Planillas/PLN-Eliminar-Todo-Boton.png){ .align=center }
+
 !!! danger "Eliminación masiva"
     Al confirmar, se eliminan **todos** los registros de la pestaña. El mensaje de confirmación indica que, en la pestaña **Planilla**, también se eliminan las vacaciones, el aguinaldo y la Quincena 25 de esos empleados.
 
@@ -233,9 +257,58 @@ Cada pestaña de la planilla (**Planilla**, **Vacaciones**, **Aguinaldo** y **Qu
     3. Lea el mensaje de confirmación. La respuesta por defecto es **No**.
     4. Presione **Sí** para continuar.
 
-    ![Mensaje de confirmación al presionar Eliminar todo en la pestaña Planilla](../../assets/Planillas/PLN-Eliminar-Todo.png){ align=center }
+    ![Mensaje de confirmación al presionar Eliminar todo en la pestaña Planilla](../../assets/Planillas/PLN-Eliminar-Todo.png){ .align=center }
 
 !!! note "Resultado"
     Al vaciar la pestaña **Planilla**, los totales quedan en cero. Los botones **+ Agregar Empleado** y **- Eliminar Empleado** tienen el mismo nombre en todas las pestañas.
+
+---
+
+## 📋 11. Listado de empleados <span class="estado estado-nuevo" data-hasta="2027-03-31">Nuevo</span>
+
+En **Archivos > Empleados** la barra superior muestra los botones **Nuevo**, **Abrir**, **Actualizar**, **Seleccionar** y **Exportar a Excel**, cada uno con su imagen. Al dejar el cursor sobre **Seleccionar** o **Exportar a Excel** aparece una breve descripción.
+
+### 📤 Exportar a Excel
+
+!!! abstract "Qué se exporta"
+    El botón **Exportar a Excel** abre un menú con las opciones disponibles:
+
+    - **Exportar lo que se ve (N):** los empleados del listado actual, respetando la carpeta (**Todos**, **Activo** o **Inactivo**), la pestaña de departamento, el texto del recuadro de búsqueda y el orden de la columna elegida.
+    - **Exportar seleccionados (N):** solo los empleados marcados con la casilla de la primera columna. Si hay empleados marcados en otra carpeta o departamento, el menú muestra **Exportar seleccionados de esta vista** y **Exportar todos los seleccionados**.
+    - **Exportar todos los empleados (N):** la lista completa, sin importar la carpeta, el departamento ni la búsqueda.
+
+    Las opciones sin empleados aparecen deshabilitadas. El Excel contiene las columnas visibles del listado, en el mismo orden y con los mismos títulos. La casilla de selección no se exporta.
+
+    Debajo del nombre de la empresa se indica qué se exportó:
+
+    - Al exportar lo que se ve: por ejemplo, *Empleados: Activo - Departamento: Ventas*.
+    - Al exportar seleccionados: *Empleados seleccionados*.
+    - Al exportar todos los empleados: *Todos los empleados (sin filtros)*.
+
+    ![Menú Exportar a Excel con las tres opciones y el número de empleados de cada una](../../assets/Planillas/PLN-Employee-Export-Menu.png){ .align=center }
+
+!!! example "Cómo exportar solo algunos empleados"
+    1. Marque la casilla de cada empleado que desea exportar. Con el botón **Seleccionar** puede marcar todos, ninguno o invertir la selección.
+    2. Presione **Exportar a Excel** y elija **Exportar seleccionados**.
+    3. El sistema indica cuántos empleados se exportarán. Presione **Sí** para continuar.
+    4. Excel se abre con el listado. Guárdelo con el nombre y la ubicación que desee.
+
+    ![Aviso que indica cuántos empleados seleccionados se exportarán](../../assets/Planillas/PLN-Employee-Export-Aviso.png){ .align=center }
+
+!!! note "Formato del archivo"
+    - El **Id**, el **DUI**, el **NIT** y el **ISSS** se exportan como texto, para conservar los ceros a la izquierda.
+    - Las **fechas** se exportan como texto con el formato **dd/mm/aaaa**. Una fecha vacía queda como celda vacía.
+    - El **sueldo nominal** se exporta como número, con formato `#,##0.00`.
+    - Si no hay empleados para exportar, el sistema muestra un aviso y no abre Excel.
+
+    ![Archivo de Excel con el listado de todos los empleados y la columna Estado](../../assets/Planillas/PLN-Employee-List-Excel.png){ .align=center }
+
+### 🧾 Estado y NIT en el listado
+
+!!! tip "Cambios en las columnas"
+    - La columna **Estado** ahora muestra **Activo**, **Inactivo** o **Sin estado** en lugar de 1 o 2. Puede ordenar por esa columna.
+    - La columna **NIT** se muestra completa; antes se cortaba a 10 caracteres.
+
+    ![Listado de empleados con la columna Estado en Activo o Inactivo](../../assets/Planillas/PLN-Employee-List-Estado.png){ .align=center }
 
 ---

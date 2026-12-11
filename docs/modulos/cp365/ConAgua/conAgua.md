@@ -60,7 +60,7 @@ El módulo ConAgua extiende el sistema ContaPortable como módulo independiente 
 
     ![Configuración de proyectos y clientes — vista 2](../../../assets/cp365/ConAgua/config_proyecto_clientes_02.png){ align=center }
 
-### DASBOARD - MENU DEL MODULO
+### 📊 Dashboard — menú del módulo
 
 !!! note "Registro de consumo"
     Al ingresar al módulo encontra el menu de navegación con las siguientes opciones:
@@ -81,6 +81,8 @@ El módulo ConAgua extiende el sistema ContaPortable como módulo independiente 
      Tambien permite conocer las lecturas y facturas por proyecto, filtrarlas por periodo y por estado
 
      Acceso rapido a las opciones de transmitir DTES por proyectos y Reenvio de correos del DTE por proyectos, Consultar y visualizar facturas por proyectos
+
+     Los registros sin fecha de emisión no se cuentan en el dashboard, así que no impiden entrar al módulo.
 
 ### 🔒 Comportamiento con módulo desactivado
 
@@ -126,7 +128,7 @@ El módulo ConAgua extiende el sistema ContaPortable como módulo independiente 
     === "3️⃣ Generar facturas (Pestaña 2)"
         9. En la Pestaña 2, usar **Importar desde sistema** (traslada lecturas de Pestaña 1) o **Importar desde Excel** (carga plantilla externa).
         10. Revisar los datos de consumo y montos calculados.
-        11. Ejecutar **Convertir a facturas**.
+        11. Ejecutar **Convertir a facturas**; antes el sistema valida los registros (ver [Procesamiento de lecturas](conAgua_procesamientoLecturas.md)).
         12. El sistema genera las facturas en estado **Generado** — los registros con consumo=0 se omiten automáticamente.
         13. Transmitir las facturas en bloque generadas de forma masiva.
 

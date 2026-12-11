@@ -46,12 +46,20 @@ Use la captura de partidas para registrar asientos que no vienen de la contabili
 ### ➕ Agregar líneas
 
 - **Insertar Línea:** agrega una línea justo en la posición donde está el cursor. Así no tiene que mover las líneas que ya capturó.
+- **Importar, en una partida única:** trae las líneas desde un archivo de Excel. Se agregan al final de la partida, en el mismo orden del archivo, y conservan ese lugar al guardar.
 - **Flecha abajo, en una partida única:** cuando el cursor está en la última línea, presione la **flecha abajo** para agregar una línea nueva. El cursor queda en la columna de **fecha**.
 
 !!! note "Cuándo la flecha no agrega línea"
     - La última línea está en blanco.
     - La cuenta de la última línea no existe o es una cuenta de mayor. El sistema avisa, y debe corregir la cuenta.
     - La partida pertenece a un periodo cerrado.
+
+### 💾 Al guardar una partida única
+
+Al presionar **Guardar** o **Imprimir**, el sistema revisa todas las líneas y guarda la partida sin mover la pantalla. Al terminar, la cuadrícula queda en la **misma línea donde estaba trabajando**, aunque la haya insertado en medio de la partida, y puede seguir capturando desde ahí.
+
+- Las líneas con la **cuenta en blanco** no se guardan: el sistema le avisa cuántas se omitieron. Si estaba en una de ellas, la cuadrícula queda en la línea que ahora ocupa ese lugar.
+- Si alguna línea tiene un error, el sistema muestra el mensaje y la cuadrícula se queda en la línea donde estaba. Las líneas con error se marcan en rojo.
 
 ---
 

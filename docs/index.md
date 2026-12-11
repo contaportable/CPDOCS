@@ -24,6 +24,86 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
     <div class="grid cards" markdown>
 
+    - :material-cash-register: **Depósitos bancarios** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Registre cobros con POS, busque documentos más rápido y revise los saldos al guardar.
+
+        [Ir a depósitos](modulos/bancos/depositos_documentos_multiples.md)
+
+    - :material-notebook-edit-outline: **Captura de partidas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        En la partida única, al guardar la cuadrícula se queda en la línea donde trabajaba.
+
+        [Ir a captura de partidas](modulos/contabilidad/captura_partida_contable.md)
+
+    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Aguinaldo con Fecha 1 protegida, botón Eliminar todo y listado de empleados con exportación a Excel.
+
+        [Ir a planillas](modulos/planillas/planillas.md)
+
+    - :material-file-table-outline: **Planilla única** <span class="estado estado-nuevo" data-hasta="2026-12-31">Nuevo</span>
+
+        ---
+
+        Códigos de observación del 00 al 23, barra de totales y filas que el SPU rechazaría.
+
+        [Ir a planilla única](modulos/planillas/planilla_unica_codigos.md)
+
+    - :material-file-pdf-box: **DTE: eventos en PDF** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Los eventos de invalidación y de retorno se exportan en PDF junto con los DTE.
+
+        [Ir a eventos de invalidación](modulos/dteNormativaV2/fase1.md)
+
+    - :material-send-outline: **DTE: retransmisión por dirección** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Si Hacienda rechaza la dirección del receptor, el sistema la corrige y reintenta una vez.
+
+        [Ir a la retransmisión](modulos/dteNormativaV2/fase3.md)
+
+    - :material-water-outline: **ConAgua: lecturas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        La plantilla de lecturas se valida al cargarla y antes de convertir a facturas.
+
+        [Ir a procesamiento de lecturas](modulos/cp365/ConAgua/conAgua_procesamientoLecturas.md)
+
+    - :material-account-cash-outline: **ConAgua: cobros con AKI PAGO** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        El listado CXC avisa si el colector no cuadra con la antigüedad de saldos.
+
+        [Ir a gestión de cobros](modulos/cp365/ConAgua/conAgua_gestionCobros.md)
+
+    - :material-file-clock-outline: **Cuentas por pagar** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Al crear un quedan, el proveedor debe corresponder al nodo del árbol.
+
+        [Ir a cuentas por pagar](modulos/compras/gestion_cuentas_por_pagar.md)
+
+    - :material-account-arrow-left-outline: **Reportes de clientes** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Los CCF y las facturas en negativo restan de su documento original.
+
+        [Ir a reportes de clientes](Reports/categorias/clientes.md)
+
     - :material-cart-arrow-down: **Órdenes de compra** <span class="estado estado-nuevo" data-hasta="2026-12-18">Nuevo</span>
 
         ---
@@ -72,11 +152,11 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir al actualizador](modulos/actualizador/actualizador_contaportable.md)
 
-    - :material-file-document-edit-outline: **Órdenes de gasto y CXP** <span class="estado estado-actualizado" data-hasta="2026-12-18">Actualizado</span>
+    - :material-file-document-edit-outline: **Órdenes de gasto y CXP** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
 
         ---
 
-        Registre gastos y controle lo que debe pagar, paso a paso.
+        Registre gastos, importe facturas de exportación desde el JSON y controle lo que debe pagar.
 
         [Ir a órdenes de gasto](modulos/compras/registro_ordenes_gasto.md)
 
@@ -110,6 +190,14 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
     <div class="grid cards" markdown>
 
+    - :material-file-clock-outline: **Cuentas por pagar** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Al crear un quedan, el proveedor debe corresponder al nodo del árbol.
+
+        [Ir a cuentas por pagar](modulos/compras/gestion_cuentas_por_pagar.md)
+
     - :material-cart-arrow-down: **Órdenes de compra** <span class="estado estado-nuevo" data-hasta="2026-12-18">Nuevo</span>
 
         ---
@@ -134,11 +222,11 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a requisiciones y mermas](modulos/inventario/requisiciones-mermas-y-perdidas.md)
 
-    - :material-file-document-edit-outline: **Órdenes de gasto y CXP** <span class="estado estado-actualizado" data-hasta="2026-12-18">Actualizado</span>
+    - :material-file-document-edit-outline: **Órdenes de gasto y CXP** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
 
         ---
 
-        Registre gastos y controle lo que debe pagar, paso a paso.
+        Registre gastos, importe facturas de exportación desde el JSON y controle lo que debe pagar.
 
         [Ir a órdenes de gasto](modulos/compras/registro_ordenes_gasto.md)
 
@@ -156,6 +244,14 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
     <div class="grid cards" markdown>
 
+    - :material-cash-register: **Depósitos bancarios** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Registre cobros con POS, busque documentos más rápido y revise los saldos al guardar.
+
+        [Ir a depósitos](modulos/bancos/depositos_documentos_multiples.md)
+
     - :material-bank-check: **Reportes de bancos** <span class="estado estado-nuevo" data-hasta="2026-12-18">Nuevo</span>
 
         ---
@@ -171,6 +267,82 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
         Mueva dinero entre cuentas bancarias en pocos pasos.
 
         [Ir al traslado de fondos](modulos/bancos/transferenciasBancarias.md)
+
+    </div>
+
+=== "📒 Contabilidad y planillas"
+
+    <div class="grid cards" markdown>
+
+    - :material-notebook-edit-outline: **Captura de partidas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        En la partida única, al guardar la cuadrícula se queda en la línea donde trabajaba.
+
+        [Ir a captura de partidas](modulos/contabilidad/captura_partida_contable.md)
+
+    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Aguinaldo con Fecha 1 protegida, botón Eliminar todo y listado de empleados con exportación a Excel.
+
+        [Ir a planillas](modulos/planillas/planillas.md)
+
+    - :material-file-table-outline: **Planilla única** <span class="estado estado-nuevo" data-hasta="2026-12-31">Nuevo</span>
+
+        ---
+
+        Códigos de observación del 00 al 23, barra de totales y filas que el SPU rechazaría.
+
+        [Ir a planilla única](modulos/planillas/planilla_unica_codigos.md)
+
+    </div>
+
+=== "📤 Ventas, DTE y ConAgua"
+
+    <div class="grid cards" markdown>
+
+    - :material-file-pdf-box: **DTE: eventos en PDF** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Los eventos de invalidación y de retorno se exportan en PDF junto con los DTE.
+
+        [Ir a eventos de invalidación](modulos/dteNormativaV2/fase1.md)
+
+    - :material-send-outline: **DTE: retransmisión por dirección** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Si Hacienda rechaza la dirección del receptor, el sistema la corrige y reintenta una vez.
+
+        [Ir a la retransmisión](modulos/dteNormativaV2/fase3.md)
+
+    - :material-water-outline: **ConAgua: lecturas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        La plantilla de lecturas se valida al cargarla y antes de convertir a facturas.
+
+        [Ir a procesamiento de lecturas](modulos/cp365/ConAgua/conAgua_procesamientoLecturas.md)
+
+    - :material-account-cash-outline: **ConAgua: cobros con AKI PAGO** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        El listado CXC avisa si el colector no cuadra con la antigüedad de saldos.
+
+        [Ir a gestión de cobros](modulos/cp365/ConAgua/conAgua_gestionCobros.md)
+
+    - :material-account-arrow-left-outline: **Reportes de clientes** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Los CCF y las facturas en negativo restan de su documento original.
+
+        [Ir a reportes de clientes](Reports/categorias/clientes.md)
 
     </div>
 

@@ -26,6 +26,16 @@
     - Mejoras en el control de vencimiento de token al transmitir DTEs.
     - Se agregan las columnas de código de generación y número de control en el resumen de ventas.
 
+!!! note "Retransmisión cuando Hacienda rechaza el distrito del receptor"
+    Si el MH rechaza un DTE por la dirección del receptor (departamento, municipio, distrito o complemento), el sistema relee la ficha del cliente o proveedor y decide la corrección. Se intenta **un solo reintento** por documento:
+
+    - **Municipio o dirección vacíos o inválidos en el documento:** se completan desde la ficha, se actualiza la factura y se retransmite sin preguntar.
+    - **Distrito de la ficha que no corresponde al municipio del documento:** se envía el DTE con el distrito del municipio del documento. Desde **Facturas**, el sistema pregunta antes si desea retransmitir con esa dirección (**Sí** / **No**). En la transmisión múltiple lo hace sin preguntar, solo si departamento, municipio y distrito concuerdan; si no concuerdan, el DTE queda sin retransmitir.
+    - **Municipio con varios distritos y distrito vacío o que no le pertenece en la ficha:** no se retransmite. Corrija el distrito en la ficha del cliente y vuelva a transmitir.
+    - **Ni el documento ni la ficha tienen un municipio y dirección válidos:** corrija la ficha del cliente y vuelva a transmitir.
+
+    Cada decisión queda registrada en la bitácora de transmisión.
+
 !!! info "Control de versiones de esquemas DTE"
     Nuevo esquema/versión para cada tipo de DTE:
 

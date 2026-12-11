@@ -80,7 +80,9 @@ Agregue una línea por cada concepto del gasto. Use los botones **+** y **-** pa
 ![Detalle de líneas de gasto](../../assets/Compras/ordenesGasto/03_detalle_orden_gasto.png){ align=center }
 
 !!! warning "Use cuentas de detalle"
-    La columna **Código** no acepta cuentas de mayor. Si elige una, el sistema muestra el aviso *"La cuenta XXXX es de mayor y no se puede usar en la Orden de Gasto. Elija una cuenta de detalle."* y vacía la celda.
+    La columna **Código** no acepta cuentas de mayor, aunque la ventana de cuentas no esté abierta. Si elige una, el sistema muestra el aviso *"La cuenta XXXX es de mayor y no se puede usar en la Orden de Gasto. Elija una cuenta de detalle."* y vacía la celda.
+
+    ![Aviso que indica que la cuenta 110101 es de mayor y no se puede usar en la orden de gasto](../../assets/Compras/ordenesGasto/bloqueo_activo_cuenta_mayor_01.png){ .align=center }
 
     Al guardar, si una línea tiene una cuenta de mayor, el sistema muestra *"Lineas No. N contiene una cuenta de mayor"* y no guarda la orden. Corrija esas líneas y guarde de nuevo.
 
@@ -90,7 +92,7 @@ Agregue una línea por cada concepto del gasto. Use los botones **+** y **-** pa
     El botón **Importar** carga las líneas desde un archivo Excel con las columnas **Código, Descripción, Cantidad y Costo**. Es útil cuando la orden tiene muchas líneas.
 
 !!! tip "Desde un DTE en JSON"
-    El botón **Importar JSON** carga un comprobante DTE en formato JSON. Vea el detalle en [Importar JSON del DTE en OG](importJsonOG.md).
+    El botón **Importar JSON** carga un comprobante DTE en formato JSON (factura, CCF, factura de sujeto excluido o factura de exportación). Vea el detalle en [Importar JSON del DTE en OG](importJsonOG.md).
 
 ---
 

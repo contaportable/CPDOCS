@@ -1,6 +1,38 @@
 # Changelog ContaPortable
 ---
 
+## 2026-12-09
+
+### 📝 Nuevas Características
+- Cambio: Planillas, Aguinaldo: Fecha 1 bloqueada para empleados con menos de un año.
+- Descripción: Si el empleado tiene menos de un año a la Fecha 2, la Fecha 1 no se puede editar. Al intentarlo, el aviso indica su fecha de ingreso y ofrece abrir su ficha; al cerrarla, la Fecha 1 y el Valor Cal se actualizan con la nueva fecha de ingreso. Con un año o más, la Fecha 1 sigue editable.
+
+---
+
+## 2026-12-08
+
+### 📝 Nuevas Características
+- Cambio: Depósitos: guardar y agregar documentos más rápido.
+- Descripción: Guardar un depósito con 120 documentos pasa de unos 18 s a unos 2 s, y agregar documentos desde el buscador es mucho más rápido. Los datos guardados y los saldos son los mismos.
+- Cambio: Depósitos: revisión de saldos de los documentos al guardar.
+- Descripción: Al guardar se revisa que ningún abono o cargo supere el saldo disponible de su documento. Con el parámetro DEP_VALIDAR_SALDO_CXC en SI no deja guardar y lista los documentos excedidos; en NO pide confirmación y lo deja registrado en la bitácora.
+- Cambio: Depósitos: buscador de documentos más rápido y con cancelación.
+- Descripción: Con periodos amplios el buscador es mucho más rápido (un año pasa de unos 70 s a unos 12 s). Mientras busca muestra su avance y se puede cancelar con el botón «Cancelar búsqueda», con Esc o con la X. Si no encuentra documentos, el aviso indica el periodo buscado y sugiere ampliarlo.
+- Cambio: ConAgua: validaciones al convertir lecturas a facturas.
+- Descripción: Para convertir a facturas se exige fecha de emisión y de vencimiento, un proyecto seleccionado y un tipo de DTE válido. El sistema avisa, sin bloquear, si el vencimiento es anterior a la emisión, si hay importes negativos o si el total no cuadra con saldo + canon + subtotal.
+- Cambio: ConAgua: plantilla de lecturas con encabezados validados.
+- Descripción: Al importar la plantilla se comprueban los encabezados contra la plantilla del sistema. Si se insertó, eliminó o movió una columna, la plantilla se rechaza e indica cuál, en lugar de cargar importes y fechas corridos. Tampoco aparece el aviso de «Plantilla cargada» cuando se rechaza.
+- Cambio: DTE: PDF de los eventos de invalidación y retorno.
+- Descripción: Al exportar PDF de DTE, los eventos de invalidación (0810) y retorno (0812) generan su PDF. Antes se saltaban sin aviso y el mensaje los contaba como exportados; ahora los que fallan se reportan con su motivo.
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Caja Chica: botón Borrar en el detalle.
+- Descripción: Borrar elimina solo la línea seleccionada; antes se borraban todas las líneas de la caja.
+- Cambio: ConAgua: saldo CxC del colector AKI PAGO.
+- Descripción: El saldo cruza por la llave completa del cliente y avisa si el total no cuadra con CLI22. El dashboard ya no da error al entrar al módulo cuando hay encabezados sin fecha de emisión.
+
+---
+
 ## 2026-12-04
 
 ### 📝 Nuevas Características
@@ -14,6 +46,13 @@
 - Descripción: Al generar el CSV se puede abrir el archivo en el Bloc de notas o la carpeta donde se guardó, sin congelar el sistema. Cancelar ya no abre un Bloc de notas vacío, y si el archivo está abierto en otro programa el sistema avisa.
 - Cambio: Planilla Única: botones, título y letra.
 - Descripción: Los botones se reorganizaron, la ventana se titula «Planilla Única» y los controles y las columnas del detalle usan letra Segoe UI. El botón Imprimir, que no hacía nada, queda oculto.
+
+- Cambio: Empleados: exportar a Excel.
+- Descripción: Nuevo botón «Exportar a Excel» con menú para exportar lo que se ve, los empleados seleccionados o todos. El Excel respeta el orden y las columnas visibles; Id, DUI, NIT e ISSS salen como texto con sus ceros y las fechas como dd/mm/aaaa.
+- Cambio: Empleados: columna Estado y NIT completo.
+- Descripción: La columna Estado muestra Activo, Inactivo o Sin estado en lugar de 1 o 2, y el NIT se ve completo en el listado.
+- Cambio: Exportaciones a Excel del sistema más rápidas.
+- Descripción: Por ejemplo, 500 filas pasan de unos 80 s a unos 11 s, y el archivo generado es el mismo de antes.
 
 ### 🐞 Corrección de Errores (Bugs)
 - Cambio: Planilla Única: nombres con tilde o ñ en el CSV.
@@ -34,6 +73,8 @@
 - Descripción: Los CCF negativos importados por JSON restan del saldo de su CCF original. Las facturas negativas sin documento relacionado restan de la factura original del mismo cliente y número. Un documento con varios negativos aparece una sola vez.
 - Cambio: Planillas, Aguinaldo: configuración del empleado.
 - Descripción: «Calcular Aguinaldos» usa la configuración del propio empleado. Antes podía tomar la de otro empleado y dar montos desorbitados. Al agregar empleados con aguinaldo registrado como ingreso se usa su configuración y su tipo de salario; antes salían montos muy bajos (por ejemplo 2.00 en lugar de 900.00).
+- Cambio: Quedans: errores al abrir o modificar un quedan.
+- Descripción: Ya no aparecen los errores «No se encuentra la variable 'LLOK'» ni «Property PIDPROVCONTEXTO is not found». Al editar un quedan ya no cambia su proveedor por el del árbol; el del árbol solo se preselecciona al agregar uno nuevo.
 
 ---
 
@@ -50,6 +91,8 @@
 - Descripción: El número de control ya no se muestra cortado en los reportes.
 - Cambio: Exportación a Excel: controles cortados.
 - Descripción: Se corrigió la posición del contenedor de exportación a Excel para que no se corten los controles.
+- Cambio: Quedans: árbol de proveedores y mensaje de cheques.
+- Descripción: Al abrir Quedans el árbol de proveedores carga sin el aviso de que falta PROCEDURE.DBF. En el aviso de cheques / NC que no se pudo imprimir, «quedó» y «cargó» se muestran con su acento.
 
 ---
 

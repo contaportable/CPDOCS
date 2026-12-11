@@ -30,6 +30,9 @@
     - Se agrega el llenado por default de los datos de quien solicita la invalidación.
     - Manejo del saldo del DTE en base a los eventos de retorno relacionados.
 
+!!! info "Exportación en PDF del evento de retorno"
+    El evento de retorno (0812) genera su PDF al exportar los DTE desde el resumen de ventas, igual que el de invalidación. Antes se omitía sin aviso y el mensaje final lo contaba como exportado. Los documentos que no se puedan generar aparecen en observaciones con el motivo.
+
 !!! info "Actualización del Lector JSON"
     Actualización con los cambios de esquema publicados el 25 de mayo de 2026, aplicados en:
 
