@@ -44,7 +44,7 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         ---
 
-        Aguinaldo con Fecha 1 protegida, botón Eliminar todo y listado de empleados con exportación a Excel.
+        Vacaciones, aguinaldo y quincena 25 se agregan solos a la planilla al calcular, guardar o imprimir.
 
         [Ir a planillas](modulos/planillas/planillas.md)
 
@@ -104,6 +104,14 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a reportes de clientes](Reports/categorias/clientes.md)
 
+    - :material-file-document-check-outline: **Libros de IVA: NRC** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Muestre el NRC en la columna de identificación de los libros de IVA.
+
+        [Ir a libros de IVA](Reports/categorias/impuestos.md)
+
     - :material-cart-arrow-down: **Órdenes de compra** <span class="estado estado-nuevo" data-hasta="2026-12-18">Nuevo</span>
 
         ---
@@ -128,11 +136,11 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a parámetros](Parametros/Modulos/Inventario/ParametrosInventario.md)
 
-    - :material-clipboard-arrow-up-outline: **Requisiciones y mermas** <span class="estado estado-actualizado" data-hasta="2026-12-18">Actualizado</span>
+    - :material-clipboard-arrow-up-outline: **Requisiciones y mermas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
 
         ---
 
-        Dé salida a materiales y pérdidas, y busque productos por código de barras.
+        Dé salida a materiales y pérdidas. Busque por código o código de barras y cambie el tipo de búsqueda con un clic.
 
         [Ir a requisiciones y mermas](modulos/inventario/requisiciones-mermas-y-perdidas.md)
 
@@ -214,11 +222,11 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a parámetros](Parametros/Modulos/Inventario/ParametrosInventario.md)
 
-    - :material-clipboard-arrow-up-outline: **Requisiciones y mermas** <span class="estado estado-actualizado" data-hasta="2026-12-18">Actualizado</span>
+    - :material-clipboard-arrow-up-outline: **Requisiciones y mermas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
 
         ---
 
-        Dé salida a materiales y pérdidas, y busque productos por código de barras.
+        Dé salida a materiales y pérdidas. Busque por código o código de barras y cambie el tipo de búsqueda con un clic.
 
         [Ir a requisiciones y mermas](modulos/inventario/requisiciones-mermas-y-perdidas.md)
 
@@ -286,7 +294,7 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         ---
 
-        Aguinaldo con Fecha 1 protegida, botón Eliminar todo y listado de empleados con exportación a Excel.
+        Vacaciones, aguinaldo y quincena 25 se agregan solos a la planilla al calcular, guardar o imprimir.
 
         [Ir a planillas](modulos/planillas/planillas.md)
 

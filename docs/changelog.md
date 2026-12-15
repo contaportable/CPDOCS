@@ -1,11 +1,71 @@
 # Changelog ContaPortable
 ---
 
+## 2026-12-14
+
+### 📝 Nuevas Características
+- Cambio: Libros de IVA: NRC en la columna de identificación.
+- Descripción: Nueva opción para mostrar el NRC en la columna de identificación de los libros de IVA.
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Planilla Única: consolidado de contribuyentes.
+- Descripción: El consolidado de contribuyentes vuelve a generar el libro.
+
+---
+
+## 2026-12-11
+
+### 📝 Nuevas Características
+- Cambio: Planillas: empleados de Vacaciones, Aguinaldo y Quincena 25 se agregan a la planilla.
+- Descripción: Ahora se puede generar e imprimir una planilla solo con Aguinaldo, Vacaciones o Quincena 25, sin llenar antes la pestaña Planilla. Al presionar Calcular, Guardar o Imprimir, los empleados marcados en esas pestañas se agregan solos a la pestaña Planilla con sueldo 0 y solo con su prestación y las deducciones de ley. El reporte, los totales, el archivo CSV y el reporte de cuentas bancarias los incluyen.
+- Cambio: Planillas: aviso de planilla vacía.
+- Descripción: Si la pestaña Planilla está vacía y Calcular Sueldo está marcado, el sistema lo desmarca y avisa por qué. Al imprimir una planilla sin empleados aparece un solo aviso que indica en qué pestañas agregarlos.
+- Cambio: Requisiciones: buscar por código o por código de barras.
+- Descripción: Al hacer clic en el texto de la búsqueda de inventario, o en «(clic para cambiar)», se alterna entre buscar por código y por código de barras. Un aviso breve indica cómo buscará ahora la lista. El mismo cambio se puede hacer desde el menú de configuración.
+- Cambio: Requisiciones: productos con código de barras y repetidos.
+- Descripción: Al elegir un producto con doble clic, la línea se llena igual que al escribir el código. Con la búsqueda por código de barras, la lista muestra todos los productos que coinciden y el código de barras aparece al inicio de la descripción. Al guardar, el código de barras se cambia por el código real del producto. Si se suma con el mouse un producto que ya estaba en otra línea, la cantidad se suma a esa línea y aparece el aviso «Producto repetido».
+- Cambio: Verificación de invalidaciones en Hacienda.
+- Descripción: Al importar DTE desde JSON, el sistema verifica en Hacienda los documentos invalidados y muestra un registro en vivo con el avance, los contadores y los pendientes. Mientras la verificación corre, el registro no se puede cerrar a medio camino. Al entrar al sistema, avisa una vez por sesión de los DTE que quedaron sin verificar al cerrarlo.
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Planillas: Quincena 25 sin mensaje «Función en desarrollo».
+- Descripción: Se quitó el mensaje «Función en desarrollo» de la pestaña Quincena 25. Las cuadrículas de Vacaciones, Aguinaldo y Quincena 25 ya no quedan vacías después de Calcular, Guardar o Imprimir.
+- Cambio: Distrito del emisor en Cabañas Oeste.
+- Descripción: Se corrige un error al elegir el distrito del emisor en Cabañas Oeste.
+
+---
+
+## 2026-12-10
+
+### 📝 Nuevas Características
+- Cambio: Depósitos: forma de pago POS.
+- Descripción: Se agrega la forma de pago POS, entre Transferencia y Nota de Abono, con banco y referencia opcionales. Antes, los cobros con terminal POS se registraban con otra forma de pago. La referencia admite hasta 20 caracteres.
+- Cambio: Remesa: línea Total POS.
+- Descripción: La remesa, desde Depósitos y desde Ventas, muestra una línea Total POS, y el Total remesa incluye lo cobrado con POS.
+- Cambio: Partida única: la cuadrícula se queda donde trabajaba.
+- Descripción: Al presionar Guardar o Imprimir, la cuadrícula queda en la línea donde estaba trabajando y el foco vuelve a ella, en lugar de saltar al final.
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Cheque / NC: último abono o cargo.
+- Descripción: Ya no aparece «Error en el cálculo» cuando el único registro previo es el propio documento. Ahora muestra «Sin Abonos Previos» o «Sin cargos Previos».
+- Cambio: Remesa: nombres de forma de pago cortados.
+- Descripción: El detalle muestra «Nota de Abono» y «Transferencia» completas.
+- Cambio: Partida única: líneas importadas desde Excel.
+- Descripción: Las líneas importadas se agregan al final de la partida, en el orden del archivo, y conservan ese lugar al guardar. Antes quedaban al inicio.
+
+---
+
 ## 2026-12-09
 
 ### 📝 Nuevas Características
 - Cambio: Planillas, Aguinaldo: Fecha 1 bloqueada para empleados con menos de un año.
 - Descripción: Si el empleado tiene menos de un año a la Fecha 2, la Fecha 1 no se puede editar. Al intentarlo, el aviso indica su fecha de ingreso y ofrece abrir su ficha; al cerrarla, la Fecha 1 y el Valor Cal se actualizan con la nueva fecha de ingreso. Con un año o más, la Fecha 1 sigue editable.
+- Cambio: Planillas: logo de la empresa en el voucher.
+- Descripción: El voucher de planilla, impreso y en el PDF que se envía por correo, muestra el logo configurado en Parámetros > Logo reportes, arriba a la izquierda. Si no hay logo configurado, el voucher se imprime como antes.
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Reportes: error «Write Error» al abrir o exportar.
+- Descripción: Se corrige el error intermitente «Error creating temporary FRX table… Write Error», que obligaba a salir y volver a entrar al sistema.
 
 ---
 
