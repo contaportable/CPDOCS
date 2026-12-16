@@ -25,7 +25,7 @@
 - Cambio: Requisiciones: productos con código de barras y repetidos.
 - Descripción: Al elegir un producto con doble clic, la línea se llena igual que al escribir el código. Con la búsqueda por código de barras, la lista muestra todos los productos que coinciden y el código de barras aparece al inicio de la descripción. Al guardar, el código de barras se cambia por el código real del producto. Si se suma con el mouse un producto que ya estaba en otra línea, la cantidad se suma a esa línea y aparece el aviso «Producto repetido».
 - Cambio: Verificación de invalidaciones en Hacienda.
-- Descripción: Al importar DTE desde JSON, el sistema verifica en Hacienda los documentos invalidados y muestra un registro en vivo con el avance, los contadores y los pendientes. Mientras la verificación corre, el registro no se puede cerrar a medio camino. Al entrar al sistema, avisa una vez por sesión de los DTE que quedaron sin verificar al cerrarlo.
+- Descripción: Al importar DTE desde JSON, el sistema verifica en Hacienda los documentos invalidados y muestra un registro en vivo con el avance, los contadores y los pendientes. Mientras la verificación corre, el registro no se puede cerrar a medio camino. Al entrar al sistema, avisa una vez por sesión de los DTE que quedaron sin verificar al cerrarlo. La verificación se activa con una opción de Parámetros (viene desactivada) y ajusta sola el ritmo de las consultas para que Hacienda no bloquee al sistema.
 
 ### 🐞 Corrección de Errores (Bugs)
 - Cambio: Planillas: Quincena 25 sin mensaje «Función en desarrollo».
@@ -143,6 +143,8 @@
 ### 📝 Nuevas Características
 - Cambio: Facturación electrónica: retransmisión si MH rechaza el distrito.
 - Descripción: Nueva función para retransmitir un DTE que Hacienda (MH) rechaza por el campo distrito.
+- Cambio: Facturación electrónica: transmisión múltiple con la Normativa 2.0.
+- Descripción: La transmisión múltiple de DTE usa siempre el motor de la Normativa 2.0 y, si Hacienda rechaza la dirección del receptor, reintenta de forma automática sin preguntar documento por documento.
 
 ### 🐞 Corrección de Errores (Bugs)
 - Cambio: Facturación electrónica: caracteres especiales en el JSON.
@@ -250,7 +252,7 @@
 - Cambio: Partida única: columna Total y descripciones sugeridas.
 - Descripción: La columna Total y las descripciones sugeridas ya no fallan.
 - Cambio: Correlativo automático por cambio de año.
-- Descripción: Al cambiar de año ya no aparece el formulario que pedía confirmación; el correlativo se actualiza solo.
+- Descripción: Al cambiar de año ya no aparece el formulario que pedía confirmación; los correlativos del año nuevo se crean solos y la primera factura vuelve a ser la número 1. Si nunca se había elegido un tipo de numeración, pasa a llevarse por establecimiento (también en instalaciones nuevas) y la Serie se lee «Est: M001 PntVta: P001».
 - Cambio: Configuración del catálogo: validación automática.
 - Descripción: La explicación de la validación ya no se corta en pantalla.
 
@@ -359,6 +361,14 @@
 - Descripción: Se corrige el error de validación que Hacienda devolvía al transmitir bajo la Normativa DTE 2.0.
 - Cambio: Envío de correo: nombres de cliente con punto y coma.
 - Descripción: Un punto y coma en el nombre del cliente ya no impide enviar el correo con los archivos adjuntos (PDF y JSON).
+
+---
+
+## 2026-11-04
+
+### 📝 Nuevas Características
+- Cambio: Facturación: correlativos centralizados y por establecimiento.
+- Descripción: En Correlativos ahora se puede elegir entre numeración por punto de venta, por establecimiento o centralizada para toda la empresa. En Configuración general se elige el tipo para los correlativos nuevos y el sistema crea los de todos los documentos con una sola confirmación, avisando que se cierre la facturación mientras tanto. Con varios usuarios facturando a la vez no se repite ningún número.
 
 ---
 
@@ -729,6 +739,8 @@
 ## 2026-10-01
 
 ### 📝 Nuevas Características
+- Cambio: Importación de JSON: validar la declaración de IVA de un DTE invalidado.
+- Descripción: Con la consulta de invalidaciones activada, hay una segunda opción en Parámetros: si Hacienda reporta un documento invalidado, el sistema pregunta si se invalida también en ContaPortable y, según la declaración de IVA del periodo, lo deja en cero o genera un documento en negativo.
 - Cambio: Aviso de nuevas versiones en la bandeja del sistema.
 - Descripción: Al iniciar ContaPortable se verifica si existe una versión más reciente; si la hay, se muestra un aviso y un ícono en la bandeja del sistema que abre el actualizador.
 - Cambio: Validación de membresía en el actualizador.

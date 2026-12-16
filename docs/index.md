@@ -3,6 +3,8 @@
 !!! info "Próximamente: ContaPortable365"
     ContaPortable365, la nueva edición del sistema, tendrá su propio sitio de documentación. Conozca más en [la hoja de anuncio](contaportable365/proximamente.md).
 
+    [![Vista previa de ContaPortable365: Resumen de facturas](assets/ContaPortable365/proximamente/captura_01.png){ width="360" }](contaportable365/proximamente.md)
+
 ## 👋 Bienvenido
 
 Esta documentación reúne guías prácticas para ayudarte a operar ContaPortable de forma más rápida, ordenada y consistente en tu trabajo diario.
@@ -23,6 +25,30 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 === "🆕 Todo lo nuevo"
 
     <div class="grid cards" markdown>
+
+    - :material-numeric: **Correlativos centralizados y por establecimiento** <span class="estado estado-nuevo" data-hasta="2027-03-16">Nuevo</span>
+
+        ---
+
+        Elija entre numeración por punto de venta, por establecimiento o centralizada para toda la empresa.
+
+        [Ir a correlativos](modulos/facturacion/correlativos_por_establecimiento.md)
+
+    - :material-calendar-refresh-outline: **Correlativos: reinicio al cambiar de año** <span class="estado estado-actualizado" data-hasta="2027-03-16">Actualizado</span>
+
+        ---
+
+        Al cambiar de año los correlativos se crean solos y la primera factura vuelve a ser la número 1.
+
+        [Ir a correlativos automáticos](modulos/facturacion/correlativosAutomaticos.md)
+
+    - :material-file-search-outline: **Verificación de invalidaciones en Hacienda** <span class="estado estado-nuevo" data-hasta="2027-03-16">Nuevo</span>
+
+        ---
+
+        Al importar el JSON de DTE emitidos, el sistema consulta en segundo plano si hay documentos invalidados y muestra el avance en vivo.
+
+        [Ir a la verificación](modulos/facturacion/verificacion_invalidaciones_hacienda.md)
 
     - :material-cash-register: **Depósitos bancarios** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
 
@@ -56,7 +82,7 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a planilla única](modulos/planillas/planilla_unica_codigos.md)
 
-    - :material-file-pdf-box: **DTE: eventos en PDF** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+    - :material-file-pdf-box: **DTE: eventos en PDF** <span class="estado estado-nuevo" data-hasta="2026-12-31">Nuevo</span>
 
         ---
 
@@ -72,7 +98,7 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a la retransmisión](modulos/dteNormativaV2/fase3.md)
 
-    - :material-water-outline: **ConAgua: lecturas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+    - :material-water-outline: **ConAgua: lecturas** <span class="estado estado-nuevo" data-hasta="2026-12-31">Nuevo</span>
 
         ---
 
@@ -194,6 +220,60 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
     </div>
 
+=== "📤 DTE, ventas y clientes"
+
+    <div class="grid cards" markdown>
+
+    - :material-numeric: **Correlativos centralizados y por establecimiento** <span class="estado estado-nuevo" data-hasta="2027-03-16">Nuevo</span>
+
+        ---
+
+        Elija entre numeración por punto de venta, por establecimiento o centralizada para toda la empresa.
+
+        [Ir a correlativos](modulos/facturacion/correlativos_por_establecimiento.md)
+
+    - :material-calendar-refresh-outline: **Correlativos: reinicio al cambiar de año** <span class="estado estado-actualizado" data-hasta="2027-03-16">Actualizado</span>
+
+        ---
+
+        Al cambiar de año los correlativos se crean solos y la primera factura vuelve a ser la número 1.
+
+        [Ir a correlativos automáticos](modulos/facturacion/correlativosAutomaticos.md)
+
+    - :material-file-search-outline: **Verificación de invalidaciones en Hacienda** <span class="estado estado-nuevo" data-hasta="2027-03-16">Nuevo</span>
+
+        ---
+
+        Al importar el JSON de DTE emitidos, el sistema consulta en segundo plano si hay documentos invalidados y muestra el avance en vivo.
+
+        [Ir a la verificación](modulos/facturacion/verificacion_invalidaciones_hacienda.md)
+
+    - :material-file-pdf-box: **DTE: eventos en PDF** <span class="estado estado-nuevo" data-hasta="2026-12-31">Nuevo</span>
+
+        ---
+
+        Los eventos de invalidación y de retorno se exportan en PDF junto con los DTE.
+
+        [Ir a eventos de invalidación](modulos/dteNormativaV2/fase1.md)
+
+    - :material-send-outline: **DTE: retransmisión por dirección** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Si Hacienda rechaza la dirección del receptor, el sistema la corrige y reintenta una vez.
+
+        [Ir a la retransmisión](modulos/dteNormativaV2/fase3.md)
+
+    - :material-account-arrow-left-outline: **Reportes de clientes** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Los CCF y las facturas en negativo restan de su documento original.
+
+        [Ir a reportes de clientes](Reports/categorias/clientes.md)
+
+    </div>
+
 === "🛒 Compras e inventario"
 
     <div class="grid cards" markdown>
@@ -308,27 +388,13 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
     </div>
 
-=== "📤 Ventas, DTE y ConAgua"
+=== "💧 Mod ConAgua"
+
+    El módulo ConAgua permite facturar electrónicamente las lecturas de agua.
 
     <div class="grid cards" markdown>
 
-    - :material-file-pdf-box: **DTE: eventos en PDF** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
-
-        ---
-
-        Los eventos de invalidación y de retorno se exportan en PDF junto con los DTE.
-
-        [Ir a eventos de invalidación](modulos/dteNormativaV2/fase1.md)
-
-    - :material-send-outline: **DTE: retransmisión por dirección** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
-
-        ---
-
-        Si Hacienda rechaza la dirección del receptor, el sistema la corrige y reintenta una vez.
-
-        [Ir a la retransmisión](modulos/dteNormativaV2/fase3.md)
-
-    - :material-water-outline: **ConAgua: lecturas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+    - :material-water-outline: **ConAgua: lecturas** <span class="estado estado-nuevo" data-hasta="2026-12-31">Nuevo</span>
 
         ---
 
@@ -343,14 +409,6 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
         El listado CXC avisa si el colector no cuadra con la antigüedad de saldos.
 
         [Ir a gestión de cobros](modulos/cp365/ConAgua/conAgua_gestionCobros.md)
-
-    - :material-account-arrow-left-outline: **Reportes de clientes** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
-
-        ---
-
-        Los CCF y las facturas en negativo restan de su documento original.
-
-        [Ir a reportes de clientes](Reports/categorias/clientes.md)
 
     </div>
 

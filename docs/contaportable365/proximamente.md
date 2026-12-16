@@ -5,6 +5,8 @@
 !!! abstract "Próximamente"
     ContaPortable365 es la nueva edición de ContaPortable. Tendrá su propio sitio de documentación.
 
+![Vista previa de ContaPortable365: Resumen de facturas](../assets/ContaPortable365/proximamente/captura_01.png){ align=center }
+
 ## 📌 ¿Qué es?
 
 Según su [sitio oficial](https://www.contaportable365.com), ContaPortable365 es un software de facturación electrónica para El Salvador, pensado para negocios que buscan una herramienta sencilla, confiable y lista para usar.

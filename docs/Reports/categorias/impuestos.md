@@ -48,6 +48,9 @@ Esta página reúne el detalle de los reportes incluídos en la categoría de im
 
 ## 📚 **1. Libros de IVA**
 
+!!! note "Priorizar NRC en libros"
+    En **Anexos**, la casilla **Priorizar NRC en libros** (apagada por defecto) hace que la columna «Número de identificación» de los libros de compras y de contribuyentes muestre el NRC con guion (por ejemplo 193-7) cuando el contribuyente lo tiene registrado; si no lo tiene, se mantiene el NIT o DUI. Aplica a la vista, la impresión y el Excel del libro, y a los consolidados de Anexos y de Planilla Única. El libro de consumidores y los archivos CSV para Hacienda no cambian.
+
 <!-- Se agrega el código mermaid para diagramar el listado de reportes dentro de la subcategoría de Libros de IVA -->
 !!! tip "Diagrama de los reportes contenidos en la subcategoría **Libros de IVA**"
     ``` mermaid

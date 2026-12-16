@@ -20,9 +20,21 @@ El sistema ContaPortable incorpora un mecanismo de API propia para obtener la fe
 !!! abstract "Descripción de la solución"
     Se implementan dos mejoras complementarias en el proceso de creación de correlativos automáticos: el primer mecanismo corresponde en utilizar la API propia de CP y una optimización en el flujo de consultas para reducir el número de solicitudes al servidor.
 
-    Cuando el sistema detecte cambio de año, solicitará al usuario que confirme la creación de nuevos correlativos automaticos.
+    Cuando el sistema detecte cambio de año, crea automáticamente los nuevos correlativos, sin pedir confirmación al usuario.
 
      ![CreacionCorrelativo "newAutocorrel"](../../assets/Facturacion/correlativos_automaticos/diagrama_flujo_api.png){.align=center}  
+
+### 🔁 Al cambiar de año el correlativo vuelve a 1
+
+!!! abstract "Reinicio automático por año"
+    Al cambiar de año, ContaPortable crea solo los correlativos del año nuevo y la primera factura de cada tipo de documento vuelve a ser la número **1**. Si nunca se había elegido un tipo de numeración, a partir del cambio de año la numeración se lleva **por establecimiento**; en las instalaciones nuevas ese es el tipo por defecto.
+
+    La **Serie** del correlativo ahora se lee «Est: M001 PntVta: P001», para distinguir los establecimientos que usan el mismo punto de venta.
+
+    ![Correlativos del año nuevo con la serie Est y PntVta](../../assets/Facturacion/correlativos_automaticos/cambio_anio_01.png){.align=center}
+
+??? note "Detalle"
+    Aplica cuando el código de establecimiento empieza con una letra (por ejemplo M001). Para elegir otro tipo de numeración vea [Correlativos centralizados y por establecimiento](correlativos_por_establecimiento.md).
 
 ### ⚡ Optimización: consulta única por sesión
 

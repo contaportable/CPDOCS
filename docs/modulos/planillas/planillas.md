@@ -73,7 +73,7 @@
     - **Generación de planillas:** Creación de planillas quincenales, mensuales, vacacionales, o aguinaldos.
     - **Cálculo automático de retenciones:** Determinación automática de los descuentos de ley (ISSS, AFP, Impuesto sobre la Renta) basándose en las tablas y techos vigentes.
     - **Ingresos y deducciones:** Registro de horas extras, bonificaciones, viáticos, préstamos internos, y otras deducciones personalizadas.
-    - **Emisión de boletas de pago:** Generación e impresión de boletas o recibos de pago para los empleados.
+    - **Emisión de boletas de pago:** Generación e impresión de boletas o recibos de pago para los empleados. La boleta, impresa y en el PDF que se envía por correo, muestra arriba a la izquierda el logo de la empresa configurado en **Parámetros > Logo reportes**; sin logo configurado se ve como antes.
     - **Reportes de nómina:** Emisión de resúmenes de planilla, listados para integración contable (F14) e importación de registros.
 
     ![Interfaz principal de planillas](../../assets/Planillas/PLN-Main-View-Salary.png){ .align=center }

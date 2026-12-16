@@ -71,6 +71,8 @@ nav:
         - Activar autorización al aplicar descuentos por item y globales: modulos/facturacion/bloqueo_descuentos.md 
         - Personaliza nomenclatura para archivos del DTE al exportarlos: modulos/facturacion/nomenclatura_dte.md
         - Creación de correlativos automáticos: modulos/facturacion/correlativosAutomaticos.md
+        - Correlativos centralizados y por establecimiento: modulos/facturacion/correlativos_por_establecimiento.md
+        - Verificación de invalidaciones en Hacienda al importar JSON: modulos/facturacion/verificacion_invalidaciones_hacienda.md
         - Creación de Apéndices VN: modulos/facturacion/apendicesVN.md
         - Configurar Abreviaturas en cód Generación y múmero de control: modulos/facturacion/configAbrevCodGen.md
         - Envío de Recibos de Ingreso por correo electrónico: modulos/facturacion/EnviarRecibosIngresosPorEmail.md
