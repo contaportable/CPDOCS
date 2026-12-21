@@ -1,11 +1,53 @@
 # Changelog ContaPortable
 ---
 
+## 2026-12-21
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Error 202 al abrir el sistema.
+- Descripción: El sistema vuelve a abrir aunque la carpeta FPTMP de la instalación tenga muchas subcarpetas de vista previa; antes mostraba el error 202 «La ruta o el nombre de archivo no es válido» al iniciar. Las instalaciones que ya tenían el problema abren solas al actualizar, sin borrar FPTMP a mano. La vista previa y la exportación de reportes siguen usando FPTMP de la instalación.
+- Cambio: Órdenes de gasto y de compra: importar JSON incompletos.
+- Descripción: Al importar el JSON de un DTE se usa siempre el documento aceptado por Hacienda que viene en la firma, aunque al archivo le falten datos del resumen o del cuerpo. Ya no aparece el error 1734 «Property CODTRIBUTO is not found». Si la firma no se puede leer, se usa el JSON del archivo y el aviso indica el motivo exacto.
+
+---
+
+## 2026-12-18
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Anexos: JSON con campos faltantes.
+- Descripción: Si al JSON le falta algún dato del resumen que usa la importación (por ejemplo totalExenta en 0.00), se toma el JSON original firmado del mismo archivo, que viene completo. Ya no aparece el error 1734 al importar.
+- Cambio: Anexos: JSON con PDF incrustado.
+- Descripción: Los JSON que traen un PDF extenso en Base64 ya no congelan la importación en Anexos.
+- Cambio: Importar JSON de consumidor final sin NIT ni NRC.
+- Descripción: Las facturas (tipo 01) cuyo receptor no trae NIT ni NRC se asignan al cliente general 000-000, en lugar de crear un cliente nuevo.
+- Cambio: Órdenes de gasto, Honorarios HV: JSON de Sujeto Excluido.
+- Descripción: Importar el JSON de un Sujeto Excluido (DTE 14) ya no cambia el tipo de documento del proveedor de DUI a NIT.
+
+---
+
+## 2026-12-17
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Planillas: planilla solo de aguinaldo y ajuste de ISSS.
+- Descripción: Una planilla solo de aguinaldo, sin sueldo y sin calcular ISSS, ya no descuenta el ajuste mensual de ISSS de planillas anteriores del mes. Antes se cobraba hasta $15.00 a empleados que habían alcanzado el techo en la quincena previa y se reducía su Renta. El ajuste de ISSS en la segunda quincena con salario sigue funcionando igual.
+
+---
+
+## 2026-12-15
+
+### 📝 Nuevas Características
+- Cambio: Egresos bancarios: correlativo solo con números.
+- Descripción: El correlativo del cheque o de la nota de cargo solo acepta números. Si se escriben letras o combinaciones como NCCH o CHNC, el valor no se guarda y un aviso indica que el tipo se elige con CH o NC. Al escribir solo números, el sistema antepone CH o NC según la opción seleccionada.
+
+---
+
 ## 2026-12-14
 
 ### 📝 Nuevas Características
 - Cambio: Libros de IVA: NRC en la columna de identificación.
 - Descripción: Nueva opción para mostrar el NRC en la columna de identificación de los libros de IVA.
+- Cambio: Planillas: listado con totales por concepto.
+- Descripción: El listado de planillas muestra los totales por concepto y el total a pagar, el estado de cada planilla con color, y el departamento y el proyecto con código y nombre. Se puede filtrar por un rango de fechas, que al abrir arranca en el mes actual, y los montos en cero se ven como $0.00.
 
 ### 🐞 Corrección de Errores (Bugs)
 - Cambio: Planilla Única: consolidado de contribuyentes.
@@ -106,7 +148,6 @@
 - Descripción: Al generar el CSV se puede abrir el archivo en el Bloc de notas o la carpeta donde se guardó, sin congelar el sistema. Cancelar ya no abre un Bloc de notas vacío, y si el archivo está abierto en otro programa el sistema avisa.
 - Cambio: Planilla Única: botones, título y letra.
 - Descripción: Los botones se reorganizaron, la ventana se titula «Planilla Única» y los controles y las columnas del detalle usan letra Segoe UI. El botón Imprimir, que no hacía nada, queda oculto.
-
 - Cambio: Empleados: exportar a Excel.
 - Descripción: Nuevo botón «Exportar a Excel» con menú para exportar lo que se ve, los empleados seleccionados o todos. El Excel respeta el orden y las columnas visibles; Id, DUI, NIT e ISSS salen como texto con sus ceros y las fechas como dd/mm/aaaa.
 - Cambio: Empleados: columna Estado y NIT completo.
