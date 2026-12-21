@@ -40,6 +40,7 @@ nav:
         - Conciliación Bancaria: modulos/bancos/Conciliacionbancaria.md
         - Traslado de fondos: modulos/bancos/transferenciasBancarias.md
         - Depósitos Bancarios: modulos/bancos/depositos_documentos_multiples.md
+        - Egresos Bancarios (cheques y notas de cargo): modulos/bancos/egresos_bancarios.md
       - 🛒Compras (OG Y OC):
         - Registro de Órdenes de Compra (OC) y Ajuste (OA): modulos/compras/registro_ordenes_compra.md
         - Registro de Órdenes de Gasto (OG): modulos/compras/registro_ordenes_gasto.md

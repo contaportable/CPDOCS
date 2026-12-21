@@ -24,6 +24,8 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
 === "🆕 Todo lo nuevo"
 
+    **📤 DTE, ventas y clientes**
+
     <div class="grid cards" markdown>
 
     - :material-numeric: **Correlativos centralizados y por establecimiento** <span class="estado estado-nuevo" data-hasta="2027-03-16">Nuevo</span>
@@ -50,38 +52,6 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a la verificación](modulos/facturacion/verificacion_invalidaciones_hacienda.md)
 
-    - :material-cash-register: **Depósitos bancarios** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
-
-        ---
-
-        Registre cobros con POS, busque documentos más rápido y revise los saldos al guardar.
-
-        [Ir a depósitos](modulos/bancos/depositos_documentos_multiples.md)
-
-    - :material-notebook-edit-outline: **Captura de partidas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
-
-        ---
-
-        En la partida única, al guardar la cuadrícula se queda en la línea donde trabajaba.
-
-        [Ir a captura de partidas](modulos/contabilidad/captura_partida_contable.md)
-
-    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
-
-        ---
-
-        Vacaciones, aguinaldo y quincena 25 se agregan solos a la planilla al calcular, guardar o imprimir.
-
-        [Ir a planillas](modulos/planillas/planillas.md)
-
-    - :material-file-table-outline: **Planilla única** <span class="estado estado-nuevo" data-hasta="2026-12-31">Nuevo</span>
-
-        ---
-
-        Códigos de observación del 00 al 23, barra de totales y filas que el SPU rechazaría.
-
-        [Ir a planilla única](modulos/planillas/planilla_unica_codigos.md)
-
     - :material-file-pdf-box: **DTE: eventos en PDF** <span class="estado estado-nuevo" data-hasta="2026-12-31">Nuevo</span>
 
         ---
@@ -97,6 +67,102 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
         Si Hacienda rechaza la dirección del receptor, el sistema la corrige y reintenta una vez.
 
         [Ir a la retransmisión](modulos/dteNormativaV2/fase3.md)
+
+    - :material-account-arrow-left-outline: **Reportes de clientes** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Los CCF y las facturas en negativo restan de su documento original.
+
+        [Ir a reportes de clientes](Reports/categorias/clientes.md)
+
+    </div>
+
+    **🛒 Compras e inventario**
+
+    <div class="grid cards" markdown>
+
+    - :material-file-document-edit-outline: **Órdenes de gasto y CXP** <span class="estado estado-actualizado" data-hasta="2027-01-15">Actualizado</span>
+
+        ---
+
+        Importe el JSON del DTE aunque venga incompleto: se usa el documento firmado que aceptó Hacienda.
+
+        [Ir a órdenes de gasto](modulos/compras/registro_ordenes_gasto.md)
+
+    - :material-clipboard-arrow-up-outline: **Requisiciones y mermas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Dé salida a materiales y pérdidas. Busque por código o código de barras y cambie el tipo de búsqueda con un clic.
+
+        [Ir a requisiciones y mermas](modulos/inventario/requisiciones-mermas-y-perdidas.md)
+
+    - :material-file-clock-outline: **Cuentas por pagar** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Al crear un quedan, el proveedor debe corresponder al nodo del árbol.
+
+        [Ir a cuentas por pagar](modulos/compras/gestion_cuentas_por_pagar.md)
+
+    </div>
+
+    **🏦 Bancos**
+
+    <div class="grid cards" markdown>
+
+    - :material-cash-minus: **Egresos bancarios** <span class="estado estado-nuevo" data-hasta="2027-01-15">Nuevo</span>
+
+        ---
+
+        El correlativo del cheque o de la nota de cargo solo acepta números; el tipo se elige con CH o NC.
+
+        [Ir a egresos bancarios](modulos/bancos/egresos_bancarios.md)
+
+    - :material-cash-register: **Depósitos bancarios** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Registre cobros con POS, busque documentos más rápido y revise los saldos al guardar.
+
+        [Ir a depósitos](modulos/bancos/depositos_documentos_multiples.md)
+
+    </div>
+
+    **📒 Contabilidad y planillas**
+
+    <div class="grid cards" markdown>
+
+    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2027-01-15">Actualizado</span>
+
+        ---
+
+        Vacaciones, aguinaldo y quincena 25 se agregan solos a la planilla, y la planilla solo de aguinaldo ya no cobra el ajuste de ISSS.
+
+        [Ir a planillas](modulos/planillas/planillas.md)
+
+    - :material-file-table-outline: **Planilla única** <span class="estado estado-nuevo" data-hasta="2026-12-31">Nuevo</span>
+
+        ---
+
+        Códigos de observación del 00 al 23, barra de totales y filas que el SPU rechazaría.
+
+        [Ir a planilla única](modulos/planillas/planilla_unica_codigos.md)
+
+    - :material-notebook-edit-outline: **Captura de partidas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        En la partida única, al guardar la cuadrícula se queda en la línea donde trabajaba.
+
+        [Ir a captura de partidas](modulos/contabilidad/captura_partida_contable.md)
+
+    </div>
+
+    **💧 Mod ConAgua**
+
+    <div class="grid cards" markdown>
 
     - :material-water-outline: **ConAgua: lecturas** <span class="estado estado-nuevo" data-hasta="2026-12-31">Nuevo</span>
 
@@ -114,21 +180,19 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a gestión de cobros](modulos/cp365/ConAgua/conAgua_gestionCobros.md)
 
-    - :material-file-clock-outline: **Cuentas por pagar** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+    </div>
+
+    **🧾 Anexos y sistema**
+
+    <div class="grid cards" markdown>
+
+    - :material-code-json: **Anexos: importar JSON** <span class="estado estado-actualizado" data-hasta="2027-01-15">Actualizado</span>
 
         ---
 
-        Al crear un quedan, el proveedor debe corresponder al nodo del árbol.
+        Los JSON con datos faltantes o con un PDF incrustado se importan sin error ni congelamiento.
 
-        [Ir a cuentas por pagar](modulos/compras/gestion_cuentas_por_pagar.md)
-
-    - :material-account-arrow-left-outline: **Reportes de clientes** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
-
-        ---
-
-        Los CCF y las facturas en negativo restan de su documento original.
-
-        [Ir a reportes de clientes](Reports/categorias/clientes.md)
+        [Ir a importar JSON en anexos](modulos/Informes_anexos/importacionJsonAnexos.md)
 
     - :material-file-document-check-outline: **Libros de IVA: NRC** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
 
@@ -137,86 +201,6 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
         Muestre el NRC en la columna de identificación de los libros de IVA.
 
         [Ir a libros de IVA](Reports/categorias/impuestos.md)
-
-    - :material-cart-arrow-down: **Órdenes de compra** <span class="estado estado-nuevo" data-hasta="2026-12-18">Nuevo</span>
-
-        ---
-
-        Registre compras y devoluciones, e importe el detalle desde Excel o desde el JSON del DTE.
-
-        [Ir a órdenes de compra](modulos/compras/registro_ordenes_compra.md)
-
-    - :material-bank-check: **Reportes de bancos** <span class="estado estado-nuevo" data-hasta="2026-12-18">Nuevo</span>
-
-        ---
-
-        Auxiliar de bancos y estado de cuenta que cuadran entre sí.
-
-        [Ir a reportes de bancos](Reports/categorias/bancos.md)
-
-    - :material-cog-outline: **Parámetros de inventario** <span class="estado estado-nuevo" data-hasta="2026-12-18">Nuevo</span>
-
-        ---
-
-        Elija el método de costeo y sepa por qué dos empresas ven costos distintos.
-
-        [Ir a parámetros](Parametros/Modulos/Inventario/ParametrosInventario.md)
-
-    - :material-clipboard-arrow-up-outline: **Requisiciones y mermas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
-
-        ---
-
-        Dé salida a materiales y pérdidas. Busque por código o código de barras y cambie el tipo de búsqueda con un clic.
-
-        [Ir a requisiciones y mermas](modulos/inventario/requisiciones-mermas-y-perdidas.md)
-
-    - :material-file-export-outline: **Anexo F14** <span class="estado estado-actualizado" data-hasta="2026-12-18">Actualizado</span>
-
-        ---
-
-        Cargue varios JSON de una vez y genere el archivo para declarar.
-
-        [Ir al Anexo F14](modulos/Informes_anexos/F14/anexos_f14.md)
-
-    - :material-update: **Actualizador** <span class="estado estado-actualizado" data-hasta="2026-12-18">Actualizado</span>
-
-        ---
-
-        Actualice, elija su canal y vuelva a la versión anterior si lo necesita.
-
-        [Ir al actualizador](modulos/actualizador/actualizador_contaportable.md)
-
-    - :material-file-document-edit-outline: **Órdenes de gasto y CXP** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
-
-        ---
-
-        Registre gastos, importe facturas de exportación desde el JSON y controle lo que debe pagar.
-
-        [Ir a órdenes de gasto](modulos/compras/registro_ordenes_gasto.md)
-
-    - :material-bank-transfer: **Traslado de fondos** <span class="estado estado-actualizado" data-hasta="2026-12-18">Actualizado</span>
-
-        ---
-
-        Mueva dinero entre cuentas bancarias en pocos pasos.
-
-        [Ir al traslado de fondos](modulos/bancos/transferenciasBancarias.md)
-
-    - :material-ship-wheel: **Gastos de importación** <span class="estado estado-actualizado" data-hasta="2026-12-18">Actualizado</span>
-
-        ---
-
-        Sume fletes y aranceles al costo real de sus productos.
-
-        [Ir a gastos de importación](modulos/inventario/GastosImportacion.md)
-
-    - :material-backup-restore: **Respaldos** <span class="estado estado-nuevo" data-hasta="2026-12-18">Nuevo</span>
-
-        ---
-
-        Guarde una copia completa de su sistema y restablézcala en cualquier computadora.
-
-        [Ir a respaldos](modulos/respaldos/respaldos_contaportable.md)
 
     </div>
 
@@ -278,6 +262,22 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
     <div class="grid cards" markdown>
 
+    - :material-file-document-edit-outline: **Órdenes de gasto y CXP** <span class="estado estado-actualizado" data-hasta="2027-01-15">Actualizado</span>
+
+        ---
+
+        Importe el JSON del DTE aunque venga incompleto: se usa el documento firmado que aceptó Hacienda.
+
+        [Ir a órdenes de gasto](modulos/compras/registro_ordenes_gasto.md)
+
+    - :material-clipboard-arrow-up-outline: **Requisiciones y mermas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Dé salida a materiales y pérdidas. Busque por código o código de barras y cambie el tipo de búsqueda con un clic.
+
+        [Ir a requisiciones y mermas](modulos/inventario/requisiciones-mermas-y-perdidas.md)
+
     - :material-file-clock-outline: **Cuentas por pagar** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
 
         ---
@@ -302,22 +302,6 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a parámetros](Parametros/Modulos/Inventario/ParametrosInventario.md)
 
-    - :material-clipboard-arrow-up-outline: **Requisiciones y mermas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
-
-        ---
-
-        Dé salida a materiales y pérdidas. Busque por código o código de barras y cambie el tipo de búsqueda con un clic.
-
-        [Ir a requisiciones y mermas](modulos/inventario/requisiciones-mermas-y-perdidas.md)
-
-    - :material-file-document-edit-outline: **Órdenes de gasto y CXP** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
-
-        ---
-
-        Registre gastos, importe facturas de exportación desde el JSON y controle lo que debe pagar.
-
-        [Ir a órdenes de gasto](modulos/compras/registro_ordenes_gasto.md)
-
     - :material-ship-wheel: **Gastos de importación** <span class="estado estado-actualizado" data-hasta="2026-12-18">Actualizado</span>
 
         ---
@@ -331,6 +315,14 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 === "🏦 Bancos"
 
     <div class="grid cards" markdown>
+
+    - :material-cash-minus: **Egresos bancarios** <span class="estado estado-nuevo" data-hasta="2027-01-15">Nuevo</span>
+
+        ---
+
+        El correlativo del cheque o de la nota de cargo solo acepta números; el tipo se elige con CH o NC.
+
+        [Ir a egresos bancarios](modulos/bancos/egresos_bancarios.md)
 
     - :material-cash-register: **Depósitos bancarios** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
 
@@ -362,19 +354,11 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
     <div class="grid cards" markdown>
 
-    - :material-notebook-edit-outline: **Captura de partidas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2027-01-15">Actualizado</span>
 
         ---
 
-        En la partida única, al guardar la cuadrícula se queda en la línea donde trabajaba.
-
-        [Ir a captura de partidas](modulos/contabilidad/captura_partida_contable.md)
-
-    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
-
-        ---
-
-        Vacaciones, aguinaldo y quincena 25 se agregan solos a la planilla al calcular, guardar o imprimir.
+        Vacaciones, aguinaldo y quincena 25 se agregan solos a la planilla, y la planilla solo de aguinaldo ya no cobra el ajuste de ISSS.
 
         [Ir a planillas](modulos/planillas/planillas.md)
 
@@ -386,11 +370,17 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a planilla única](modulos/planillas/planilla_unica_codigos.md)
 
+    - :material-notebook-edit-outline: **Captura de partidas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        En la partida única, al guardar la cuadrícula se queda en la línea donde trabajaba.
+
+        [Ir a captura de partidas](modulos/contabilidad/captura_partida_contable.md)
+
     </div>
 
 === "💧 Mod ConAgua"
-
-    El módulo ConAgua permite facturar electrónicamente las lecturas de agua.
 
     <div class="grid cards" markdown>
 
@@ -415,6 +405,22 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 === "🧾 Anexos y sistema"
 
     <div class="grid cards" markdown>
+
+    - :material-code-json: **Anexos: importar JSON** <span class="estado estado-actualizado" data-hasta="2027-01-15">Actualizado</span>
+
+        ---
+
+        Los JSON con datos faltantes o con un PDF incrustado se importan sin error ni congelamiento.
+
+        [Ir a importar JSON en anexos](modulos/Informes_anexos/importacionJsonAnexos.md)
+
+    - :material-file-document-check-outline: **Libros de IVA: NRC** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+
+        ---
+
+        Muestre el NRC en la columna de identificación de los libros de IVA.
+
+        [Ir a libros de IVA](Reports/categorias/impuestos.md)
 
     - :material-file-export-outline: **Anexo F14** <span class="estado estado-actualizado" data-hasta="2026-12-18">Actualizado</span>
 
