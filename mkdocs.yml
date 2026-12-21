@@ -32,6 +32,8 @@ theme:
       repo: fontawesome/brands/github
 nav:
   - Inicio: index.md
+  - 🚀Primeros pasos:
+      - Registro y activación de ContaPortable: primeros_pasos/registro_y_activacion.md
   - Módulos:
       - 🏦Bancos: 
         - Gestión de bancos, cuentas y chequeras: modulos/bancos/mantenimiento_bancos_cuentas_chequeras.md
