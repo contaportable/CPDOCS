@@ -1,14 +1,39 @@
 # Changelog ContaPortable
 ---
 
+## 2026-12-22
+
+### 📝 Nuevas Características
+- Cambio: Reportes: filtro «Estado del DTE» en listados de facturas.
+- Descripción: En los listados de facturas emitidas, con retención, por forma de pago y Advalorem/Específico, el filtro «Facturas no impresas» se reemplaza por «Estado del DTE», con los mismos estados de la pantalla de Ventas. Si se elige un estado concreto no se listan los eventos de retorno. El estado de error se muestra como «Error al transmitir».
+- Cambio: Listado de facturas con retención: filtro «Comprobante de retención».
+- Descripción: Nuevo filtro Todas, Pendientes o Procesadas, para saber qué facturas siguen sin comprobante. La impresión muestra el número de control, la fecha y el estado del comprobante y el estado del documento, en lugar del número y tipo de retención. El comprobante se toma de los documentos relacionados del Libro de Compras: si se importó su JSON, muestra número de control, código de generación y fecha; si se capturó a mano, el número y la fecha escritos en la compra. Las facturas con un número de comprobante anterior se muestran con ese número y cuentan como Procesadas.
+- Cambio: Excel de los listados de facturas: datos del comprobante y estado del DTE.
+- Descripción: La columna del número de retención se reemplaza por comprobante, código de generación, fecha y estado del comprobante, y se agrega el estado del DTE; las columnas siguientes se desplazan cuatro lugares.
+- Cambio: Reportes: fuente de la página de filtros.
+- Descripción: Los controles de filtros usan la fuente Segoe UI y los recuadros de filtros de los listados de facturas se ordenan solos, sin huecos.
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Requisiciones: descripción completa con código de barras.
+- Descripción: Con búsqueda por código de barras, la lista de productos muestra la descripción completa de cada producto; antes se cortaba al largo del primer producto de la lista.
+
+---
+
 ## 2026-12-21
+
+### 📝 Nuevas Características
+- Cambio: Libro de Compras: documentos relacionados del Comprobante de Retención.
+- Descripción: Al importar el JSON de un Comprobante de Retención se guardan sus documentos relacionados, y un botón «Ver docs. relacionados (N)» los muestra en un panel. En los comprobantes no importados se pueden agregar y quitar a mano. El comprobante se identifica según la empresa: si la empresa es el receptor es sujeto de retención; si es el emisor es agente de retención.
+- Cambio: Planillas: resumen por concepto y contadores en las pestañas.
+- Descripción: En Datos Generales hay un recuadro «Resumen por concepto» con sueldos, vacaciones, aguinaldo, Quincena 25 y el total a pagar de la planilla que se ve; cada concepto cuenta solo si su casilla está marcada. Los títulos de las pestañas muestran cuántos empleados tiene cada una, por ejemplo Planilla (n). Ambos se actualizan al abrir, calcular, guardar y cambiar empleados.
 
 ### 🐞 Corrección de Errores (Bugs)
 - Cambio: Error 202 al abrir el sistema.
 - Descripción: El sistema vuelve a abrir aunque la carpeta FPTMP de la instalación tenga muchas subcarpetas de vista previa; antes mostraba el error 202 «La ruta o el nombre de archivo no es válido» al iniciar. Las instalaciones que ya tenían el problema abren solas al actualizar, sin borrar FPTMP a mano. La vista previa y la exportación de reportes siguen usando FPTMP de la instalación.
 - Cambio: Órdenes de gasto y de compra: importar JSON incompletos.
 - Descripción: Al importar el JSON de un DTE se usa siempre el documento aceptado por Hacienda que viene en la firma, aunque al archivo le falten datos del resumen o del cuerpo. Ya no aparece el error 1734 «Property CODTRIBUTO is not found». Si la firma no se puede leer, se usa el JSON del archivo y el aviso indica el motivo exacto.
-
+- Cambio: Planillas, Quincena 25: Valor Cal se recalcula al cambiar las fechas.
+- Descripción: Al cambiar Fecha 1 o Fecha 2 de un empleado y salir de la celda, Valor Cal se recalcula solo; antes había que desmarcar y volver a marcar «Incluir primer día». Si solo se pasa por la fecha sin cambiarla, se respeta el Valor Cal escrito a mano. El resumen por concepto se actualiza y el contador de la pestaña ya no da error.
 ---
 
 ## 2026-12-18
