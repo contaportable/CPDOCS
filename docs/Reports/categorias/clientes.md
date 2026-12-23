@@ -56,6 +56,7 @@ Esta página reúne el detalle de los reportes incluídos en la categoría de cl
         E[1.4 Cobros por clientes]
         F[1.6 Cobros por departamento]
         G[1.7 Listado de documentos emitidos]
+        N[1.8 Listado de facturas con retención]
         H[1.11 Reporte de productos vendidos]
         I[1.12 Listado de facturas de sujeto excluido]
         J[1.13 Listado de cotizaciones emitidas]
@@ -75,6 +76,7 @@ Esta página reúne el detalle de los reportes incluídos en la categoría de cl
       A --> K
       A --> L
       A --> M
+      A --> N
 
     click B "#11-movimientos-por-cliente" "Ir a reporte de movimientos por cliente"
     click C "#12-facturas-pendientes-por-cliente" "Ir a reporte de facturas pendientes por cliente"
@@ -88,6 +90,7 @@ Esta página reúne el detalle de los reportes incluídos en la categoría de cl
     click K "#114-listado-de-comprobantes-con-documento-relacionado" "Ir a reporte de listado de comprobantes con documentos relacionados"
     click L "#117-gestion-y-envio-de-email-de-avisos-de-cobro" "Ir a reporte de gestión y envío de email de avisos de cobro"
     click M "#118-productos-vendidos-agrupados-por-familia-de-inventario" "Ir a reporte de productos vendidos agrupados por familia de inventario"
+    click N "#18-listado-de-facturas-con-retencion" "Ir a reporte de listado de facturas con retención"
     ```
 ---
 
@@ -246,6 +249,39 @@ Vista previa del reporte **![Reporte de listado de documentos emitidos](../../as
     La columna de correo electrónico toma el dato del contacto marcado como **principal** del cliente. Si el cliente no tiene ninguno marcado, el sistema asigna uno automáticamente para que la columna no quede vacía.
 
     Puede revisar y ajustar los contactos desde la [gestión de clientes](../../modulos/facturacion/gestion_clientes.md#3-gestion-de-contactos).
+
+!!! note "Filtro Estado del DTE"
+    El filtro **Estado del DTE** reemplaza a **Facturas no impresas**. Permite listar solo los documentos en un estado: **Transmitido**, **Factura Generada**, **Sin Sello Recepción**, **Invalidación** o **Error al transmitir**, los mismos estados de la pantalla de Ventas. Con **Todos los estados** se listan también los eventos de retorno.
+
+    El mismo filtro está en los listados de facturas con retención, por forma de pago y Ad Valorem/Específico.
+
+---
+
+### 1.8 Listado de facturas con retención
+
+!!! info "Descripción del reporte"
+    Este reporte lista las facturas con retención de IVA y el estado de su comprobante de retención. Puede filtrarse por:
+
+    - Fecha
+    - Tipo de documento
+    - Clientes (Todos o bloques) y afiliadas
+    - Departamento
+    - **Estado del DTE**
+    - **Comprobante de retención**: **Todas**, **Pendientes** (sin comprobante) o **Procesadas** (con comprobante)
+
+    **![Filtro Estado del DTE del listado de facturas con retención](../../assets/reportes/clientes/1.8-CLI18-FILTER.png){ align= center }**
+
+    **![Filtro Comprobante de retención con las opciones Todas, Pendientes y Procesadas](../../assets/reportes/clientes/1.8-CLI18-COMPROBANTE.png){ align= center }**
+
+Vista previa del reporte **![Listado de documentos con retención con el comprobante, su fecha y su estado](../../assets/reportes/clientes/CLI18.png){ align = center }**
+
+!!! note "De dónde sale el comprobante"
+    El comprobante se toma del Libro de Compras: si se importó su JSON, se muestra su número de control, código de generación y fecha; si se capturó a mano, el número y la fecha escritos en la compra. Ver [Documentos relacionados del Comprobante de Retención](../../modulos/contabilidad/libro_compras_docs_relacionados.md).
+
+??? note "Exportación a Excel"
+    El Excel muestra el comprobante de retención, su código de generación, su fecha y su estado, y el estado del DTE.
+
+    ![Excel del listado de facturas con retención con las columnas del comprobante](../../assets/reportes/clientes/CLI18-EXCEL.png){ align=center }
 
 ---
 
@@ -766,4 +802,20 @@ Vista previa del reporte **![Reporte de listado de clientes con información de 
 - [Facturación](/modulos/Facturacion/) — Generación de comprobantes de venta
 - [Cobros](/modulos/Cobros/) — Gestión de pagos y comisiones
 - [Inventario](/modulos/Inventario/) — Información de productos vendidos
+
+---
+
+## ❓ Preguntas frecuentes
+
+??? question "¿Cuándo una factura aparece como Procesada en el listado de facturas con retención?"
+    Cuando su comprobante de retención está en el Libro de Compras, importado desde JSON o capturado a mano. Si no tiene comprobante aparece como **Pendiente**; las facturas sin retención no llevan estado.
+
+??? question "¿Por qué no salen los eventos de retorno?"
+    Solo se listan con **Todos los estados**. Al elegir un estado concreto se muestran únicamente los documentos en ese estado.
+
+??? question "¿Qué significa Error al transmitir?"
+    Es el documento cuya transmisión a Hacienda falló. Es el mismo estado que se ve en la pantalla de Ventas.
+
+??? question "¿Qué pasa con una factura que ya tenía anotado un número de comprobante?"
+    Se muestra con ese número y cuenta como **Procesada**.
 

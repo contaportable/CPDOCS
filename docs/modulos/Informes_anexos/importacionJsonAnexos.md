@@ -1,5 +1,5 @@
 <!---
-description: Optimización del proceso de importación de archivos JSON en los anexos de ventas (contribuyentes y consumidor final). Reducción de tiempo de 3 minutos a 3 segundos en bases de datos con más de 25K registros. Issue #649.
+description: Optimización del proceso de importación de archivos JSON en los anexos de ventas (contribuyentes y consumidor final). Reducción de tiempo de 3 minutos a 3 segundos en bases de datos con más de 25K registros; JSON incompletos completados con la firma electrónica.
 --->
 
 # Informes y Anexos — Optimización de Importación de JSON
@@ -79,6 +79,18 @@ El proceso de importación de archivos JSON en todos los anexos fue refactorizad
 
     ![Cambio de barra de progreso: GIF → porcentual](../../assets/Informes_anexos/importacionJsonAnexos/cambio_progressbar.png){ align=center }
 
+### ✍️ JSON incompleto: se completa con el documento aceptado por Hacienda <span class="estado estado-actualizado" data-hasta="2027-03-23">Actualizado</span>
+
+!!! note "Documento de la firma electrónica"
+    Si al JSON le faltan datos (por ejemplo, en el resumen o en el detalle), el sistema los completa con el documento aceptado por Hacienda que viene en la firma electrónica del mismo archivo y lo importa. En el resumen final de la importación aparece una observación: el JSON estaba incompleto, se completó automáticamente y se recomienda revisar el documento.
+
+    Si no se puede completar, ese archivo **no se importa** y la observación indica los datos que faltan y el motivo (por ejemplo, que el archivo no trae firma electrónica o que la firma es de otro documento). Los demás archivos de la selección se importan normalmente.
+
+### 📎 JSON que incluye una copia en PDF
+
+!!! note "Importación sin demoras"
+    Algunos emisores incluyen dentro del JSON una copia del documento en PDF. Antes, importar esos archivos podía tardar varios minutos y el sistema parecía congelado; ahora esa copia se ignora al leer el archivo y la importación tarda lo mismo que la de cualquier otro JSON.
+
 ---
 
 ## 🔄 Flujo Funcional
@@ -99,33 +111,15 @@ El proceso de importación de archivos JSON en todos los anexos fue refactorizad
 
 ---
 
-## ☑️ Validaciones y Pruebas Realizadas 🧪
+## ❓ Preguntas frecuentes
 
-!!! info "Compilado validado"
-    Las pruebas internas se realizaron sobre el compilado **EXE_2026_04_16.exe**.
+??? question "¿Qué pasa si un JSON está incompleto?"
+    Si su firma electrónica trae el documento aceptado por Hacienda, se completa con él y se importa, con una observación en el resumen final para que lo revise. Si no se puede completar, ese archivo no se importa y la observación indica los datos que faltan; solicite al emisor un JSON completo.
 
-!!! example "Tipos de validaciones y pruebas Realizadas"
-    ??? example "Test interno — Anexo ventas contribuyentes y consumidor final"
-        Se validó la mejora en el tiempo de lectura en ambos tipos de anexo y se verificó la carga correcta en el Portal DGII.
+??? question "¿Se detiene toda la importación si un archivo está incompleto?"
+    No. Solo se omite ese archivo; los demás de la selección se importan y el resumen final lista las observaciones de cada uno.
 
-        - :material-check-circle: Tiempo de importación mejorado en anexo contribuyentes: **confirmado**
-        - :material-check-circle: Tiempo de importación mejorado en anexo consumidor final: **confirmado**
-        - :material-check-circle: Carga en Portal DGII sin errores: **confirmada**
-
-        ![Test EXE_2026_04_16 — anexo ventas contribuyentes (1)](../../assets/Informes_anexos/importacionJsonAnexos/test_contribuyentes_01.png){ align=center }
-
-        ![Test EXE_2026_04_16 — carga en Portal DGII (contribuyentes)](../../assets/Informes_anexos/importacionJsonAnexos/test_contribuyentes_dgii.png){ align=center }
-
-        ![Test EXE_2026_04_16 — anexo ventas consumidor final (1)](../../assets/Informes_anexos/importacionJsonAnexos/test_consumidor_final_01.png){ align=center }
-
-        ![Test EXE_2026_04_16 — carga en Portal DGII (consumidor final)](../../assets/Informes_anexos/importacionJsonAnexos/test_consumidor_final_dgii.png){ align=center }
-
-    ??? example "Test externo — confirmación del cliente (27/04/2026)"
-        El cliente confirmó el **27/04/2026** que la actualización mejoró considerablemente el tiempo de importación. Aproximadamente **600 documentos DTE** se procesan en alrededor de **6 minutos**, una mejora sustancial respecto al comportamiento original donde 5 archivos tardaban 3 minutos.
-
-        - :material-check-circle: Mejora confirmada por cliente externo: **validada**
-        - :material-check-circle: ~600 DTEs procesados en ~6 minutos: **confirmado**
-
-        ![Test externo — cliente confirma mejora en importación de ~600 DTEs](../../assets/Informes_anexos/importacionJsonAnexos/test_externo_cliente.png){ align=center }
+??? question "¿Por qué antes tardaba tanto un JSON que traía un PDF?"
+    El archivo incluía una copia del documento en PDF que hacía muy lenta la lectura. Ahora esa copia se ignora y el JSON se importa en el tiempo normal.
 
 ---

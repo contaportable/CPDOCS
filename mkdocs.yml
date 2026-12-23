@@ -49,6 +49,7 @@ nav:
         - Formulario de contabilización: modulos/contabilidad/contabilizar.scx.md
         - Captura y edición de Partida Contable: modulos/contabilidad/captura_partida_contable.md
         - Control de períodos contables: modulos/contabilidad/control_periodos.md
+        - Libro de Compras, documentos relacionados del Comprobante de Retención: modulos/contabilidad/libro_compras_docs_relacionados.md
         - Reportes Contables:
           - Introducción: modulos/contabilidad/ReportesContables.md
           - Catálogo y libros: modulos/contabilidad/reportes_contables/catalogo_y_libros.md

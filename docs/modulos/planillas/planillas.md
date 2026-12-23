@@ -61,6 +61,14 @@
 
     Las confirmaciones de **Eliminar todo** y de cerrar sin guardar también indican el periodo de la planilla.
 
+### 📊 Resumen por concepto y contadores de las pestañas <span class="estado estado-nuevo" data-hasta="2027-03-23">Nuevo</span>
+
+!!! note "Resumen por concepto"
+    En **Datos Generales** hay un recuadro **Resumen por concepto (N empleados)** con los **sueldos**, las **vacaciones**, el **aguinaldo**, la **Quincena 25** y el **total a pagar** de la planilla que está en pantalla. Cada concepto suma solo si su casilla está marcada en la planilla. La Quincena 25 suma solo a los empleados que también están en la pestaña **Planilla**.
+
+!!! tip "Contadores en las pestañas"
+    Las pestañas muestran cuántos empleados tiene cada una: **Planilla (n)**, **Vacaciones (n)**, **Aguinaldo (n)** y **Quincena 25 (n)**. El resumen y los contadores se actualizan al abrir, calcular y guardar la planilla, al cambiar empleados y al cambiar una fecha o la casilla de la Quincena 25.
+
 ---
 
 ## 🧩 2. Funciones y características generales
@@ -118,6 +126,9 @@
 !!! note "El techo mensual se aplica una sola vez por empleado"
     - Si un empleado tiene **más de una fila de ISSS activa** en su ficha, el techo mensual se aplica **una sola vez**, sobre la suma de sus tasas, y no por cada fila.
     - El acumulado de ISSS e ingresos del mes **considera todas las planillas del mismo mes**, no solo las de fecha inicial anterior a la que se está calculando. Si ya hay ISSS cobrado en otras planillas del mes, la planilla en cálculo no supera lo que todavía está disponible.
+
+!!! note "Planilla solo de aguinaldo"
+    Una planilla solo de aguinaldo (sin sueldo y sin calcular ISSS) ya no descuenta el ajuste mensual de ISSS de las planillas anteriores del mes. Antes podía cobrar hasta $15.00 a empleados que ya habían alcanzado el techo en la quincena previa, y eso reducía su Renta. El ajuste de la segunda quincena con salario sigue funcionando igual.
 
 ---
 
@@ -310,5 +321,18 @@ En **Archivos > Empleados** la barra superior muestra los botones **Nuevo**, **A
     - La columna **NIT** se muestra completa; antes se cortaba a 10 caracteres.
 
     ![Listado de empleados con la columna Estado en Activo o Inactivo](../../assets/Planillas/PLN-Employee-List-Estado.png){ .align=center }
+
+---
+
+## ❓ Preguntas frecuentes
+
+??? question "¿Por qué un concepto del resumen aparece en cero?"
+    Porque su casilla no está marcada en la planilla: cada concepto (sueldos, vacaciones, aguinaldo y Quincena 25) suma solo si su casilla está marcada.
+
+??? question "¿La Quincena 25 del resumen incluye a todos los empleados de su pestaña?"
+    No. Suma solo a los empleados que también están en la pestaña Planilla; el contador de la pestaña Quincena 25 sí cuenta a todos los de esa pestaña.
+
+??? question "¿Una planilla solo de aguinaldo descuenta el ISSS pendiente de la quincena anterior?"
+    No. Si la planilla no tiene sueldo, no se aplica el ajuste mensual de ISSS de las planillas anteriores.
 
 ---

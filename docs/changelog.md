@@ -1,6 +1,66 @@
 # Changelog ContaPortable
 ---
 
+## 2026-12-23
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Correlativos automáticos: año correcto al cambiar de año.
+- Descripción: El servicio de internet que informa la fecha cambió su formato y el sistema podía tomar un año incorrecto al validar los correlativos del año nuevo. Ahora se lee bien el año y, si el dato recibido no es válido, se usa el otro dato de año de la misma respuesta; sin conexión se sigue usando el año del equipo.
+
+---
+
+## 2026-12-22
+
+### 📝 Nuevas Características
+- Cambio: Reportes de clientes: comprobante de retención en el listado de facturas con retención.
+- Descripción: El listado tiene el filtro **Comprobante de retención** (Todas, Pendientes, Procesadas) y muestra el número de control, la fecha y el estado del comprobante de cada factura, también en Excel. En los listados de facturas el filtro **Estado del DTE** reemplaza a «Facturas no impresas».
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Requisiciones: descripción completa en la lista de productos.
+- Descripción: Con la búsqueda por código de barras, cada producto de la lista muestra su descripción completa; antes se cortaba al largo del primer producto de la lista.
+
+---
+
+## 2026-12-21
+
+### 📝 Nuevas Características
+- Cambio: Libro de Compras: documentos relacionados del Comprobante de Retención.
+- Descripción: Al importar el JSON de un Comprobante de Retención se guardan los documentos que relaciona y se ven con el botón **Ver docs. relacionados**; las facturas encontradas en el sistema quedan enlazadas con su comprobante. En los comprobantes capturados a mano la lista se puede editar.
+- Cambio: Planillas: resumen por concepto y contadores en las pestañas.
+- Descripción: En Datos Generales aparece el recuadro **Resumen por concepto** con sueldos, vacaciones, aguinaldo, Quincena 25 y total a pagar, y las pestañas muestran cuántos empleados tiene cada una.
+- Cambio: Planillas, Quincena 25: recálculo al cambiar las fechas.
+- Descripción: Al cambiar Fecha 1 o Fecha 2 de un empleado, Valor Cal se recalcula solo; si solo se pasa por la fecha sin cambiarla se respeta el valor escrito a mano.
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Órdenes de Gasto y de Compra: JSON incompleto.
+- Descripción: Al importar un JSON con datos faltantes se usa el documento aceptado por Hacienda que viene en su firma electrónica. Si la firma no se puede usar, el aviso indica el motivo; si aun así faltan datos, se muestra «JSON incompleto» y el documento no se importa.
+- Cambio: Inicio del sistema: error por la carpeta temporal.
+- Descripción: ContaPortable vuelve a abrir aunque la carpeta temporal de la vista previa de reportes tenga muchas subcarpetas; antes mostraba el error «La ruta o el nombre de archivo no es válido» al iniciar. Las instalaciones que ya tenían el problema abren solas al actualizar, sin borrar nada a mano.
+
+---
+
+## 2026-12-18
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Anexos: importación de JSON incompleto.
+- Descripción: Si al JSON le faltan datos, se completa con el documento aceptado por Hacienda de su firma electrónica y se importa con una observación. Si no se puede completar, ese archivo no se importa y el resumen indica los datos que faltan.
+- Cambio: Importación de JSON que incluye una copia en PDF.
+- Descripción: Los JSON que traen una copia del documento en PDF ya no hacen que la importación tarde varios minutos.
+- Cambio: Sujeto Excluido: se conserva el tipo de documento del proveedor.
+- Descripción: Al importar el JSON de un Sujeto Excluido, por ejemplo en una orden de Honorarios, un proveedor con DUI ya no queda cambiado a NIT.
+- Cambio: Facturación: importar una factura sin NIT ni NRC del receptor.
+- Descripción: Al importar el JSON de una Factura cuyo receptor no trae NIT ni NRC, el documento se asigna al cliente general; si el JSON trae la dirección o el municipio del receptor, se conservan.
+
+---
+
+## 2026-12-17
+
+### 🐞 Corrección de Errores (Bugs)
+- Cambio: Planillas: planilla solo de aguinaldo y ajuste de ISSS.
+- Descripción: Una planilla solo de aguinaldo ya no descuenta el ajuste mensual de ISSS de las planillas anteriores del mes; antes podía cobrar hasta $15.00 a empleados que ya habían alcanzado el techo y reducir su Renta.
+
+---
+
 ## 2026-12-14
 
 ### 📝 Nuevas Características

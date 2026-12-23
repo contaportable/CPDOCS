@@ -40,6 +40,13 @@ Con la búsqueda por código de barras activada, puede:
 !!! tip "Lector de código de barras"
     Esta opción es especialmente útil si cuenta con un lector de código de barras físico, ya que agiliza la captura de productos evitando digitar el código de inventario manualmente.
 
+### 🔎 Descripción completa en la lista de productos <span class="estado estado-actualizado" data-hasta="2027-03-23">Actualizado</span>
+
+!!! note "Nombres sin cortar"
+    Con la búsqueda por código de barras activa, cada producto de la lista muestra su descripción completa (código de barras y nombre). Antes la descripción de todos los productos se cortaba al largo de la del primer producto de la lista.
+
+    ![Lista de productos con la descripción completa, con la búsqueda por código de barras activa](../../assets/Inventario/requisiciones-mermas-y-perdidas/busqueda_barras_01.png){ align=center }
+
 ---
 
 ## 📊 **4. Entender el estado de los documentos**
@@ -130,3 +137,16 @@ Esto permite verificar qué salidas ya fueron procesadas y confirmar el impacto 
 - Use observaciones claras para facilitar la auditoría.
 - No deje documentos sin revisar cuando ya estén listos para aplicar.
 - Consulte periódicamente los registros aplicados para confirmar que el inventario refleje la operación real.
+
+---
+
+## ❓ Preguntas frecuentes
+
+??? question "¿Cómo activo la búsqueda por código de barras?"
+    Haga clic derecho sobre el detalle de la requisición o la merma y elija **Búsqueda de inventario por código de barra**. El rótulo de arriba del detalle indica el modo activo.
+
+??? question "¿Por qué un producto no muestra código de barras en la lista?"
+    Porque no tiene código de barras registrado; en ese caso la lista muestra solo su nombre.
+
+??? question "¿Se sigue pudiendo buscar por código de inventario?"
+    Sí. Si desactiva la opción, la lista vuelve a buscar y mostrar los productos por su código de inventario y nombre.

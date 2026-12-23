@@ -55,3 +55,27 @@
     ![Reporte de Planilla Q25](../../assets/Planillas/PLNQ25-Report.png){ .align=center }
 
 ---
+
+## 🔄 4. Recálculo de Valor Cal al cambiar las fechas <span class="estado estado-actualizado" data-hasta="2027-03-23">Actualizado</span>
+
+!!! note "Valor Cal se recalcula solo"
+    Al cambiar **Fecha 1** o **Fecha 2** de un empleado y salir de la celda, **Valor Cal** se recalcula solo; antes había que desmarcar y volver a marcar **Incluir primer día**. El cálculo es el mismo de antes: por ejemplo, $450.00 del 15/01/2026 al 16/12/2026 con el primer día incluido da 207.12.
+
+    - Si solo pasa por la fecha sin cambiarla, se respeta el Valor Cal escrito a mano.
+    - Si falta una de las dos fechas, Valor Cal no cambia.
+    - El **Resumen por concepto** de Datos Generales y el contador de la pestaña **Quincena 25** se actualizan con el nuevo monto.
+
+---
+
+## ❓ Preguntas frecuentes
+
+??? question "¿Por qué no cambió Valor Cal al pasar por la fecha?"
+    Solo se recalcula si la fecha cambió. Si únicamente entra y sale de la celda, se conserva el Valor Cal que haya escrito a mano.
+
+??? question "¿Qué pasa si un empleado no tiene Fecha 1 o Fecha 2?"
+    Valor Cal no cambia hasta que estén las dos fechas.
+
+??? question "¿Cambió la forma de calcular la Quincena 25?"
+    No. Es el mismo cálculo; solo se ejecuta automáticamente al cambiar una fecha.
+
+---

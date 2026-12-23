@@ -1,5 +1,5 @@
 <!---
-description: Documentación de la funcionalidad de importación de archivos JSON (DTE) en el módulo de Órdenes de Gasto, incluyendo asignación automática de cuenta de gasto, extensión de decimales y validación anti-duplicado. Issue #550.
+description: Documentación de la funcionalidad de importación de archivos JSON (DTE) en el módulo de Órdenes de Gasto, incluyendo asignación automática de cuenta de gasto, extensión de decimales, validación anti-duplicado y uso del documento de la firma electrónica cuando el JSON está incompleto.
 --->
 
 # Importación de JSON en Órdenes de Gasto
@@ -51,6 +51,13 @@ description: Documentación de la funcionalidad de importación de archivos JSON
 
     ![Alerta de DTE ya registrado al importar un CCF, con la orden y el período donde ya se declaró](../../assets/Compras/importJsonOG/bloqueo_activo_duplicado_02.png){ .align=center }
 
+### ✍️ JSON incompleto: se usa el documento aceptado por Hacienda <span class="estado estado-actualizado" data-hasta="2027-03-23">Actualizado</span>
+
+!!! note "Documento de la firma electrónica"
+    Al importar, la Orden de Gasto (y también la Orden de Compra) usa el documento aceptado por Hacienda que viene en la firma electrónica del mismo archivo, aunque al JSON le falten datos en el resumen o en el detalle. Así se evitan errores por campos que el emisor omitió.
+
+    Si la firma no se puede usar, el sistema importa con los datos del archivo y avisa el motivo: el archivo no trae firma electrónica, la firma está dañada o es de otro documento, o el componente que la lee no está instalado en el equipo.
+
 ### ⛽ FOVIAL y COTRANS en órdenes de combustible
 
 !!! note "El total de la orden cuadra con el DTE"
@@ -80,6 +87,9 @@ description: Documentación de la funcionalidad de importación de archivos JSON
     Un FSE que solo existe como orden de gasto no se carga en el F07 ni se lleva automáticamente al anexo F14; en ese caso agréguelo manualmente en el F14. Las Notas de Débito, los CCF y las Notas de Crédito siguen cargándose igual que antes.
 
     Más detalle en [Anexos F07 - Generales](../Informes_anexos/F07/anexos_f07.md) y [Anexo F14](../Informes_anexos/F14/anexos_f14.md).
+
+!!! note "Se conserva el tipo de documento del proveedor"
+    Al importar el JSON de un Sujeto Excluido, por ejemplo en una orden de **Honorarios**, el proveedor conserva el tipo de documento que trae el DTE: un proveedor con **DUI** ya no queda cambiado a **NIT**, y se le puede volver a emitir una factura de Sujeto Excluido sin error.
 
 ### 🛫 Factura de Exportación (FEXE) <span class="estado estado-nuevo" data-hasta="2027-01-31">Nuevo</span>
 
@@ -129,29 +139,15 @@ description: Documentación de la funcionalidad de importación de archivos JSON
 
 ---
 
-## ☑️ Validaciones y Pruebas Realizadas 🧪
+## ❓ Preguntas frecuentes
 
-!!! info "Compilado validado"
-    Las pruebas se realizaron sobre el compilado **EXE_2026_02_16**.
+??? question "¿Qué pasa si al JSON le faltan datos?"
+    Se usa el documento aceptado por Hacienda que viene en la firma electrónica del mismo archivo. Si así tampoco está completo, aparece el aviso **JSON incompleto** con los campos faltantes y el motivo, y el documento no se importa: pida al proveedor un JSON corregido.
 
-!!! example "Tipos de validaciones y pruebas Realizadas"
-    ??? example "Importación DTE CFE con retención y percepción"
-        Se validó la importación de un DTE tipo CFE (Comprobante de Crédito Fiscal Electrónico) que incluye cálculos de retención e IVA percepción, comparando el resultado contra el mismo documento importado en una Orden de Compra.
+??? question "¿Por qué aparece el aviso Firma electrónica al importar?"
+    El archivo trae todos los datos, pero su firma no se pudo usar (no trae firma, está dañada o es de otro documento). Se importa con los datos del archivo; conviene revisar el documento antes de guardar.
 
-        - :material-check-circle: Importación de DTE CFE: **exitosa**
-        - :material-check-circle: Cálculo de retención e IVA percepción: **correcto**
-
-    ??? example "Ajuste de decimales a 6 cifras en OG"
-        Para evitar descuadres con algunos DTE´s, se extendió la precisión a 6 decimales y se verificó que el descuadre desaparece.
-
-        - :material-check-circle: Identificación del descuadre por límite de decimales: **confirmada**
-        - :material-check-circle: Corrección con 6 decimales en OG: **aplicada y validada**
-
-    ??? example "Validación de duplicidad al importar JSON en OG"
-        Se identificó que al cargar un JSON y guardar sin entrar a la opción CCF, el sistema no validaba si el DTE ya estaba registrado, generando duplicados en el libro de compras. Se implementó la alerta de duplicidad al momento de importar.
-
-        - :material-check-circle: Bug de duplicidad identificado: **confirmado**
-        - :material-check-circle: Validación al importar con alerta de duplicidad: **implementada**
-        - :material-check-circle: Prevención de duplicados en libro de compras: **validada**
+??? question "¿Al importar un Sujeto Excluido cambia el tipo de documento del proveedor?"
+    No. Se conserva el tipo de documento que trae el DTE; un proveedor con **DUI** sigue con **DUI**.
 
 ---

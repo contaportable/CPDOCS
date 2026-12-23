@@ -41,12 +41,32 @@ El sistema ContaPortable incorpora un mecanismo de API propia para obtener la fe
 !!! note "Evitar consultas repetidas"
     El sistema realiza la consulta de fecha del servidor **una sola vez** al entrar al módulo de Facturación. Si la fecha ya fue obtenida en la sesión actual, no se repite la consulta, evitando un exceso de requests innecesarios a la API.
 
+### 📅 Año correcto al validar los correlativos <span class="estado estado-actualizado" data-hasta="2027-03-23">Actualizado</span>
+
+!!! note "Lectura del año desde internet"
+    El servicio de internet que informa la fecha cambió su formato. ContaPortable ahora lee bien el año en el formato nuevo; antes podía tomar un año incorrecto (por ejemplo, 1, 2 o 6) al validar los correlativos del año nuevo.
+
+    Además, si el año recibido no es válido (no tiene cuatro dígitos o no está entre 2000 y el año siguiente al del equipo), se usa el año que viene en la misma respuesta, sin volver a consultar. Si tampoco es válido, o no hay conexión, se sigue como siempre: se reintenta y, en último caso, se usa el año del equipo.
+
 ---
 
 ## ⚙️ Configuración Requerida
 
 !!! note "Sin configuración adicional requerida"
     La API CP opera de forma automática, asi como la validación de creación de correlativos automáticos, para los usuarios que poseen el módulo de facturacion eléctronica.
+
+---
+
+## ❓ Preguntas frecuentes
+
+??? question "¿Qué año usa el sistema si no hay internet al cambiar de año?"
+    El año de la fecha del equipo. Conviene revisar que la fecha de Windows sea correcta.
+
+??? question "¿Qué pasa si el servicio de internet devuelve un año extraño?"
+    Se descarta: solo se acepta un año de cuatro dígitos entre 2000 y el año siguiente al del equipo. Si no es válido, se intenta con el otro dato de año de la misma respuesta y, si tampoco sirve, se sigue el flujo de error de siempre.
+
+??? question "¿Tengo que crear a mano los correlativos del año nuevo?"
+    No. Al cambiar de año se crean automáticamente y la primera factura de cada tipo de documento vuelve a ser la número 1.
 
 ---
 

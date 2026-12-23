@@ -26,6 +26,22 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
     <div class="grid cards" markdown>
 
+    - :material-file-link-outline: **Libro de Compras: documentos relacionados** <span class="estado estado-nuevo" data-hasta="2027-03-23">Nuevo</span>
+
+        ---
+
+        Al importar un Comprobante de Retención se guardan y se muestran los documentos que relaciona.
+
+        [Ir a la guía](modulos/contabilidad/libro_compras_docs_relacionados.md)
+
+    - :material-file-percent-outline: **Listado de facturas con retención** <span class="estado estado-nuevo" data-hasta="2027-03-23">Nuevo</span>
+
+        ---
+
+        Vea qué facturas siguen sin comprobante de retención: nuevo filtro del comprobante y filtro por estado del DTE.
+
+        [Ir a la guía](Reports/categorias/clientes.md#18-listado-de-facturas-con-retencion)
+
     - :material-numeric: **Correlativos centralizados y por establecimiento** <span class="estado estado-nuevo" data-hasta="2027-03-16">Nuevo</span>
 
         ---
@@ -66,11 +82,11 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a captura de partidas](modulos/contabilidad/captura_partida_contable.md)
 
-    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2027-03-23">Actualizado</span>
 
         ---
 
-        Vacaciones, aguinaldo y quincena 25 se agregan solos a la planilla al calcular, guardar o imprimir.
+        Resumen por concepto en Datos Generales, contadores en las pestañas y recálculo automático de la Quincena 25.
 
         [Ir a planillas](modulos/planillas/planillas.md)
 
@@ -224,6 +240,14 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
     <div class="grid cards" markdown>
 
+    - :material-file-percent-outline: **Listado de facturas con retención** <span class="estado estado-nuevo" data-hasta="2027-03-23">Nuevo</span>
+
+        ---
+
+        Vea qué facturas siguen sin comprobante de retención: nuevo filtro del comprobante y filtro por estado del DTE.
+
+        [Ir a la guía](Reports/categorias/clientes.md#18-listado-de-facturas-con-retencion)
+
     - :material-numeric: **Correlativos centralizados y por establecimiento** <span class="estado estado-nuevo" data-hasta="2027-03-16">Nuevo</span>
 
         ---
@@ -362,6 +386,14 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
     <div class="grid cards" markdown>
 
+    - :material-file-link-outline: **Libro de Compras: documentos relacionados** <span class="estado estado-nuevo" data-hasta="2027-03-23">Nuevo</span>
+
+        ---
+
+        Al importar un Comprobante de Retención se guardan y se muestran los documentos que relaciona.
+
+        [Ir a la guía](modulos/contabilidad/libro_compras_docs_relacionados.md)
+
     - :material-notebook-edit-outline: **Captura de partidas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
 
         ---
@@ -370,11 +402,11 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a captura de partidas](modulos/contabilidad/captura_partida_contable.md)
 
-    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2026-12-31">Actualizado</span>
+    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2027-03-23">Actualizado</span>
 
         ---
 
-        Vacaciones, aguinaldo y quincena 25 se agregan solos a la planilla al calcular, guardar o imprimir.
+        Resumen por concepto en Datos Generales, contadores en las pestañas y recálculo automático de la Quincena 25.
 
         [Ir a planillas](modulos/planillas/planillas.md)
 
