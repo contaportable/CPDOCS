@@ -12,12 +12,18 @@
 ## 2026-12-22
 
 ### 📝 Nuevas Características
-- Cambio: Reportes de clientes: comprobante de retención en el listado de facturas con retención.
-- Descripción: El listado tiene el filtro **Comprobante de retención** (Todas, Pendientes, Procesadas) y muestra el número de control, la fecha y el estado del comprobante de cada factura, también en Excel. En los listados de facturas el filtro **Estado del DTE** reemplaza a «Facturas no impresas».
+- Cambio: Reportes: filtro «Estado del DTE» en listados de facturas.
+- Descripción: En los listados de facturas emitidas, con retención, por forma de pago y Advalorem/Específico, el filtro «Facturas no impresas» se reemplaza por «Estado del DTE», con los mismos estados de la pantalla de Ventas. Si se elige un estado concreto no se listan los eventos de retorno. El estado de error se muestra como «Error al transmitir».
+- Cambio: Listado de facturas con retención: filtro «Comprobante de retención».
+- Descripción: Nuevo filtro Todas, Pendientes o Procesadas, para saber qué facturas siguen sin comprobante. La impresión muestra el número de control, la fecha y el estado del comprobante y el estado del documento, en lugar del número y tipo de retención. El comprobante se toma de los documentos relacionados del Libro de Compras: si se importó su JSON, muestra número de control, código de generación y fecha; si se capturó a mano, el número y la fecha escritos en la compra. Las facturas con un número de comprobante anterior se muestran con ese número y cuentan como Procesadas.
+- Cambio: Excel de los listados de facturas: datos del comprobante y estado del DTE.
+- Descripción: La columna del número de retención se reemplaza por comprobante, código de generación, fecha y estado del comprobante, y se agrega el estado del DTE; las columnas siguientes se desplazan cuatro lugares.
+- Cambio: Reportes: fuente de la página de filtros.
+- Descripción: Los controles de filtros usan la fuente Segoe UI y los recuadros de filtros de los listados de facturas se ordenan solos, sin huecos.
 
 ### 🐞 Corrección de Errores (Bugs)
-- Cambio: Requisiciones: descripción completa en la lista de productos.
-- Descripción: Con la búsqueda por código de barras, cada producto de la lista muestra su descripción completa; antes se cortaba al largo del primer producto de la lista.
+- Cambio: Requisiciones: descripción completa con código de barras.
+- Descripción: Con búsqueda por código de barras, la lista de productos muestra la descripción completa de cada producto; antes se cortaba al largo del primer producto de la lista.
 
 ---
 
@@ -25,31 +31,30 @@
 
 ### 📝 Nuevas Características
 - Cambio: Libro de Compras: documentos relacionados del Comprobante de Retención.
-- Descripción: Al importar el JSON de un Comprobante de Retención se guardan los documentos que relaciona y se ven con el botón **Ver docs. relacionados**; las facturas encontradas en el sistema quedan enlazadas con su comprobante. En los comprobantes capturados a mano la lista se puede editar.
+- Descripción: Al importar el JSON de un Comprobante de Retención se guardan sus documentos relacionados, y un botón «Ver docs. relacionados (N)» los muestra en un panel. En los comprobantes no importados se pueden agregar y quitar a mano. El comprobante se identifica según la empresa: si la empresa es el receptor es sujeto de retención; si es el emisor es agente de retención.
 - Cambio: Planillas: resumen por concepto y contadores en las pestañas.
-- Descripción: En Datos Generales aparece el recuadro **Resumen por concepto** con sueldos, vacaciones, aguinaldo, Quincena 25 y total a pagar, y las pestañas muestran cuántos empleados tiene cada una.
-- Cambio: Planillas, Quincena 25: recálculo al cambiar las fechas.
-- Descripción: Al cambiar Fecha 1 o Fecha 2 de un empleado, Valor Cal se recalcula solo; si solo se pasa por la fecha sin cambiarla se respeta el valor escrito a mano.
+- Descripción: En Datos Generales hay un recuadro «Resumen por concepto» con sueldos, vacaciones, aguinaldo, Quincena 25 y el total a pagar de la planilla que se ve; cada concepto cuenta solo si su casilla está marcada. Los títulos de las pestañas muestran cuántos empleados tiene cada una, por ejemplo Planilla (n). Ambos se actualizan al abrir, calcular, guardar y cambiar empleados.
 
 ### 🐞 Corrección de Errores (Bugs)
-- Cambio: Órdenes de Gasto y de Compra: JSON incompleto.
-- Descripción: Al importar un JSON con datos faltantes se usa el documento aceptado por Hacienda que viene en su firma electrónica. Si la firma no se puede usar, el aviso indica el motivo; si aun así faltan datos, se muestra «JSON incompleto» y el documento no se importa.
-- Cambio: Inicio del sistema: error por la carpeta temporal.
-- Descripción: ContaPortable vuelve a abrir aunque la carpeta temporal de la vista previa de reportes tenga muchas subcarpetas; antes mostraba el error «La ruta o el nombre de archivo no es válido» al iniciar. Las instalaciones que ya tenían el problema abren solas al actualizar, sin borrar nada a mano.
-
+- Cambio: Error 202 al abrir el sistema.
+- Descripción: El sistema vuelve a abrir aunque la carpeta FPTMP de la instalación tenga muchas subcarpetas de vista previa; antes mostraba el error 202 «La ruta o el nombre de archivo no es válido» al iniciar. Las instalaciones que ya tenían el problema abren solas al actualizar, sin borrar FPTMP a mano. La vista previa y la exportación de reportes siguen usando FPTMP de la instalación.
+- Cambio: Órdenes de gasto y de compra: importar JSON incompletos.
+- Descripción: Al importar el JSON de un DTE se usa siempre el documento aceptado por Hacienda que viene en la firma, aunque al archivo le falten datos del resumen o del cuerpo. Ya no aparece el error 1734 «Property CODTRIBUTO is not found». Si la firma no se puede leer, se usa el JSON del archivo y el aviso indica el motivo exacto.
+- Cambio: Planillas, Quincena 25: Valor Cal se recalcula al cambiar las fechas.
+- Descripción: Al cambiar Fecha 1 o Fecha 2 de un empleado y salir de la celda, Valor Cal se recalcula solo; antes había que desmarcar y volver a marcar «Incluir primer día». Si solo se pasa por la fecha sin cambiarla, se respeta el Valor Cal escrito a mano. El resumen por concepto se actualiza y el contador de la pestaña ya no da error.
 ---
 
 ## 2026-12-18
 
 ### 🐞 Corrección de Errores (Bugs)
-- Cambio: Anexos: importación de JSON incompleto.
-- Descripción: Si al JSON le faltan datos, se completa con el documento aceptado por Hacienda de su firma electrónica y se importa con una observación. Si no se puede completar, ese archivo no se importa y el resumen indica los datos que faltan.
-- Cambio: Importación de JSON que incluye una copia en PDF.
-- Descripción: Los JSON que traen una copia del documento en PDF ya no hacen que la importación tarde varios minutos.
-- Cambio: Sujeto Excluido: se conserva el tipo de documento del proveedor.
-- Descripción: Al importar el JSON de un Sujeto Excluido, por ejemplo en una orden de Honorarios, un proveedor con DUI ya no queda cambiado a NIT.
-- Cambio: Facturación: importar una factura sin NIT ni NRC del receptor.
-- Descripción: Al importar el JSON de una Factura cuyo receptor no trae NIT ni NRC, el documento se asigna al cliente general; si el JSON trae la dirección o el municipio del receptor, se conservan.
+- Cambio: Anexos: JSON con campos faltantes.
+- Descripción: Si al JSON le falta algún dato del resumen que usa la importación (por ejemplo totalExenta en 0.00), se toma el JSON original firmado del mismo archivo, que viene completo. Ya no aparece el error 1734 al importar.
+- Cambio: Anexos: JSON con PDF incrustado.
+- Descripción: Los JSON que traen un PDF extenso en Base64 ya no congelan la importación en Anexos.
+- Cambio: Importar JSON de consumidor final sin NIT ni NRC.
+- Descripción: Las facturas (tipo 01) cuyo receptor no trae NIT ni NRC se asignan al cliente general 000-000, en lugar de crear un cliente nuevo.
+- Cambio: Órdenes de gasto, Honorarios HV: JSON de Sujeto Excluido.
+- Descripción: Importar el JSON de un Sujeto Excluido (DTE 14) ya no cambia el tipo de documento del proveedor de DUI a NIT.
 
 ---
 
@@ -57,7 +62,15 @@
 
 ### 🐞 Corrección de Errores (Bugs)
 - Cambio: Planillas: planilla solo de aguinaldo y ajuste de ISSS.
-- Descripción: Una planilla solo de aguinaldo ya no descuenta el ajuste mensual de ISSS de las planillas anteriores del mes; antes podía cobrar hasta $15.00 a empleados que ya habían alcanzado el techo y reducir su Renta.
+- Descripción: Una planilla solo de aguinaldo, sin sueldo y sin calcular ISSS, ya no descuenta el ajuste mensual de ISSS de planillas anteriores del mes. Antes se cobraba hasta $15.00 a empleados que habían alcanzado el techo en la quincena previa y se reducía su Renta. El ajuste de ISSS en la segunda quincena con salario sigue funcionando igual.
+
+---
+
+## 2026-12-15
+
+### 📝 Nuevas Características
+- Cambio: Egresos bancarios: correlativo solo con números.
+- Descripción: El correlativo del cheque o de la nota de cargo solo acepta números. Si se escriben letras o combinaciones como NCCH o CHNC, el valor no se guarda y un aviso indica que el tipo se elige con CH o NC. Al escribir solo números, el sistema antepone CH o NC según la opción seleccionada.
 
 ---
 
@@ -66,6 +79,8 @@
 ### 📝 Nuevas Características
 - Cambio: Libros de IVA: NRC en la columna de identificación.
 - Descripción: Nueva opción para mostrar el NRC en la columna de identificación de los libros de IVA.
+- Cambio: Planillas: listado con totales por concepto.
+- Descripción: El listado de planillas muestra los totales por concepto y el total a pagar, el estado de cada planilla con color, y el departamento y el proyecto con código y nombre. Se puede filtrar por un rango de fechas, que al abrir arranca en el mes actual, y los montos en cero se ven como $0.00.
 
 ### 🐞 Corrección de Errores (Bugs)
 - Cambio: Planilla Única: consolidado de contribuyentes.
@@ -166,7 +181,6 @@
 - Descripción: Al generar el CSV se puede abrir el archivo en el Bloc de notas o la carpeta donde se guardó, sin congelar el sistema. Cancelar ya no abre un Bloc de notas vacío, y si el archivo está abierto en otro programa el sistema avisa.
 - Cambio: Planilla Única: botones, título y letra.
 - Descripción: Los botones se reorganizaron, la ventana se titula «Planilla Única» y los controles y las columnas del detalle usan letra Segoe UI. El botón Imprimir, que no hacía nada, queda oculto.
-
 - Cambio: Empleados: exportar a Excel.
 - Descripción: Nuevo botón «Exportar a Excel» con menú para exportar lo que se ve, los empleados seleccionados o todos. El Excel respeta el orden y las columnas visibles; Id, DUI, NIT e ISSS salen como texto con sus ceros y las fechas como dd/mm/aaaa.
 - Cambio: Empleados: columna Estado y NIT completo.

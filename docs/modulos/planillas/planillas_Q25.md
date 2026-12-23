@@ -27,6 +27,8 @@
 
     La pantalla principal del módulo de Planilla Quincena 25 (Q25) permite gestionar los empleados y calcular la planilla correspondiente a la segunda quincena del mes.
 
+    Si solo va a pagar la Quincena 25, no hace falta llenar la pestaña Planilla: vea [Planilla solo de vacaciones, aguinaldo o Quincena 25](planillas.md#6-vacaciones-y-aguinaldo) en la documentación del módulo de planillas.
+
     ![Menú Principal de Planilla Q25](../../assets/Planillas/PLNQ25-Main-page.png){ .align=center }
 
 ---
