@@ -24,6 +24,18 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
 === "🆕 Todo lo nuevo"
 
+    <div class="grid cards" markdown>
+
+    - :material-file-link-outline: **Libro de Compras: documentos relacionados** <span class="estado estado-nuevo" data-hasta="2027-03-23">Nuevo</span>
+
+        ---
+
+        Al importar un Comprobante de Retención se guardan y se muestran los documentos que relaciona.
+
+        [Ir a la guía](modulos/contabilidad/libro_compras_docs_relacionados.md)
+
+    </div>
+
     **📤 DTE, ventas y clientes**
 
     <div class="grid cards" markdown>
@@ -142,19 +154,11 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
     <div class="grid cards" markdown>
 
-    - :material-file-link-outline: **Libro de Compras: documentos relacionados** <span class="estado estado-nuevo" data-hasta="2027-03-23">Nuevo</span>
+    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2027-03-23">Actualizado</span>
 
         ---
 
-        Al importar un Comprobante de Retención se guardan y se muestran los documentos que relaciona.
-
-        [Ir a la guía](modulos/contabilidad/libro_compras_docs_relacionados.md)
-
-    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2027-01-15">Actualizado</span>
-
-        ---
-
-        Vacaciones, aguinaldo y quincena 25 se agregan solos a la planilla, y la planilla solo de aguinaldo ya no cobra el ajuste de ISSS.
+        Resumen por concepto en Datos Generales, contadores en las pestañas y recálculo automático de la Quincena 25.
 
         [Ir a planillas](modulos/planillas/planillas.md)
 
@@ -386,11 +390,11 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
         [Ir a la guía](modulos/contabilidad/libro_compras_docs_relacionados.md)
 
-    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2027-01-15">Actualizado</span>
+    - :material-account-group-outline: **Planillas** <span class="estado estado-actualizado" data-hasta="2027-03-23">Actualizado</span>
 
         ---
 
-        Vacaciones, aguinaldo y quincena 25 se agregan solos a la planilla, y la planilla solo de aguinaldo ya no cobra el ajuste de ISSS.
+        Resumen por concepto en Datos Generales, contadores en las pestañas y recálculo automático de la Quincena 25.
 
         [Ir a planillas](modulos/planillas/planillas.md)
 
