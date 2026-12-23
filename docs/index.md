@@ -24,6 +24,8 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
 
 === "🆕 Todo lo nuevo"
 
+    **📤 DTE, ventas y clientes**
+
     <div class="grid cards" markdown>
 
     - :material-file-link-outline: **Libro de Compras: documentos relacionados** <span class="estado estado-nuevo" data-hasta="2027-03-23">Nuevo</span>
@@ -33,12 +35,6 @@ Estas son las guías que más cambiaron este mes. Cada una explica una tarea com
         Al importar un Comprobante de Retención se guardan y se muestran los documentos que relaciona.
 
         [Ir a la guía](modulos/contabilidad/libro_compras_docs_relacionados.md)
-
-    </div>
-
-    **📤 DTE, ventas y clientes**
-
-    <div class="grid cards" markdown>
 
     - :material-file-percent-outline: **Listado de facturas con retención** <span class="estado estado-nuevo" data-hasta="2027-03-23">Nuevo</span>
 
